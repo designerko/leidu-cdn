@@ -4231,7 +4231,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-11-29T22:53:41+09:00",
+    "synced_at_kst": "2026-11-29T23:09:36+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7975,
@@ -4290,6 +4290,7 @@
       7899,
       7908,
       7831,
+      7987,
       7950,
       7942,
       7944,
