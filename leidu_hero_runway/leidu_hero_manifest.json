@@ -1107,6 +1107,61 @@
       "coordi_partner_nos": [
         7956
       ]
+    },
+    {
+      "product_no": 7882,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "브런치 모스 데님",
+      "price": "81,000원",
+      "url": "/product/detail.html?product_no=7882",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7882_M46_dark_runway.mp4?v=1796078849",
+      "raw_price": 81000,
+      "coordi_partner_nos": [
+        7925,
+        7825
+      ]
+    },
+    {
+      "product_no": 7858,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "브런치 엣지 스트라이프 티셔츠",
+      "price": "54,000원",
+      "url": "/product/detail.html?product_no=7858",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7858_M46_dark_runway.mp4?v=1796078849",
+      "raw_price": 54000,
+      "coordi_partner_nos": [
+        7827
+      ]
+    },
+    {
+      "product_no": 7726,
+      "model_id": "",
+      "brand": "LONDONFLAT",
+      "name": "런던플랏 브이넥 싱글 티셔츠",
+      "price": "56,000원",
+      "url": "/product/detail.html?product_no=7726",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7726__dark_runway.mp4?v=1796078849",
+      "raw_price": 56000,
+      "coordi_partner_nos": [
+        7740,
+        7729
+      ]
+    },
+    {
+      "product_no": 7982,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "브런치 플리스 스커트",
+      "price": "46,000원",
+      "url": "/product/detail.html?product_no=7982",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7982_M46_dark_runway.mp4?v=1796078849",
+      "raw_price": 46000,
+      "coordi_partner_nos": [
+        7951,
+        7983
+      ]
     }
   ],
   "pdp_videos": {
@@ -4297,10 +4352,340 @@
           "url": "/product/detail.html?product_no=7956"
         }
       ]
+    },
+    "7882": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7882_M46_dark_runway.mp4?v=1796078849",
+      "primary_product_no": 7882,
+      "primary_name": "브런치 모스 데님",
+      "is_with_item_shared": false,
+      "brand": "BRUNCH",
+      "model_id": "M46",
+      "coordi_partners": [
+        {
+          "product_no": 7825,
+          "name": "브런치 래글런 티셔츠",
+          "role_label": "INNER · TOP",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261026/7ec94779a8cb6757625bc4e0de036eed.jpg",
+          "raw_price": 57000,
+          "member_price": 50160,
+          "member_group_dc": "T",
+          "discount_rate": 12,
+          "url": "/product/detail.html?product_no=7825"
+        },
+        {
+          "product_no": 7925,
+          "name": "브런치 레온 스카프",
+          "role_label": "ACC",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261113/0c6631f353acc120e9ae59aa68dc0b27.jpg",
+          "raw_price": 70000,
+          "member_price": 61600,
+          "member_group_dc": "T",
+          "discount_rate": 12,
+          "url": "/product/detail.html?product_no=7925"
+        }
+      ]
+    },
+    "7925": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7882_M46_dark_runway.mp4?v=1796078849",
+      "primary_product_no": 7882,
+      "primary_name": "브런치 모스 데님",
+      "is_with_item_shared": true,
+      "brand": "BRUNCH",
+      "model_id": "M46",
+      "coordi_partners": [
+        {
+          "product_no": 7825,
+          "name": "브런치 래글런 티셔츠",
+          "role_label": "INNER · TOP",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261026/7ec94779a8cb6757625bc4e0de036eed.jpg",
+          "raw_price": 57000,
+          "member_price": 50160,
+          "member_group_dc": "T",
+          "discount_rate": 12,
+          "url": "/product/detail.html?product_no=7825"
+        },
+        {
+          "product_no": 7882,
+          "name": "브런치 모스 데님",
+          "role_label": "BOTTOM",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261106/b9c43d25670859785720618db606906f.jpg",
+          "raw_price": 81000,
+          "member_price": 71280,
+          "member_group_dc": "T",
+          "discount_rate": 12,
+          "url": "/product/detail.html?product_no=7882"
+        }
+      ]
+    },
+    "7825": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7882_M46_dark_runway.mp4?v=1796078849",
+      "primary_product_no": 7882,
+      "primary_name": "브런치 모스 데님",
+      "is_with_item_shared": true,
+      "brand": "BRUNCH",
+      "model_id": "M46",
+      "coordi_partners": [
+        {
+          "product_no": 7882,
+          "name": "브런치 모스 데님",
+          "role_label": "BOTTOM",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261106/b9c43d25670859785720618db606906f.jpg",
+          "raw_price": 81000,
+          "member_price": 71280,
+          "member_group_dc": "T",
+          "discount_rate": 12,
+          "url": "/product/detail.html?product_no=7882"
+        },
+        {
+          "product_no": 7925,
+          "name": "브런치 레온 스카프",
+          "role_label": "ACC",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261113/0c6631f353acc120e9ae59aa68dc0b27.jpg",
+          "raw_price": 70000,
+          "member_price": 61600,
+          "member_group_dc": "T",
+          "discount_rate": 12,
+          "url": "/product/detail.html?product_no=7925"
+        }
+      ]
+    },
+    "7858": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7858_M46_dark_runway.mp4?v=1796078849",
+      "primary_product_no": 7858,
+      "primary_name": "브런치 엣지 스트라이프 티셔츠",
+      "is_with_item_shared": false,
+      "brand": "BRUNCH",
+      "model_id": "M46",
+      "coordi_partners": [
+        {
+          "product_no": 7827,
+          "name": "브런치 크루 울 아노락",
+          "role_label": "OUTER",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261026/c9fb9c0e7af0cd81da4b1c22d5224b3d.jpg",
+          "raw_price": 121000,
+          "member_price": 106480,
+          "member_group_dc": "T",
+          "discount_rate": 12,
+          "url": "/product/detail.html?product_no=7827"
+        }
+      ]
+    },
+    "7827": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7858_M46_dark_runway.mp4?v=1796078849",
+      "primary_product_no": 7858,
+      "primary_name": "브런치 엣지 스트라이프 티셔츠",
+      "is_with_item_shared": true,
+      "brand": "BRUNCH",
+      "model_id": "M46",
+      "coordi_partners": [
+        {
+          "product_no": 7858,
+          "name": "브런치 엣지 스트라이프 티셔츠",
+          "role_label": "INNER · TOP",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261030/32222416ff52bec5de26c73b9d228bee.jpg",
+          "raw_price": 54000,
+          "member_price": 47520,
+          "member_group_dc": "T",
+          "discount_rate": 12,
+          "url": "/product/detail.html?product_no=7858"
+        }
+      ]
+    },
+    "7726": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7726__dark_runway.mp4?v=1796078849",
+      "primary_product_no": 7726,
+      "primary_name": "런던플랏 브이넥 싱글 티셔츠",
+      "is_with_item_shared": false,
+      "brand": "LONDONFLAT",
+      "model_id": "",
+      "coordi_partners": [
+        {
+          "product_no": 7729,
+          "name": "런던플랏 코듀로이 버크 팬츠",
+          "role_label": "BOTTOM",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261024/3ed8d6f5892aa6932f0f99cae4363ab7.jpg",
+          "raw_price": 99000,
+          "member_price": 87120,
+          "member_group_dc": "T",
+          "discount_rate": 12,
+          "url": "/product/detail.html?product_no=7729"
+        },
+        {
+          "product_no": 7740,
+          "name": "런던플랏 울 머플러",
+          "role_label": "ACC",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261024/3632b502fa10e7338a003cccaea142a5.jpg",
+          "raw_price": 64000,
+          "member_price": 56320,
+          "member_group_dc": "T",
+          "discount_rate": 12,
+          "url": "/product/detail.html?product_no=7740"
+        }
+      ]
+    },
+    "7740": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7726__dark_runway.mp4?v=1796078849",
+      "primary_product_no": 7726,
+      "primary_name": "런던플랏 브이넥 싱글 티셔츠",
+      "is_with_item_shared": true,
+      "brand": "LONDONFLAT",
+      "model_id": "",
+      "coordi_partners": [
+        {
+          "product_no": 7726,
+          "name": "런던플랏 브이넥 싱글 티셔츠",
+          "role_label": "INNER · TOP",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261024/c27aa7c0c371e4d9192c3f51c9b73e3f.jpg",
+          "raw_price": 56000,
+          "member_price": 49280,
+          "member_group_dc": "T",
+          "discount_rate": 12,
+          "url": "/product/detail.html?product_no=7726"
+        },
+        {
+          "product_no": 7729,
+          "name": "런던플랏 코듀로이 버크 팬츠",
+          "role_label": "BOTTOM",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261024/3ed8d6f5892aa6932f0f99cae4363ab7.jpg",
+          "raw_price": 99000,
+          "member_price": 87120,
+          "member_group_dc": "T",
+          "discount_rate": 12,
+          "url": "/product/detail.html?product_no=7729"
+        }
+      ]
+    },
+    "7729": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7726__dark_runway.mp4?v=1796078849",
+      "primary_product_no": 7726,
+      "primary_name": "런던플랏 브이넥 싱글 티셔츠",
+      "is_with_item_shared": true,
+      "brand": "LONDONFLAT",
+      "model_id": "",
+      "coordi_partners": [
+        {
+          "product_no": 7726,
+          "name": "런던플랏 브이넥 싱글 티셔츠",
+          "role_label": "INNER · TOP",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261024/c27aa7c0c371e4d9192c3f51c9b73e3f.jpg",
+          "raw_price": 56000,
+          "member_price": 49280,
+          "member_group_dc": "T",
+          "discount_rate": 12,
+          "url": "/product/detail.html?product_no=7726"
+        },
+        {
+          "product_no": 7740,
+          "name": "런던플랏 울 머플러",
+          "role_label": "ACC",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261024/3632b502fa10e7338a003cccaea142a5.jpg",
+          "raw_price": 64000,
+          "member_price": 56320,
+          "member_group_dc": "T",
+          "discount_rate": 12,
+          "url": "/product/detail.html?product_no=7740"
+        }
+      ]
+    },
+    "7982": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7982_M46_dark_runway.mp4?v=1796078849",
+      "primary_product_no": 7982,
+      "primary_name": "브런치 플리스 스커트",
+      "is_with_item_shared": false,
+      "brand": "BRUNCH",
+      "model_id": "M46",
+      "coordi_partners": [
+        {
+          "product_no": 7951,
+          "name": "브런치 마가렛 퍼 자켓",
+          "role_label": "OUTER",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261119/290b2f04d4dcca63073bebbbf63b29b5.jpg",
+          "raw_price": 254000,
+          "member_price": 223520,
+          "member_group_dc": "T",
+          "discount_rate": 12,
+          "url": "/product/detail.html?product_no=7951"
+        },
+        {
+          "product_no": 7983,
+          "name": "브런치 노바 V넥 니트",
+          "role_label": "INNER · TOP",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261127/c19b7e22e129afaa67c59fde8342a907.jpg",
+          "raw_price": 92000,
+          "member_price": 80960,
+          "member_group_dc": "T",
+          "discount_rate": 12,
+          "url": "/product/detail.html?product_no=7983"
+        }
+      ]
+    },
+    "7951": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7982_M46_dark_runway.mp4?v=1796078849",
+      "primary_product_no": 7982,
+      "primary_name": "브런치 플리스 스커트",
+      "is_with_item_shared": true,
+      "brand": "BRUNCH",
+      "model_id": "M46",
+      "coordi_partners": [
+        {
+          "product_no": 7983,
+          "name": "브런치 노바 V넥 니트",
+          "role_label": "INNER · TOP",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261127/c19b7e22e129afaa67c59fde8342a907.jpg",
+          "raw_price": 92000,
+          "member_price": 80960,
+          "member_group_dc": "T",
+          "discount_rate": 12,
+          "url": "/product/detail.html?product_no=7983"
+        },
+        {
+          "product_no": 7982,
+          "name": "브런치 플리스 스커트",
+          "role_label": "BOTTOM",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261127/3ca6368e1cdecc71b45993e1fa8295b5.jpg",
+          "raw_price": 46000,
+          "member_price": 40480,
+          "member_group_dc": "T",
+          "discount_rate": 12,
+          "url": "/product/detail.html?product_no=7982"
+        }
+      ]
+    },
+    "7983": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7982_M46_dark_runway.mp4?v=1796078849",
+      "primary_product_no": 7982,
+      "primary_name": "브런치 플리스 스커트",
+      "is_with_item_shared": true,
+      "brand": "BRUNCH",
+      "model_id": "M46",
+      "coordi_partners": [
+        {
+          "product_no": 7951,
+          "name": "브런치 마가렛 퍼 자켓",
+          "role_label": "OUTER",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261119/290b2f04d4dcca63073bebbbf63b29b5.jpg",
+          "raw_price": 254000,
+          "member_price": 223520,
+          "member_group_dc": "T",
+          "discount_rate": 12,
+          "url": "/product/detail.html?product_no=7951"
+        },
+        {
+          "product_no": 7982,
+          "name": "브런치 플리스 스커트",
+          "role_label": "BOTTOM",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261127/3ca6368e1cdecc71b45993e1fa8295b5.jpg",
+          "raw_price": 46000,
+          "member_price": 40480,
+          "member_group_dc": "T",
+          "discount_rate": 12,
+          "url": "/product/detail.html?product_no=7982"
+        }
+      ]
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-01T07:47:14+09:00",
+    "synced_at_kst": "2026-12-01T07:47:32+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7975,
@@ -4368,8 +4753,8 @@
     "best30_matched_video_count": 25,
     "guard_padded_count": 0,
     "main_items_count": 25,
-    "archive_items_count": 62,
-    "pdp_videos_total_count": 121,
+    "archive_items_count": 66,
+    "pdp_videos_total_count": 132,
     "pdp_primary_nos": [
       7036,
       7335,
@@ -4381,6 +4766,7 @@
       7714,
       7715,
       7717,
+      7726,
       7760,
       7772,
       7777,
@@ -4393,9 +4779,11 @@
       7846,
       7852,
       7853,
+      7858,
       7865,
       7870,
       7872,
+      7882,
       7891,
       7893,
       7896,
@@ -4432,6 +4820,7 @@
       7976,
       7977,
       7978,
+      7982,
       7987
     ],
     "pdp_with_item_shared_nos": [
@@ -4451,6 +4840,8 @@
       7695,
       7699,
       7704,
+      7729,
+      7740,
       7756,
       7771,
       7793,
@@ -4460,6 +4851,8 @@
       7816,
       7819,
       7824,
+      7825,
+      7827,
       7830,
       7831,
       7834,
@@ -4483,16 +4876,19 @@
       7910,
       7913,
       7914,
+      7925,
       7943,
       7944,
       7945,
       7946,
+      7951,
       7956,
       7960,
       7961,
       7970,
       7973,
       7980,
+      7983,
       7999
     ]
   },
