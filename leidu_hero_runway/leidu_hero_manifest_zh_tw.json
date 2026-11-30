@@ -1107,6 +1107,61 @@
       "coordi_partner_nos": [
         7956
       ]
+    },
+    {
+      "product_no": 7882,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 莫斯牛仔褲 (1色)",
+      "price": "NT$2,000",
+      "url": "/product/detail.html?product_no=7882",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7882_M46_dark_runway.mp4?v=1796078849",
+      "raw_price": 2000,
+      "coordi_partner_nos": [
+        7925,
+        7825
+      ]
+    },
+    {
+      "product_no": 7858,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 個性條紋T恤 (3色)",
+      "price": "NT$1,333",
+      "url": "/product/detail.html?product_no=7858",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7858_M46_dark_runway.mp4?v=1796078849",
+      "raw_price": 1333,
+      "coordi_partner_nos": [
+        7827
+      ]
+    },
+    {
+      "product_no": 7726,
+      "model_id": "",
+      "brand": "LONDONFLAT",
+      "name": "LONDONFLAT V領單面針織T恤 (3色)",
+      "price": "NT$1,383",
+      "url": "/product/detail.html?product_no=7726",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7726__dark_runway.mp4?v=1796078849",
+      "raw_price": 1383,
+      "coordi_partner_nos": [
+        7740,
+        7729
+      ]
+    },
+    {
+      "product_no": 7982,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 刷毛半身裙 (3色)",
+      "price": "NT$1,136",
+      "url": "/product/detail.html?product_no=7982",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7982_M46_dark_runway.mp4?v=1796078849",
+      "raw_price": 1136,
+      "coordi_partner_nos": [
+        7951,
+        7983
+      ]
     }
   ],
   "pdp_videos": {
@@ -4297,10 +4352,340 @@
           "url": "/product/detail.html?product_no=7956"
         }
       ]
+    },
+    "7882": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7882_M46_dark_runway.mp4?v=1796078849",
+      "primary_product_no": 7882,
+      "primary_name": "BRUNCH 莫斯牛仔褲 (1色)",
+      "is_with_item_shared": false,
+      "brand": "BRUNCH",
+      "model_id": "M46",
+      "coordi_partners": [
+        {
+          "product_no": 7825,
+          "name": "BRUNCH 插肩袖T恤 (3色)",
+          "role_label": "INNER · TOP",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261026/7ec94779a8cb6757625bc4e0de036eed.jpg",
+          "raw_price": 1408,
+          "member_price": 1338,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7825"
+        },
+        {
+          "product_no": 7925,
+          "name": "BRUNCH Leon 韓系質感絲滑領巾 (5色)",
+          "role_label": "ACC",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261113/0c6631f353acc120e9ae59aa68dc0b27.jpg",
+          "raw_price": 1729,
+          "member_price": 1643,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7925"
+        }
+      ]
+    },
+    "7925": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7882_M46_dark_runway.mp4?v=1796078849",
+      "primary_product_no": 7882,
+      "primary_name": "BRUNCH 莫斯牛仔褲 (1色)",
+      "is_with_item_shared": true,
+      "brand": "BRUNCH",
+      "model_id": "M46",
+      "coordi_partners": [
+        {
+          "product_no": 7825,
+          "name": "BRUNCH 插肩袖T恤 (3色)",
+          "role_label": "INNER · TOP",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261026/7ec94779a8cb6757625bc4e0de036eed.jpg",
+          "raw_price": 1408,
+          "member_price": 1338,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7825"
+        },
+        {
+          "product_no": 7882,
+          "name": "BRUNCH 莫斯牛仔褲 (1色)",
+          "role_label": "BOTTOM",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261106/b9c43d25670859785720618db606906f.jpg",
+          "raw_price": 2000,
+          "member_price": 1900,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7882"
+        }
+      ]
+    },
+    "7825": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7882_M46_dark_runway.mp4?v=1796078849",
+      "primary_product_no": 7882,
+      "primary_name": "BRUNCH 莫斯牛仔褲 (1色)",
+      "is_with_item_shared": true,
+      "brand": "BRUNCH",
+      "model_id": "M46",
+      "coordi_partners": [
+        {
+          "product_no": 7882,
+          "name": "BRUNCH 莫斯牛仔褲 (1色)",
+          "role_label": "BOTTOM",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261106/b9c43d25670859785720618db606906f.jpg",
+          "raw_price": 2000,
+          "member_price": 1900,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7882"
+        },
+        {
+          "product_no": 7925,
+          "name": "BRUNCH Leon 韓系質感絲滑領巾 (5色)",
+          "role_label": "ACC",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261113/0c6631f353acc120e9ae59aa68dc0b27.jpg",
+          "raw_price": 1729,
+          "member_price": 1643,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7925"
+        }
+      ]
+    },
+    "7858": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7858_M46_dark_runway.mp4?v=1796078849",
+      "primary_product_no": 7858,
+      "primary_name": "BRUNCH 個性條紋T恤 (3色)",
+      "is_with_item_shared": false,
+      "brand": "BRUNCH",
+      "model_id": "M46",
+      "coordi_partners": [
+        {
+          "product_no": 7827,
+          "name": "BRUNCH Crew 羊毛混紡半開襟連帽套頭衫 (2色)",
+          "role_label": "OUTER",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261026/c9fb9c0e7af0cd81da4b1c22d5224b3d.jpg",
+          "raw_price": 2988,
+          "member_price": 2839,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7827"
+        }
+      ]
+    },
+    "7827": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7858_M46_dark_runway.mp4?v=1796078849",
+      "primary_product_no": 7858,
+      "primary_name": "BRUNCH 個性條紋T恤 (3色)",
+      "is_with_item_shared": true,
+      "brand": "BRUNCH",
+      "model_id": "M46",
+      "coordi_partners": [
+        {
+          "product_no": 7858,
+          "name": "BRUNCH 個性條紋T恤 (3色)",
+          "role_label": "INNER · TOP",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261030/32222416ff52bec5de26c73b9d228bee.jpg",
+          "raw_price": 1333,
+          "member_price": 1267,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7858"
+        }
+      ]
+    },
+    "7726": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7726__dark_runway.mp4?v=1796078849",
+      "primary_product_no": 7726,
+      "primary_name": "LONDONFLAT V領單面針織T恤 (3色)",
+      "is_with_item_shared": false,
+      "brand": "LONDONFLAT",
+      "model_id": "",
+      "coordi_partners": [
+        {
+          "product_no": 7729,
+          "name": "LONDONFLAT Burke 燈芯絨休閒長褲 (2色)",
+          "role_label": "BOTTOM",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261024/3ed8d6f5892aa6932f0f99cae4363ab7.jpg",
+          "raw_price": 2445,
+          "member_price": 2323,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7729"
+        },
+        {
+          "product_no": 7740,
+          "name": "LONDONFLAT 羊毛混紡保暖圍巾 (單色)",
+          "role_label": "ACC",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261024/3632b502fa10e7338a003cccaea142a5.jpg",
+          "raw_price": 1580,
+          "member_price": 1501,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7740"
+        }
+      ]
+    },
+    "7740": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7726__dark_runway.mp4?v=1796078849",
+      "primary_product_no": 7726,
+      "primary_name": "LONDONFLAT V領單面針織T恤 (3色)",
+      "is_with_item_shared": true,
+      "brand": "LONDONFLAT",
+      "model_id": "",
+      "coordi_partners": [
+        {
+          "product_no": 7726,
+          "name": "LONDONFLAT V領單面針織T恤 (3色)",
+          "role_label": "INNER · TOP",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261024/c27aa7c0c371e4d9192c3f51c9b73e3f.jpg",
+          "raw_price": 1383,
+          "member_price": 1314,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7726"
+        },
+        {
+          "product_no": 7729,
+          "name": "LONDONFLAT Burke 燈芯絨休閒長褲 (2色)",
+          "role_label": "BOTTOM",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261024/3ed8d6f5892aa6932f0f99cae4363ab7.jpg",
+          "raw_price": 2445,
+          "member_price": 2323,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7729"
+        }
+      ]
+    },
+    "7729": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7726__dark_runway.mp4?v=1796078849",
+      "primary_product_no": 7726,
+      "primary_name": "LONDONFLAT V領單面針織T恤 (3色)",
+      "is_with_item_shared": true,
+      "brand": "LONDONFLAT",
+      "model_id": "",
+      "coordi_partners": [
+        {
+          "product_no": 7726,
+          "name": "LONDONFLAT V領單面針織T恤 (3色)",
+          "role_label": "INNER · TOP",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261024/c27aa7c0c371e4d9192c3f51c9b73e3f.jpg",
+          "raw_price": 1383,
+          "member_price": 1314,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7726"
+        },
+        {
+          "product_no": 7740,
+          "name": "LONDONFLAT 羊毛混紡保暖圍巾 (單色)",
+          "role_label": "ACC",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261024/3632b502fa10e7338a003cccaea142a5.jpg",
+          "raw_price": 1580,
+          "member_price": 1501,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7740"
+        }
+      ]
+    },
+    "7982": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7982_M46_dark_runway.mp4?v=1796078849",
+      "primary_product_no": 7982,
+      "primary_name": "BRUNCH 刷毛半身裙 (3色)",
+      "is_with_item_shared": false,
+      "brand": "BRUNCH",
+      "model_id": "M46",
+      "coordi_partners": [
+        {
+          "product_no": 7951,
+          "name": "BRUNCH Margaret 質感剪裁環保皮草外套 (單色)",
+          "role_label": "OUTER",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261119/290b2f04d4dcca63073bebbbf63b29b5.jpg",
+          "raw_price": 6272,
+          "member_price": 5959,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7951"
+        },
+        {
+          "product_no": 7983,
+          "name": "BRUNCH Nova V領針織上衣 (5色)",
+          "role_label": "INNER · TOP",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261127/c19b7e22e129afaa67c59fde8342a907.jpg",
+          "raw_price": 2272,
+          "member_price": 2159,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7983"
+        }
+      ]
+    },
+    "7951": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7982_M46_dark_runway.mp4?v=1796078849",
+      "primary_product_no": 7982,
+      "primary_name": "BRUNCH 刷毛半身裙 (3色)",
+      "is_with_item_shared": true,
+      "brand": "BRUNCH",
+      "model_id": "M46",
+      "coordi_partners": [
+        {
+          "product_no": 7983,
+          "name": "BRUNCH Nova V領針織上衣 (5色)",
+          "role_label": "INNER · TOP",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261127/c19b7e22e129afaa67c59fde8342a907.jpg",
+          "raw_price": 2272,
+          "member_price": 2159,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7983"
+        },
+        {
+          "product_no": 7982,
+          "name": "BRUNCH 刷毛半身裙 (3色)",
+          "role_label": "BOTTOM",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261127/3ca6368e1cdecc71b45993e1fa8295b5.jpg",
+          "raw_price": 1136,
+          "member_price": 1080,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7982"
+        }
+      ]
+    },
+    "7983": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7982_M46_dark_runway.mp4?v=1796078849",
+      "primary_product_no": 7982,
+      "primary_name": "BRUNCH 刷毛半身裙 (3色)",
+      "is_with_item_shared": true,
+      "brand": "BRUNCH",
+      "model_id": "M46",
+      "coordi_partners": [
+        {
+          "product_no": 7951,
+          "name": "BRUNCH Margaret 質感剪裁環保皮草外套 (單色)",
+          "role_label": "OUTER",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261119/290b2f04d4dcca63073bebbbf63b29b5.jpg",
+          "raw_price": 6272,
+          "member_price": 5959,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7951"
+        },
+        {
+          "product_no": 7982,
+          "name": "BRUNCH 刷毛半身裙 (3色)",
+          "role_label": "BOTTOM",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261127/3ca6368e1cdecc71b45993e1fa8295b5.jpg",
+          "raw_price": 1136,
+          "member_price": 1080,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7982"
+        }
+      ]
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-01T07:47:14+09:00",
+    "synced_at_kst": "2026-12-01T07:47:32+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7975,
@@ -4368,8 +4753,8 @@
     "best30_matched_video_count": 25,
     "guard_padded_count": 0,
     "main_items_count": 25,
-    "archive_items_count": 62,
-    "pdp_videos_total_count": 121,
+    "archive_items_count": 66,
+    "pdp_videos_total_count": 132,
     "pdp_primary_nos": [
       7036,
       7335,
@@ -4381,6 +4766,7 @@
       7714,
       7715,
       7717,
+      7726,
       7760,
       7772,
       7777,
@@ -4393,9 +4779,11 @@
       7846,
       7852,
       7853,
+      7858,
       7865,
       7870,
       7872,
+      7882,
       7891,
       7893,
       7896,
@@ -4432,6 +4820,7 @@
       7976,
       7977,
       7978,
+      7982,
       7987
     ],
     "pdp_with_item_shared_nos": [
@@ -4451,6 +4840,8 @@
       7695,
       7699,
       7704,
+      7729,
+      7740,
       7756,
       7771,
       7793,
@@ -4460,6 +4851,8 @@
       7816,
       7819,
       7824,
+      7825,
+      7827,
       7830,
       7831,
       7834,
@@ -4483,16 +4876,19 @@
       7910,
       7913,
       7914,
+      7925,
       7943,
       7944,
       7945,
       7946,
+      7951,
       7956,
       7960,
       7961,
       7970,
       7973,
       7980,
+      7983,
       7999
     ]
   },
