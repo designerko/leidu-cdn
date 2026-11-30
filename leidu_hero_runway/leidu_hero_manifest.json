@@ -4300,7 +4300,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-11-30T14:13:20+09:00",
+    "synced_at_kst": "2026-11-30T14:29:24+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7975,
@@ -4334,6 +4334,12 @@
       7323
     ],
     "weekly_best30_product_nos": [
+      7849,
+      7858,
+      7882,
+      7891,
+      7907,
+      7335,
       7962,
       7823,
       7715,
@@ -4354,16 +4360,10 @@
       7973,
       7974,
       7958,
-      7952,
       7946,
       7899,
       7908,
-      7831,
-      7987,
-      7950,
-      7942,
-      7944,
-      7913
+      7944
     ],
     "best30_matched_video_count": 25,
     "guard_padded_count": 0,
