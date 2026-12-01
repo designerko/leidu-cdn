@@ -1,46 +1,3 @@
-/* LEIDU Shop7 Traditional Chinese Webfont (Noto Sans TC / PingFang TC), Title & Board Banner Fix */
-(function () {
-  'use strict';
-  if (window.__leiduTwFontAndBoardBooted) return;
-  window.__leiduTwFontAndBoardBooted = true;
-  function applyTwHeadFixes() {
-    var h = document.head || document.getElementsByTagName('head')[0] || document.documentElement;
-    if (h && !document.getElementById('leidu-tw-noto-tc-font')) {
-      var pc1 = document.createElement('link');
-      pc1.rel = 'preconnect';
-      pc1.href = 'https://fonts.googleapis.com';
-      var pc2 = document.createElement('link');
-      pc2.rel = 'preconnect';
-      pc2.href = 'https://fonts.gstatic.com';
-      pc2.crossOrigin = 'anonymous';
-      var lk = document.createElement('link');
-      lk.id = 'leidu-tw-noto-tc-font';
-      lk.rel = 'stylesheet';
-      lk.href = 'https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600;700&display=swap';
-      h.appendChild(pc1);
-      h.appendChild(pc2);
-      h.appendChild(lk);
-    }
-    if (h && !document.getElementById('leidu-tw-font-board-fix')) {
-      var st = document.createElement('style');
-      st.id = 'leidu-tw-font-board-fix';
-      st.textContent = [
-        'html, body, button, input, select, textarea, #wrap, #header, #container, #contents, #footer, #mCafe24Order, .leidu-bpop-modal, .leidu-mag-issue, .leidu-mag-notice-post, .xans-board-listpackage, .xans-product-detail, .prdList { font-family: "PingFang TC", "Noto Sans TC", -apple-system, BlinkMacSystemFont, "Microsoft JhengHei", "Heiti TC", sans-serif !important; }',
-        '.leidu-bpop-logo, .topLogo a, #header .logo a { font-family: Georgia, "Times New Roman", serif !important; }',
-        'img[src*="img_board"], .xans-board-title p.imgArea { display: none !important; }'
-      ].join('\n');
-      h.appendChild(st);
-    }
-    if (document.title && document.title.trim() === 'LEIDU') {
-      document.title = 'LEIDU 韓國女裝官方旗艦店 | 首爾直營實穿美學';
-    }
-  }
-  applyTwHeadFixes();
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', applyTwHeadFixes, { once: true });
-  }
-  window.addEventListener('load', applyTwHeadFixes, { once: true });
-})();
 /* LEIDU Shop7 Pre-DOMContentLoaded Checkout i18n & Dialog Guard (WL-476) */
 (function () {
   'use strict';
@@ -211,7 +168,7 @@ window.LEIDU_EASYPAY_CAMPAIGN_ENABLED=false;
     if(target&&tierInfo.sessionStale){
       var host=document.querySelector('#contents,main')||document.body;
       if(host){
-        if(!banner){banner=document.createElement('aside');banner.id='leidu-session-refresh-banner';banner.setAttribute('role','status');banner.style.cssText='box-sizing:border-box;max-width:100%;margin:16px 0;padding:14px 16px;border:1px solid #baa17c;background:#fff8eb;color:#3c3020;font-size:14px;line-height:1.7;overflow-wrap:anywhere';host.insertBefore(banner,host.firstChild);}
+        if(!banner){banner=document.createElement('aside');banner.id='leidu-session-refresh-banner';banner.setAttribute('role','status');banner.style.cssText='box-sizing:border-box;max-width:100%;margin:16px 0;padding:14px 16px;border:1px solid #111111;background:#FAFAFA;color:#111111;font-size:14px;line-height:1.7;overflow-wrap:anywhere';host.insertBefore(banner,host.firstChild);}
         if(banner.dataset.membershipSignature!==signature){banner.dataset.membershipSignature=signature;
         banner.textContent='⚡ 已升等為 '+tierInfo.gradeName+'（常態 '+tierInfo.rate+'% 折扣）！欲於結帳金額套用 '+tierInfo.rate+'% 優惠，請點此 ';
         var link=document.createElement('a');link.href=__leiduShopHref__('/exec/front/Member/logout/?returnUrl=' + encodeURIComponent(__leiduShopHref__('/member/login.html')));link.textContent='🔄 重新登入立即套用最新等級';link.style.cssText='color:inherit;font-weight:700;text-decoration:underline';banner.appendChild(link);banner.appendChild(document.createTextNode(' >'));}
@@ -233,15 +190,15 @@ window.LEIDU_EASYPAY_CAMPAIGN_ENABLED=false;
   root.classList.toggle('leidu-is-guest',!member);
   root.classList.toggle('leidu-wl150-express-guard',/\/product\/detail\.html$|\/order\/basket\.html$/.test(location.pathname) || !!document.querySelector('.xans-product-detail,.xans-order-basketpackage'));
   var st=document.createElement('style'); st.id='leidu-wl150-wl151-boutique-style';
-  st.textContent="/* WL150: private list prices for guests */\nhtml.leidu-is-guest body #contents .prdList li .description .spec li.leidu-member-price-row,\nhtml.leidu-is-guest .leidu-mbp-wrap .leidu-hero-benefit-row,\nhtml.leidu-is-guest body #contents .xans-product-detail .infoArea .info_table .leidu-pdp-benefit-wrap,\nhtml.leidu-is-guest body #contents .xans-product-detail .infoArea .leidu-pdp-total-benefit,\nhtml.leidu-is-guest #leidu-wl349-guest-lock-card{display:none!important}\nhtml.leidu-is-guest body #contents .prdList li .description .spec li.leidu-orig-price-muted{color:#000!important;opacity:1!important;font-weight:400!important;text-decoration:none!important;text-decoration-line:none!important}\nhtml.leidu-is-guest body #contents .prdList li .description .spec li.leidu-orig-price-muted > span:not(.title):not(.leidu-price-badges):not(.leidu-free-shipping-badge):not(#span_product_tax_type_text),\nhtml.leidu-is-guest body #contents .prdList li .description .spec li.leidu-orig-price-muted > span:not(.title):not(.leidu-price-badges):not(.leidu-free-shipping-badge):not(#span_product_tax_type_text) > span:not(.leidu-price-badges):not(.leidu-free-shipping-badge){text-decoration:none!important;text-decoration-line:none!important;text-decoration-color:currentColor!important;text-decoration-thickness:auto!important;color:#000!important;font-size:13px!important;line-height:20px!important;opacity:1!important;font-weight:400!important}\nhtml.leidu-is-guest .leidu-mbp-wrap .leidu-hero-orig{text-decoration:none!important;color:#FAF7F2!important;opacity:.96!important;font-size:13.5px!important;font-weight:600!important}\nhtml.leidu-is-guest .leidu-mbp-wrap .leidu-hero-orig::after{content:\" →\";font-style:normal;opacity:.75}\n/* WL151: sticky-buy clearance */\nhtml body .moveToTop_module,html body .moveToTop_module.visible{position:fixed!important;top:auto!important;right:14px!important;bottom:calc(74px + env(safe-area-inset-bottom,0px))!important;transform:none!important;transition:opacity .3s!important;margin:0!important}\nhtml body:has(#leidu-messenger[open]) .moveToTop_module{display:none!important}\nhtml.leidu-is-login body #contents ul.snsArea > li.btn_kakao{order:-1}\nhtml.leidu-is-login body #contents ul.snsArea > li.btn_kakao > a{background:#FEE500!important;color:#191919!important;border-color:#E5CE00!important;font-weight:700!important;order:-1}\nhtml.leidu-is-login body #contents ul.snsArea > li.btn_kakao > a *{color:#191919!important}\nhtml body #leidu-kakao-sync-login-guide{margin:12px 0 0!important;font-size:12px!important;line-height:1.65!important;color:#5B5146!important;font-weight:400!important;word-break:keep-all!important;overflow-wrap:anywhere!important;text-align:left!important}\n@media(max-width:767px){\nhtml.leidu-is-guest body #contents .prdList li .description .spec li.leidu-orig-price-muted > span:not(.title):not(.leidu-price-badges):not(.leidu-free-shipping-badge):not(#span_product_tax_type_text),\nhtml.leidu-is-guest body #contents .prdList li .description .spec li.leidu-orig-price-muted > span:not(.title):not(.leidu-price-badges):not(.leidu-free-shipping-badge):not(#span_product_tax_type_text) > span:not(.leidu-price-badges):not(.leidu-free-shipping-badge){font-size:12px!important;line-height:18px!important}\nhtml.leidu-has-sticky-buy body .moveToTop_module{bottom:calc(max(76px,var(--leidu-sticky-buy-clearance,76px)) + 56px + env(safe-area-inset-bottom,0px))!important}\n}\nhtml.leidu-is-member.leidu-wl150-express-guard #NaverChk_Button,html.leidu-is-member.leidu-wl150-express-guard #NPAY_BUTTON_BOX_ID,html.leidu-is-member.leidu-wl150-express-guard .npay_storebtn_bx,html.leidu-is-member.leidu-wl150-express-guard #kakao-checkout-button,html.leidu-is-member.leidu-wl150-express-guard #appPaymentButtonBox,html.leidu-is-member.leidu-wl150-express-guard .leidu-express-payments,html.leidu-is-member.leidu-wl150-express-guard #leidu-express-pay-notice{display:none!important}\n";
+  st.textContent="/* WL150: private list prices for guests */\nhtml.leidu-is-guest body #contents .prdList li .description .spec li.leidu-member-price-row,\nhtml.leidu-is-guest .leidu-mbp-wrap .leidu-hero-benefit-row,\nhtml.leidu-is-guest body #contents .xans-product-detail .infoArea .info_table .leidu-pdp-benefit-wrap,\nhtml.leidu-is-guest body #contents .xans-product-detail .infoArea .leidu-pdp-total-benefit,\nhtml.leidu-is-guest #leidu-wl349-guest-lock-card{display:none!important}\nhtml.leidu-is-guest body #contents .prdList li .description .spec li.leidu-orig-price-muted{color:#000!important;opacity:1!important;font-weight:400!important;text-decoration:none!important;text-decoration-line:none!important}\nhtml.leidu-is-guest body #contents .prdList li .description .spec li.leidu-orig-price-muted > span:not(.title):not(.leidu-price-badges):not(.leidu-free-shipping-badge):not(#span_product_tax_type_text),\nhtml.leidu-is-guest body #contents .prdList li .description .spec li.leidu-orig-price-muted > span:not(.title):not(.leidu-price-badges):not(.leidu-free-shipping-badge):not(#span_product_tax_type_text) > span:not(.leidu-price-badges):not(.leidu-free-shipping-badge){text-decoration:none!important;text-decoration-line:none!important;text-decoration-color:currentColor!important;text-decoration-thickness:auto!important;color:#000!important;font-size:13px!important;line-height:20px!important;opacity:1!important;font-weight:400!important}\nhtml.leidu-is-guest .leidu-mbp-wrap .leidu-hero-orig{text-decoration:none!important;color:#FAF7F2!important;opacity:.96!important;font-size:13.5px!important;font-weight:600!important}\nhtml.leidu-is-guest .leidu-mbp-wrap .leidu-hero-orig::after{content:\" →\";font-style:normal;opacity:.75}\n/* WL151: sticky-buy clearance */\nhtml body .moveToTop_module,html body .moveToTop_module.visible{position:fixed!important;top:auto!important;right:14px!important;bottom:calc(74px + env(safe-area-inset-bottom,0px))!important;transform:none!important;transition:opacity .3s!important;margin:0!important}\nhtml body:has(#leidu-messenger[open]) .moveToTop_module{display:none!important}\nhtml.leidu-is-login body #contents ul.snsArea > li.btn_kakao{order:-1}\nhtml.leidu-is-login body #contents ul.snsArea > li.btn_kakao > a{background:#FEE500!important;color:#191919!important;border-color:#E5CE00!important;font-weight:700!important;order:-1}\nhtml.leidu-is-login body #contents ul.snsArea > li.btn_kakao > a *{color:#191919!important}\nhtml body #leidu-kakao-sync-login-guide{margin:12px 0 0!important;font-size:12px!important;line-height:1.65!important;color:#666666!important;font-weight:400!important;word-break:keep-all!important;overflow-wrap:anywhere!important;text-align:left!important}\n@media(max-width:767px){\nhtml.leidu-is-guest body #contents .prdList li .description .spec li.leidu-orig-price-muted > span:not(.title):not(.leidu-price-badges):not(.leidu-free-shipping-badge):not(#span_product_tax_type_text),\nhtml.leidu-is-guest body #contents .prdList li .description .spec li.leidu-orig-price-muted > span:not(.title):not(.leidu-price-badges):not(.leidu-free-shipping-badge):not(#span_product_tax_type_text) > span:not(.leidu-price-badges):not(.leidu-free-shipping-badge){font-size:12px!important;line-height:18px!important}\nhtml.leidu-has-sticky-buy body .moveToTop_module{bottom:calc(max(76px,var(--leidu-sticky-buy-clearance,76px)) + 56px + env(safe-area-inset-bottom,0px))!important}\n}\nhtml.leidu-is-member.leidu-wl150-express-guard #NaverChk_Button,html.leidu-is-member.leidu-wl150-express-guard #NPAY_BUTTON_BOX_ID,html.leidu-is-member.leidu-wl150-express-guard .npay_storebtn_bx,html.leidu-is-member.leidu-wl150-express-guard #kakao-checkout-button,html.leidu-is-member.leidu-wl150-express-guard #appPaymentButtonBox,html.leidu-is-member.leidu-wl150-express-guard .leidu-express-payments,html.leidu-is-member.leidu-wl150-express-guard #leidu-express-pay-notice{display:none!important}\n";
   (document.head || root).appendChild(st);
 })();
 /* LEIDU Official Mall Funnel Upgrade v2 (WL-43, 2026-11-16) */
 (function () {
   'use strict';
-  var POPUP_CSS = ".leidu-bpop-backdrop {\n  position: fixed;\n  inset: 0;\n  z-index: 9990;\n  display: none;\n  align-items: center;\n  justify-content: center;\n  padding: 16px;\n  background: rgba(8, 7, 6, 0.72);\n  backdrop-filter: blur(8px);\n  -webkit-backdrop-filter: blur(8px);\n  box-sizing: border-box;\n}\n.leidu-bpop-backdrop.is-open {\n  display: flex;\n}\n.leidu-bpop-modal {\n  position: relative;\n  width: 100%;\n  max-width: 468px;\n  max-height: calc(100svh - 28px);\n  background: #0C0B0A url(\"https://designerko.github.io/leidu-cdn/leidu_promo_assets/winter_soap_and_water_1.webp\") center 24% / cover no-repeat;\n  border: 1.5px solid rgba(232, 204, 158, 0.42);\n  box-shadow: 0 32px 84px rgba(0, 0, 0, 0.72);\n  overflow: hidden;\n  display: flex;\n  flex-direction: column;\n  font-family: \"Pretendard\", \"Apple SD Gothic Neo\", -apple-system, BlinkMacSystemFont, \"Noto Sans KR\", sans-serif;\n  word-break: keep-all;\n  color: #FFFFFF;\n  -webkit-font-smoothing: antialiased;\n}\n.leidu-bpop-modal::before {\n  content: \"\";\n  position: absolute;\n  inset: 0;\n  background: linear-gradient(180deg, rgba(12, 11, 10, 0.80) 0%, rgba(12, 11, 10, 0.86) 46%, rgba(10, 9, 8, 0.97) 100%);\n  pointer-events: none;\n  z-index: 0;\n}\n.leidu-bpop-modal > * {\n  position: relative;\n  z-index: 1;\n}\n.leidu-bpop-scroll {\n  overflow-y: auto;\n  -webkit-overflow-scrolling: touch;\n  flex: 1 1 auto;\n  padding: 26px 26px 22px;\n}\n.leidu-bpop-topclose {\n  position: absolute;\n  top: 18px;\n  right: 18px;\n  z-index: 5;\n  width: 34px;\n  height: 34px;\n  border: 1px solid rgba(243, 217, 176, 0.36);\n  border-radius: 50%;\n  background: rgba(12, 11, 10, 0.68);\n  color: #FFFFFF;\n  font-size: 19px;\n  line-height: 1;\n  cursor: pointer;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n}\n.leidu-bpop-brandrow {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  padding-right: 44px;\n  padding-bottom: 16px;\n  border-bottom: 1px solid rgba(232, 204, 158, 0.26);\n}\n.leidu-bpop-logo {\n  font-family: Georgia, \"Times New Roman\", serif;\n  font-size: 18px;\n  font-weight: 600;\n  letter-spacing: 0.30em;\n  color: #FFFFFF;\n}\n.leidu-bpop-kicker {\n  font-size: 10.5px;\n  font-weight: 700;\n  letter-spacing: 0.18em;\n  color: #F3D9B0;\n  padding: 4px 10px;\n  border: 1px solid rgba(238, 210, 164, 0.58);\n  background: rgba(12, 11, 10, 0.72);\n}\n.leidu-bpop-herocopy {\n  display: block;\n  margin: 22px 0 20px;\n  text-decoration: none !important;\n}\n.leidu-bpop-headline {\n  margin: 0;\n  font-size: 30px;\n  font-weight: 800;\n  line-height: 1.26;\n  letter-spacing: -0.025em;\n  color: #FFFFFF;\n  text-shadow: 0 3px 22px rgba(0, 0, 0, 0.75);\n}\n.leidu-bpop-headline em {\n  font-style: normal;\n  color: #F6DFB7;\n}\n.leidu-bpop-summary {\n  display: flex;\n  flex-direction: column;\n  gap: 11px;\n  margin-bottom: 22px;\n}\n.leidu-bpop-row {\n  background: rgba(14, 13, 11, 0.84);\n  border: 1px solid rgba(232, 204, 158, 0.32);\n  border-left: 4px solid #E8CAA0;\n  padding: 15px 18px;\n  text-align: left;\n}\n.leidu-bpop-row strong {\n  display: block;\n  font-size: 18.5px;\n  font-weight: 800;\n  line-height: 1.32;\n  letter-spacing: -0.015em;\n  color: #FFFFFF;\n}\n.leidu-bpop-row span {\n  display: block;\n  margin-top: 4px;\n  font-size: 13.5px;\n  font-weight: 500;\n  line-height: 1.38;\n  color: #EADBC4;\n}\n.leidu-bpop-actions {\n  display: grid;\n  grid-template-columns: 1.52fr 0.82fr;\n  gap: 8px;\n}\n.leidu-bpop-btn-kakao {\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  height: 50px;\n  background: #FEE500;\n  color: #171300 !important;\n  font-size: 15px;\n  font-weight: 800;\n  letter-spacing: -0.015em;\n  text-decoration: none !important;\n  border-radius: 2px;\n  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45);\n}\n.leidu-bpop-btn-detail {\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  height: 50px;\n  background: rgba(232, 204, 158, 0.14);\n  border: 1px solid rgba(232, 204, 158, 0.54);\n  color: #F7EAD2 !important;\n  font-size: 14.5px;\n  font-weight: 700;\n  letter-spacing: -0.01em;\n  text-decoration: none !important;\n  border-radius: 2px;\n}\n.leidu-bpop-footer {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  height: 40px;\n  padding: 0 20px;\n  background: rgba(8, 7, 6, 0.94);\n  border-top: 1px solid rgba(232, 204, 158, 0.18);\n  flex-shrink: 0;\n}\n.leidu-bpop-footer button {\n  border: 0;\n  background: transparent;\n  color: rgba(250, 247, 242, 0.88);\n  font-size: 12px;\n  font-weight: 500;\n  cursor: pointer;\n  padding: 6px 4px;\n}\n.leidu-bpop-footer button:hover {\n  color: #FFFFFF;\n}\n@media (max-width: 767px) {\n  .leidu-bpop-backdrop { padding: 12px; }\n  .leidu-bpop-modal { max-width: 372px; max-height: calc(100svh - 24px); }\n  .leidu-bpop-scroll { padding: 20px 18px 18px; }\n  .leidu-bpop-topclose { top: 14px; right: 14px; width: 31px; height: 31px; font-size: 17px; }\n  .leidu-bpop-headline { font-size: 25px; }\n  .leidu-bpop-summary { gap: 9px; margin-bottom: 18px; }\n  .leidu-bpop-row { padding: 13px 14px; }\n  .leidu-bpop-row strong { font-size: 16.5px; }\n  .leidu-bpop-row span { font-size: 12.5px; }\n  .leidu-bpop-actions { grid-template-columns: 1fr; gap: 7px; }\n  .leidu-bpop-btn-kakao, .leidu-bpop-btn-detail { height: 46px; font-size: 14.5px; }\n  .leidu-bpop-footer { height: 38px; padding: 0 16px; }\n}\n/* Board #4001 typography protection against Cafe24 12px!important rule */\nhtml body #contents .xans-board-read .leidu-benefit-notice-post h2 {\n  font-size: 24px !important;\n  font-weight: 600 !important;\n  line-height: 1.35 !important;\n}\nhtml body #contents .xans-board-read .leidu-benefit-notice-post h3 {\n  font-size: 17px !important;\n  font-weight: 700 !important;\n  line-height: 1.4 !important;\n}\nhtml body #contents .xans-board-read .leidu-benefit-notice-post p,\nhtml body #contents .xans-board-read .leidu-benefit-notice-post span,\nhtml body #contents .xans-board-read .leidu-benefit-notice-post strong {\n  font-size: inherit !important;\n  line-height: inherit !important;\n}\nhtml body #contents .xans-board-read .leidu-benefit-notice-post strong {\n  font-weight: 700 !important;\n}\nhtml body #contents .xans-board-read .leidu-benefit-notice-post a.leidu-notice-cta {\n  font-size: 13.5px !important;\n  font-weight: 700 !important;\n  line-height: 1.2 !important;\n}";
-  var POPUP_HTML = "<div class=\"leidu-bpop-modal\">\n    <button type=\"button\" class=\"leidu-bpop-topclose\" data-bpop-close aria-label=\"關閉視窗\">×</button>\n    <div class=\"leidu-bpop-scroll\">\n      <div class=\"leidu-bpop-brandrow\">\n        <span class=\"leidu-bpop-logo\">LEIDU</span>\n        <span class=\"leidu-bpop-kicker\">OFFICIAL BOUTIQUE</span>\n      </div>\n      <a href=\"/benefit.html\" class=\"leidu-bpop-herocopy\" aria-label=\"LEIDU 繁體中文官方旗艦店專屬禮遇\">\n        <h3 class=\"leidu-bpop-headline\">韓國首爾官方直營<br/><em>註冊會員即享專屬禮遇</em></h3>\n      </a>\n      <div class=\"leidu-bpop-summary\">\n        <div class=\"leidu-bpop-row\">\n          <strong>5% ~ 10% 常態無上限自動折抵</strong>\n          <span>(免費註冊即享 GLOBAL WELCOME 5% · 無使用次數限制)</span>\n        </div>\n        <div class=\"leidu-bpop-row\">\n          <strong>全平台 4,000+ 真實買家評價 &amp; 實穿直播影片</strong>\n        </div>\n        <div class=\"leidu-bpop-row\">\n          <strong>單筆滿 NT$2,500 免運直郵台灣／香港</strong>\n          <span>(支援宅配到府／台灣全家超商取貨 · 未滿運費 NT$180)</span>\n        </div>\n      </div>\n      <div class=\"leidu-bpop-actions\">\n        <a href=\"/member/login.html\" class=\"leidu-bpop-btn-kakao\">免費註冊／登入 · 解鎖會員價 &gt;</a>\n        <a href=\"/benefit.html\" class=\"leidu-bpop-btn-detail\">禮遇詳情 &gt;</a>\n      </div>\n    </div>\n    <div class=\"leidu-bpop-footer\">\n      <button type=\"button\" data-bpop-hide-today>今日不再顯示</button>\n      <button type=\"button\" data-bpop-close>關閉 ×</button>\n    </div>\n  </div>";
-  var BENEFIT_CSS = "html body #contents:has(#leidu-benefit-page) {\n  width: 100% !important;\n  max-width: 100% !important;\n  margin: 0 auto !important;\n  padding: 90px 0 0 !important;\n  background: #FAF7F2 !important;\n  box-sizing: border-box;\n}\n#leidu-benefit-page {\n  color: #211C18;\n  background: #FAF7F2;\n  font-family: -apple-system, BlinkMacSystemFont, \"Apple SD Gothic Neo\", \"Pretendard\", \"Noto Sans KR\", sans-serif;\n  word-break: keep-all;\n  -webkit-font-smoothing: antialiased;\n}\n#leidu-benefit-page * {\n  box-sizing: border-box;\n}\n.leidu-bf-hero {\n  position: relative;\n  overflow: hidden;\n  background: #241D18 url(\"https://designerko.github.io/leidu-cdn/leidu_promo_assets/winter_soap_and_water_1.webp\") center 26% / cover no-repeat;\n  color: #FAF7F2;\n  padding: 102px 24px 74px;\n  text-align: center;\n  border-bottom: 1px solid rgba(226, 212, 192, 0.24);\n}\n.leidu-bf-hero::before {\n  content: \"\";\n  position: absolute;\n  inset: 0;\n  background: linear-gradient(180deg, rgba(28, 22, 18, 0.68) 0%, rgba(28, 22, 18, 0.56) 45%, rgba(28, 22, 18, 0.90) 100%);\n}\n.leidu-bf-hero-inner {\n  position: relative;\n  z-index: 1;\n  max-width: 880px;\n  margin: 0 auto;\n}\n.leidu-bf-eyebrow {\n  display: inline-flex;\n  align-items: center;\n  gap: 12px;\n  font-size: 11.5px;\n  font-weight: 600;\n  letter-spacing: 0.24em;\n  color: #E2D1B8;\n  margin-bottom: 16px;\n  text-transform: uppercase;\n}\n.leidu-bf-eyebrow::before,\n.leidu-bf-eyebrow::after {\n  content: \"\";\n  display: inline-block;\n  width: 26px;\n  height: 1px;\n  background: rgba(226, 209, 184, 0.5);\n}\n.leidu-bf-hero h1 {\n  margin: 0 0 16px;\n  font-family: \"Nanum Myeongjo\", Georgia, serif;\n  font-size: 36px;\n  font-weight: 600;\n  line-height: 1.32;\n  letter-spacing: -0.02em;\n  color: #FFFFFF;\n}\n.leidu-bf-hero-desc {\n  margin: 0 auto 24px;\n  max-width: 700px;\n  font-size: 15.5px;\n  line-height: 1.74;\n  color: rgba(250, 247, 242, 0.92);\n}\n.leidu-bf-hero-desc strong {\n  color: #FFE4B8;\n  font-weight: 700;\n}\n.leidu-bf-hero-pills {\n  display: flex;\n  flex-wrap: wrap;\n  justify-content: center;\n  gap: 8px;\n  margin: 0 auto 28px;\n}\n.leidu-bf-hero-pill {\n  display: inline-flex;\n  align-items: center;\n  padding: 6px 14px;\n  border: 1px solid rgba(226, 209, 184, 0.42);\n  background: rgba(34, 26, 20, 0.48);\n  color: #F6EFE4;\n  font-size: 12.5px;\n  font-weight: 500;\n  border-radius: 999px;\n}\n.leidu-bf-cta-group {\n  display: flex;\n  flex-wrap: wrap;\n  justify-content: center;\n  gap: 12px;\n}\n.leidu-bf-btn-kakao {\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  gap: 8px;\n  min-width: 272px;\n  height: 52px;\n  padding: 0 28px;\n  background: #FEE500;\n  color: #1F1A00 !important;\n  font-size: 14.5px;\n  font-weight: 700;\n  text-decoration: none !important;\n  border-radius: 3px;\n}\n.leidu-bf-btn-shop {\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  gap: 8px;\n  min-width: 236px;\n  height: 52px;\n  padding: 0 26px;\n  background: rgba(250, 247, 242, 0.12);\n  border: 1px solid rgba(250, 247, 242, 0.45);\n  color: #FFFFFF !important;\n  font-size: 14px;\n  font-weight: 500;\n  text-decoration: none !important;\n  border-radius: 3px;\n}\n.leidu-bf-live-status {\n  display: none;\n  margin: 22px auto 0;\n  max-width: 640px;\n  padding: 12px 18px;\n  background: rgba(36, 28, 22, 0.72);\n  border: 1px solid rgba(226, 209, 184, 0.48);\n  border-radius: 3px;\n  font-size: 13.5px;\n  line-height: 1.55;\n  color: #FAF7F2;\n}\n.leidu-bf-live-status.is-visible {\n  display: block;\n}\n.leidu-bf-container {\n  max-width: 980px;\n  margin: 0 auto;\n  padding: 64px 24px 88px;\n}\n.leidu-bf-section {\n  background: #FFFFFF;\n  border: 1px solid #E5DDD0;\n  padding: 44px 40px;\n  margin-bottom: 24px;\n}\n.leidu-bf-section.is-warm-feature {\n  background: linear-gradient(180deg, #FDFBF7 0%, #F4EDE1 100%);\n  border-color: #D8CBB8;\n}\n.leidu-bf-num {\n  display: inline-block;\n  font-size: 11.5px;\n  font-weight: 700;\n  letter-spacing: 0.18em;\n  color: #8C735B;\n  margin-bottom: 10px;\n  text-transform: uppercase;\n}\n.leidu-bf-section h2 {\n  margin: 0 0 14px;\n  font-size: 23.5px;\n  font-weight: 600;\n  line-height: 1.38;\n  letter-spacing: -0.015em;\n  color: #211C18;\n}\n.leidu-bf-lead {\n  margin: 0 0 26px;\n  font-size: 14.5px;\n  line-height: 1.75;\n  color: #4E463E;\n}\n.leidu-bf-highlights {\n  display: grid;\n  grid-template-columns: repeat(3, minmax(0, 1fr));\n  gap: 14px;\n}\n.leidu-bf-hl-card {\n  background: #FAF7F2;\n  border: 1px solid #E8E0D3;\n  padding: 20px 18px;\n}\n.leidu-bf-hl-card strong {\n  display: block;\n  font-size: 17px;\n  font-weight: 700;\n  color: #211C18;\n  margin-bottom: 6px;\n}\n.leidu-bf-hl-card span {\n  display: block;\n  font-size: 13px;\n  line-height: 1.62;\n  color: #5C544B;\n}\n.leidu-bf-compare-table {\n  width: 100%;\n  border-collapse: collapse;\n  font-size: 13.5px;\n  border-top: 1.5px solid #28201B;\n}\n.leidu-bf-compare-table th,\n.leidu-bf-compare-table td {\n  padding: 14px 16px;\n  border-bottom: 1px solid #E6DFD3;\n  text-align: left;\n  line-height: 1.6;\n  vertical-align: middle;\n}\n.leidu-bf-compare-table thead th {\n  background: #F6F1E8;\n  font-weight: 700;\n  color: #211C18;\n}\n.leidu-bf-compare-table thead th.is-ownmall {\n  background: #2B231D;\n  color: #FAF7F2;\n}\n.leidu-bf-compare-table tbody th {\n  background: #FAF7F2;\n  width: 22%;\n  font-weight: 600;\n  color: #2E2823;\n}\n.leidu-bf-compare-table tbody td.is-ss {\n  color: #6E665D;\n  width: 35%;\n}\n.leidu-bf-compare-table tbody td.is-ownmall {\n  background: #FCF9F3;\n  color: #211C18;\n  font-weight: 600;\n  width: 43%;\n}\n.leidu-bf-compare-table tbody td.is-ownmall strong {\n  color: #A63D26;\n  font-weight: 700;\n}\n.leidu-bf-tier-grid {\n  display: grid;\n  grid-template-columns: repeat(4, minmax(0, 1fr));\n  gap: 12px;\n  margin-bottom: 20px;\n}\n.leidu-bf-tier {\n  border: 1px solid #E3DACB;\n  background: #FCF9F4;\n  padding: 24px 16px;\n  text-align: center;\n}\n.leidu-bf-tier.is-top {\n  background: #2B231D;\n  border-color: #2B231D;\n  color: #FAF7F2;\n}\n.leidu-bf-tier-name {\n  font-size: 12px;\n  font-weight: 700;\n  letter-spacing: 0.16em;\n  color: #857461;\n  margin-bottom: 10px;\n}\n.leidu-bf-tier.is-top .leidu-bf-tier-name {\n  color: #DFCBB0;\n}\n.leidu-bf-tier-rate {\n  font-size: 34px;\n  font-weight: 700;\n  line-height: 1.1;\n  color: #211C18;\n  margin-bottom: 8px;\n}\n.leidu-bf-tier.is-top .leidu-bf-tier-rate {\n  color: #FFFFFF;\n}\n.leidu-bf-tier-off {\n  display: inline-block;\n  font-size: 11px;\n  font-weight: 600;\n  padding: 3px 9px;\n  border-radius: 2px;\n  background: #F9EAE5;\n  color: #A63D26;\n  margin-bottom: 12px;\n}\n.leidu-bf-tier.is-top .leidu-bf-tier-off {\n  background: rgba(223, 203, 176, 0.2);\n  color: #FFE3BD;\n}\n.leidu-bf-tier-cond {\n  font-size: 12.5px;\n  line-height: 1.5;\n  color: #5C544B;\n}\n.leidu-bf-tier.is-top .leidu-bf-tier-cond {\n  color: rgba(250, 247, 242, 0.86);\n}\n.leidu-bf-table {\n  width: 100%;\n  border-collapse: collapse;\n  font-size: 13.5px;\n  border-top: 1.5px solid #28201B;\n}\n.leidu-bf-table th,\n.leidu-bf-table td {\n  padding: 13px 14px;\n  border-bottom: 1px solid #E6DFD3;\n  text-align: left;\n  line-height: 1.55;\n}\n.leidu-bf-table th {\n  background: #FAF7F2;\n  font-weight: 600;\n  color: #2E2823;\n  width: 24%;\n}\n.leidu-bf-table td strong {\n  color: #A63D26;\n  font-weight: 700;\n}\n.leidu-bf-policy-note {\n  margin-top: 16px;\n  padding: 15px 18px;\n  background: #FAF7F2;\n  border: 1px solid #E5DDD0;\n  font-size: 12.5px;\n  line-height: 1.72;\n  color: #554D45;\n}\n.leidu-bf-policy-note strong {\n  color: #211C18;\n  font-weight: 600;\n}\n.leidu-bf-steps {\n  display: grid;\n  grid-template-columns: repeat(3, minmax(0, 1fr));\n  gap: 12px;\n  margin-bottom: 16px;\n}\n.leidu-bf-step {\n  background: #FAF7F2;\n  border: 1px solid #E5DDD0;\n  padding: 18px 16px;\n}\n.leidu-bf-step em {\n  display: inline-block;\n  font-style: normal;\n  font-size: 11px;\n  font-weight: 700;\n  letter-spacing: 0.12em;\n  color: #8C735B;\n  margin-bottom: 6px;\n}\n.leidu-bf-step strong {\n  display: block;\n  font-size: 14.5px;\n  font-weight: 600;\n  color: #211C18;\n  margin-bottom: 4px;\n}\n.leidu-bf-step span {\n  display: block;\n  font-size: 12.5px;\n  line-height: 1.6;\n  color: #5C544B;\n}\n.leidu-bf-inherit-box {\n  background: #F6F1E8;\n  border: 1px solid #E2D9C9;\n  padding: 20px 22px;\n}\n.leidu-bf-help-row {\n  display: flex;\n  flex-wrap: wrap;\n  align-items: center;\n  justify-content: space-between;\n  gap: 12px;\n  font-size: 13px;\n  color: #4E463E;\n}\n.leidu-bf-help-links {\n  display: flex;\n  flex-wrap: wrap;\n  gap: 8px;\n}\n.leidu-bf-help-links a {\n  display: inline-flex;\n  align-items: center;\n  padding: 8px 14px;\n  border: 1px solid #2B231D;\n  background: #FFFFFF;\n  color: #211C18 !important;\n  font-size: 12px;\n  font-weight: 600;\n  text-decoration: none !important;\n  border-radius: 2px;\n}\n.leidu-bf-dual-showcase {\n  display: grid;\n  grid-template-columns: repeat(2, minmax(0, 1fr));\n  gap: 18px;\n}\n.leidu-bf-showcard {\n  background: #FFFFFF;\n  border: 1px solid #DDD1BF;\n  overflow: hidden;\n  display: flex;\n  flex-direction: column;\n}\n.leidu-bf-showcard-media {\n  position: relative;\n  height: 188px;\n  overflow: hidden;\n  background: #2B231D;\n}\n.leidu-bf-showcard-media img {\n  width: 100%;\n  height: 100%;\n  object-fit: cover;\n  object-position: center 28%;\n  filter: brightness(0.86);\n}\n.leidu-bf-showcard-pill {\n  position: absolute;\n  left: 16px;\n  bottom: 14px;\n  padding: 4px 10px;\n  background: rgba(35, 27, 22, 0.86);\n  border: 1px solid rgba(226, 209, 184, 0.45);\n  color: #FAF7F2;\n  font-size: 10.5px;\n  font-weight: 700;\n  letter-spacing: 0.1em;\n}\n.leidu-bf-showcard-body {\n  padding: 24px 22px 26px;\n  flex: 1;\n}\n.leidu-bf-showcard-body h3 {\n  margin: 0 0 10px;\n  font-size: 18.5px;\n  font-weight: 700;\n  color: #211C18;\n  line-height: 1.38;\n}\n.leidu-bf-showcard-body p {\n  margin: 0 0 14px;\n  font-size: 13.5px;\n  line-height: 1.7;\n  color: #524A42;\n}\n.leidu-bf-showcard-points {\n  padding-top: 12px;\n  border-top: 1px dashed #E2D9C9;\n  font-size: 12.5px;\n  line-height: 1.65;\n  color: #3E3731;\n}\n.leidu-bf-perks {\n  display: grid;\n  grid-template-columns: repeat(3, minmax(0, 1fr));\n  gap: 14px;\n}\n.leidu-bf-perk {\n  background: #FAF7F2;\n  border: 1px solid #E8E0D3;\n  padding: 22px 20px;\n}\n.leidu-bf-perk-badge {\n  display: inline-block;\n  font-size: 11px;\n  font-weight: 700;\n  padding: 3px 8px;\n  background: #2B231D;\n  color: #FAF7F2;\n  border-radius: 2px;\n  margin-bottom: 10px;\n}\n.leidu-bf-perk h3 {\n  margin: 0 0 8px;\n  font-size: 16px;\n  font-weight: 600;\n  color: #211C18;\n}\n.leidu-bf-perk p {\n  margin: 0;\n  font-size: 13px;\n  line-height: 1.65;\n  color: #5C544B;\n}\n.leidu-bf-perk a.leidu-bf-inline-link {\n  display: inline-block;\n  margin-top: 10px;\n  font-size: 12.5px;\n  font-weight: 700;\n  color: #7A5438 !important;\n  text-decoration: underline !important;\n}\n.leidu-bf-bottom-cta {\n  margin-top: 36px;\n  background: #261E19;\n  color: #FAF7F2;\n  padding: 48px 28px;\n  text-align: center;\n  border: 1px solid #3D3129;\n}\n.leidu-bf-bottom-cta h3 {\n  margin: 0 0 10px;\n  font-family: \"Nanum Myeongjo\", Georgia, serif;\n  font-size: 25px;\n  font-weight: 600;\n  color: #FFFFFF;\n}\n.leidu-bf-bottom-cta p {\n  margin: 0 0 26px;\n  font-size: 14px;\n  line-height: 1.68;\n  color: rgba(250, 247, 242, 0.86);\n}\n@media (max-width: 767px) {\n  html body #contents:has(#leidu-benefit-page) { padding-top: 56px !important; }\n  .leidu-bf-hero { padding: 50px 18px 44px; }\n  .leidu-bf-hero h1 { font-size: 25px; }\n  .leidu-bf-hero-desc { font-size: 13.5px; margin-bottom: 18px; }\n  .leidu-bf-hero-pill { font-size: 11.5px; padding: 5px 10px; }\n  .leidu-bf-btn-kakao, .leidu-bf-btn-shop { width: 100%; min-width: 0; height: 48px; font-size: 13.5px; }\n  .leidu-bf-container { padding: 30px 16px 64px; }\n  .leidu-bf-section { padding: 26px 18px; margin-bottom: 16px; }\n  .leidu-bf-section h2 { font-size: 19px; }\n  .leidu-bf-highlights, .leidu-bf-steps, .leidu-bf-perks, .leidu-bf-dual-showcase { grid-template-columns: 1fr; gap: 12px; }\n  .leidu-bf-tier-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }\n  .leidu-bf-tier { padding: 18px 12px; }\n  .leidu-bf-tier-rate { font-size: 28px; }\n  .leidu-bf-table th, .leidu-bf-table td, .leidu-bf-compare-table th, .leidu-bf-compare-table td { padding: 10px 9px; font-size: 12px; }\n  .leidu-bf-bottom-cta { padding: 36px 18px; }\n  .leidu-bf-bottom-cta h3 { font-size: 20px; }\n}";
+  var POPUP_CSS = ".leidu-bpop-backdrop {\n  position: fixed;\n  inset: 0;\n  z-index: 9990;\n  display: none;\n  align-items: center;\n  justify-content: center;\n  padding: 16px;\n  background: rgba(0, 0, 0, 0.36);\n  box-sizing: border-box;\n}\n.leidu-bpop-backdrop.is-open {\n  display: flex;\n}\n.leidu-bpop-modal {\n  position: relative;\n  width: 100%;\n  max-width: 380px;\n  max-height: calc(100svh - 32px);\n  background: #FFFFFF;\n  border: 1px solid #111111;\n  border-radius: 0;\n  box-shadow: 0 20px 54px rgba(0, 0, 0, 0.16);\n  overflow: hidden;\n  display: flex;\n  flex-direction: column;\n  font-family: SUIT, \"Noto Sans TC\", \"PingFang TC\", -apple-system, BlinkMacSystemFont, \"Microsoft JhengHei\", sans-serif;\n  word-break: keep-all;\n  color: #111111;\n  -webkit-font-smoothing: antialiased;\n}\n.leidu-bpop-scroll {\n  overflow-y: auto;\n  -webkit-overflow-scrolling: touch;\n  flex: 1 1 auto;\n  padding: 28px 26px 22px;\n}\n.leidu-bpop-topclose {\n  position: absolute;\n  top: 18px;\n  right: 18px;\n  z-index: 5;\n  width: 28px;\n  height: 28px;\n  border: 0;\n  border-radius: 0;\n  background: transparent;\n  color: #111111;\n  font-size: 20px;\n  font-weight: 300;\n  line-height: 1;\n  cursor: pointer;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n}\n.leidu-bpop-topclose:hover {\n  opacity: 0.55;\n}\n.leidu-bpop-kicker {\n  font-size: 10px;\n  font-weight: 500;\n  letter-spacing: 0.18em;\n  color: #767676;\n  margin: 0 0 10px;\n  padding-right: 32px;\n  text-transform: uppercase;\n}\n.leidu-bpop-herocopy {\n  display: block;\n  margin: 0 0 18px;\n  text-decoration: none !important;\n}\n.leidu-bpop-headline {\n  margin: 0;\n  font-size: 15px;\n  font-weight: 400;\n  line-height: 1.42;\n  letter-spacing: -0.015em;\n  color: #111111;\n}\n.leidu-bpop-summary {\n  display: flex;\n  flex-direction: column;\n  border-top: 1px solid #111111;\n  margin-bottom: 20px;\n}\n.leidu-bpop-row {\n  display: grid;\n  grid-template-columns: 24px minmax(0, 1fr);\n  gap: 8px;\n  padding: 12px 0;\n  border-bottom: 1px solid #EBEBEB;\n  text-align: left;\n}\n.leidu-bpop-num {\n  font-size: 10.5px;\n  font-weight: 500;\n  line-height: 1.5;\n  color: #888888;\n  letter-spacing: 0.04em;\n}\n.leidu-bpop-row strong {\n  display: block;\n  font-size: 12px;\n  font-weight: 400;\n  line-height: 1.4;\n  letter-spacing: -0.01em;\n  color: #111111;\n}\n.leidu-bpop-row span {\n  display: block;\n  margin-top: 2px;\n  font-size: 11px;\n  font-weight: 400;\n  line-height: 1.45;\n  color: #767676;\n}\n.leidu-bpop-actions {\n  display: flex;\n  flex-direction: column;\n  gap: 7px;\n}\n.leidu-bpop-btn-primary {\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  height: 42px;\n  background: #111111;\n  border: 1px solid #111111;\n  color: #FFFFFF !important;\n  font-size: 12px;\n  font-weight: 400;\n  letter-spacing: 0.02em;\n  text-decoration: none !important;\n  border-radius: 0;\n}\n.leidu-bpop-btn-primary:hover {\n  opacity: 0.88;\n}\n.leidu-bpop-btn-secondary {\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  height: 36px;\n  background: #FFFFFF;\n  border: 1px solid #EBEBEB;\n  color: #111111 !important;\n  font-size: 11.5px;\n  font-weight: 400;\n  letter-spacing: 0.01em;\n  text-decoration: none !important;\n  border-radius: 0;\n}\n.leidu-bpop-btn-secondary:hover {\n  border-color: #111111;\n}\n.leidu-bpop-footer {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  height: 38px;\n  padding: 0 24px;\n  background: #FAFAFA;\n  border-top: 1px solid #EBEBEB;\n  flex-shrink: 0;\n}\n.leidu-bpop-footer button {\n  border: 0;\n  background: transparent;\n  color: #767676;\n  font-size: 11px;\n  font-weight: 400;\n  cursor: pointer;\n  padding: 6px 2px;\n}\n.leidu-bpop-footer button:hover {\n  color: #111111;\n}\n@media (max-width: 767px) {\n  .leidu-bpop-backdrop { padding: 14px; }\n  .leidu-bpop-modal { max-width: 356px; max-height: calc(100svh - 28px); }\n  .leidu-bpop-scroll { padding: 24px 20px 18px; }\n  .leidu-bpop-topclose { top: 14px; right: 14px; }\n  .leidu-bpop-headline { font-size: 16px; }\n  .leidu-bpop-footer { height: 36px; padding: 0 20px; }\n}\n/* Board #4001 typography protection against Cafe24 12px!important rule */\nhtml body #contents .xans-board-read .leidu-benefit-notice-post h2 {\n  font-size: 22px !important;\n  font-weight: 500 !important;\n  line-height: 1.35 !important;\n}\nhtml body #contents .xans-board-read .leidu-benefit-notice-post h3 {\n  font-size: 16px !important;\n  font-weight: 600 !important;\n  line-height: 1.4 !important;\n}\nhtml body #contents .xans-board-read .leidu-benefit-notice-post p,\nhtml body #contents .xans-board-read .leidu-benefit-notice-post span,\nhtml body #contents .xans-board-read .leidu-benefit-notice-post strong {\n  font-size: inherit !important;\n  line-height: inherit !important;\n}\nhtml body #contents .xans-board-read .leidu-benefit-notice-post strong {\n  font-weight: 600 !important;\n}\nhtml body #contents .xans-board-read .leidu-benefit-notice-post a.leidu-notice-cta {\n  font-size: 13px !important;\n  font-weight: 500 !important;\n  line-height: 1.2 !important;\n}";
+  var POPUP_HTML = "<div class=\"leidu-bpop-modal\">\n    <button type=\"button\" class=\"leidu-bpop-topclose\" data-bpop-close aria-label=\"關閉視窗\">×</button>\n    <div class=\"leidu-bpop-scroll\">\n      <div class=\"leidu-bpop-kicker\">LEIDU OFFICIAL BOUTIQUE</div>\n      <a href=\"/benefit.html\" class=\"leidu-bpop-herocopy\" aria-label=\"LEIDU 繁體中文官方旗艦店專屬禮遇\">\n        <h3 class=\"leidu-bpop-headline\">韓國首爾官方直營 · 會員專屬禮遇</h3>\n      </a>\n      <div class=\"leidu-bpop-summary\">\n        <div class=\"leidu-bpop-row\">\n          <b class=\"leidu-bpop-num\">01</b>\n          <div>\n            <strong>5% – 10% 常態無上限自動折抵</strong>\n            <span>免費註冊即享 GLOBAL WELCOME 5% · 無次數限制</span>\n          </div>\n        </div>\n        <div class=\"leidu-bpop-row\">\n          <b class=\"leidu-bpop-num\">02</b>\n          <div>\n            <strong>全平台 4,000+ 真實評價 &amp; 實穿影片</strong>\n            <span>商品頁內建韓國直播實穿與走秀動態影像</span>\n          </div>\n        </div>\n        <div class=\"leidu-bpop-row\">\n          <b class=\"leidu-bpop-num\">03</b>\n          <div>\n            <strong>單筆滿 NT$2,500 國際空運免運</strong>\n            <span>韓國首爾直營 · 支援宅配到府／台灣全家超商取貨</span>\n          </div>\n        </div>\n      </div>\n      <div class=\"leidu-bpop-actions\">\n        <a href=\"/member/login.html\" class=\"leidu-bpop-btn-primary\">免費註冊 · 查看專屬禮遇</a>\n        <a href=\"/benefit.html\" class=\"leidu-bpop-btn-secondary\">查看會員禮遇詳情</a>\n      </div>\n    </div>\n    <div class=\"leidu-bpop-footer\">\n      <button type=\"button\" data-bpop-hide-today>今日不再顯示</button>\n      <button type=\"button\" data-bpop-close>關閉</button>\n    </div>\n  </div>";
+  var BENEFIT_CSS = "html body #contents:has(#leidu-benefit-page) {\n  width: 100% !important;\n  max-width: 100% !important;\n  margin: 0 auto !important;\n  padding: 90px 0 0 !important;\n  background: #FFFFFF !important;\n  box-sizing: border-box;\n}\n#leidu-benefit-page {\n  color: #111111;\n  background: #FFFFFF;\n  font-family: SUIT, \"Noto Sans TC\", \"PingFang TC\", -apple-system, BlinkMacSystemFont, \"Microsoft JhengHei\", sans-serif;\n  word-break: keep-all;\n  -webkit-font-smoothing: antialiased;\n}\n#leidu-benefit-page * {\n  box-sizing: border-box;\n}\n.leidu-bf-hero {\n  position: relative;\n  overflow: hidden;\n  background: #FFFFFF;\n  color: #111111;\n  padding: 72px 24px 56px;\n  text-align: center;\n  border-bottom: 1px solid #EBEBEB;\n}\n.leidu-bf-hero::before {\n  display: none;\n}\n.leidu-bf-hero-inner {\n  position: relative;\n  z-index: 1;\n  max-width: 820px;\n  margin: 0 auto;\n}\n.leidu-bf-eyebrow {\n  display: inline-flex;\n  align-items: center;\n  gap: 12px;\n  font-size: 10.5px;\n  font-weight: 500;\n  letter-spacing: 0.22em;\n  color: #767676;\n  margin-bottom: 14px;\n  text-transform: uppercase;\n}\n.leidu-bf-hero h1 {\n  margin: 0 0 14px;\n  font-family: SUIT, \"Noto Sans TC\", \"PingFang TC\", -apple-system, BlinkMacSystemFont, \"Microsoft JhengHei\", sans-serif;\n  font-size: 26px;\n  font-weight: 500;\n  line-height: 1.36;\n  letter-spacing: -0.02em;\n  color: #111111;\n}\n.leidu-bf-hero-desc {\n  margin: 0 auto 22px;\n  max-width: 660px;\n  font-size: 13.5px;\n  line-height: 1.75;\n  color: #555555;\n}\n.leidu-bf-hero-desc strong {\n  color: #111111;\n  font-weight: 500;\n}\n.leidu-bf-hero-pills {\n  display: flex;\n  flex-wrap: wrap;\n  justify-content: center;\n  gap: 6px;\n  margin: 0 auto 26px;\n}\n.leidu-bf-hero-pill {\n  display: inline-flex;\n  align-items: center;\n  padding: 5px 11px;\n  border: 1px solid #E0E0E0;\n  background: #FAFAFA;\n  color: #333333;\n  font-size: 11.5px;\n  font-weight: 400;\n  border-radius: 0;\n}\n.leidu-bf-cta-group {\n  display: flex;\n  flex-wrap: wrap;\n  justify-content: center;\n  gap: 8px;\n}\n.leidu-bf-btn-kakao {\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  gap: 8px;\n  min-width: 248px;\n  height: 44px;\n  padding: 0 24px;\n  background: #111111;\n  border: 1px solid #111111;\n  color: #FFFFFF !important;\n  font-size: 12.5px;\n  font-weight: 400;\n  letter-spacing: 0.02em;\n  text-decoration: none !important;\n  border-radius: 0;\n}\n.leidu-bf-btn-shop {\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  gap: 8px;\n  min-width: 220px;\n  height: 44px;\n  padding: 0 24px;\n  background: #FFFFFF;\n  border: 1px solid #111111;\n  color: #111111 !important;\n  font-size: 12.5px;\n  font-weight: 400;\n  letter-spacing: 0.02em;\n  text-decoration: none !important;\n  border-radius: 0;\n}\n.leidu-bf-live-status {\n  display: none;\n  margin: 20px auto 0;\n  max-width: 620px;\n  padding: 11px 16px;\n  background: #FAFAFA;\n  border: 1px solid #111111;\n  border-radius: 0;\n  font-size: 12.5px;\n  line-height: 1.55;\n  color: #111111;\n}\n.leidu-bf-live-status.is-visible {\n  display: block;\n}\n.leidu-bf-container {\n  max-width: 960px;\n  margin: 0 auto;\n  padding: 52px 24px 84px;\n}\n.leidu-bf-section {\n  background: #FFFFFF;\n  border: 1px solid #EBEBEB;\n  padding: 38px 36px;\n  margin-bottom: 20px;\n}\n.leidu-bf-section.is-warm-feature {\n  background: #FAFAFA;\n  border-color: #E5E5E5;\n}\n.leidu-bf-num {\n  display: inline-block;\n  font-size: 10.5px;\n  font-weight: 500;\n  letter-spacing: 0.18em;\n  color: #767676;\n  margin-bottom: 8px;\n  text-transform: uppercase;\n}\n.leidu-bf-section h2 {\n  margin: 0 0 12px;\n  font-size: 20px;\n  font-weight: 500;\n  line-height: 1.38;\n  letter-spacing: -0.015em;\n  color: #111111;\n}\n.leidu-bf-lead {\n  margin: 0 0 24px;\n  font-size: 13px;\n  line-height: 1.72;\n  color: #555555;\n}\n.leidu-bf-highlights {\n  display: grid;\n  grid-template-columns: repeat(3, minmax(0, 1fr));\n  gap: 12px;\n}\n.leidu-bf-hl-card {\n  background: #FAFAFA;\n  border: 1px solid #EBEBEB;\n  padding: 18px 16px;\n}\n.leidu-bf-hl-card strong {\n  display: block;\n  font-size: 14.5px;\n  font-weight: 500;\n  color: #111111;\n  margin-bottom: 6px;\n}\n.leidu-bf-hl-card span {\n  display: block;\n  font-size: 12px;\n  line-height: 1.62;\n  color: #666666;\n}\n.leidu-bf-compare-table {\n  width: 100%;\n  border-collapse: collapse;\n  font-size: 12.5px;\n  border-top: 1px solid #111111;\n}\n.leidu-bf-compare-table th,\n.leidu-bf-compare-table td {\n  padding: 13px 14px;\n  border-bottom: 1px solid #EBEBEB;\n  text-align: left;\n  line-height: 1.6;\n  vertical-align: middle;\n}\n.leidu-bf-compare-table thead th {\n  background: #FAFAFA;\n  font-weight: 500;\n  color: #111111;\n}\n.leidu-bf-compare-table thead th.is-ownmall {\n  background: #111111;\n  color: #FFFFFF;\n}\n.leidu-bf-compare-table tbody th {\n  background: #FAFAFA;\n  width: 22%;\n  font-weight: 500;\n  color: #111111;\n}\n.leidu-bf-compare-table tbody td.is-ss {\n  color: #767676;\n  width: 35%;\n}\n.leidu-bf-compare-table tbody td.is-ownmall {\n  background: #FFFFFF;\n  color: #111111;\n  font-weight: 400;\n  width: 43%;\n}\n.leidu-bf-compare-table tbody td.is-ownmall strong {\n  color: #111111;\n  font-weight: 600;\n}\n.leidu-bf-tier-grid {\n  display: grid;\n  grid-template-columns: repeat(4, minmax(0, 1fr));\n  gap: 10px;\n  margin-bottom: 18px;\n}\n.leidu-bf-tier {\n  border: 1px solid #EBEBEB;\n  background: #FAFAFA;\n  padding: 22px 14px;\n  text-align: center;\n}\n.leidu-bf-tier.is-top {\n  background: #111111;\n  border-color: #111111;\n  color: #FFFFFF;\n}\n.leidu-bf-tier-name {\n  font-size: 10.5px;\n  font-weight: 500;\n  letter-spacing: 0.16em;\n  color: #767676;\n  margin-bottom: 10px;\n}\n.leidu-bf-tier.is-top .leidu-bf-tier-name {\n  color: #BBBBBB;\n}\n.leidu-bf-tier-rate {\n  font-size: 30px;\n  font-weight: 500;\n  line-height: 1.1;\n  color: #111111;\n  margin-bottom: 8px;\n}\n.leidu-bf-tier.is-top .leidu-bf-tier-rate {\n  color: #FFFFFF;\n}\n.leidu-bf-tier-off {\n  display: inline-block;\n  font-size: 10.5px;\n  font-weight: 400;\n  padding: 2px 8px;\n  border-radius: 0;\n  background: #FFFFFF;\n  border: 1px solid #DFDFDF;\n  color: #333333;\n  margin-bottom: 10px;\n}\n.leidu-bf-tier.is-top .leidu-bf-tier-off {\n  background: rgba(255, 255, 255, 0.12);\n  border-color: rgba(255, 255, 255, 0.24);\n  color: #FFFFFF;\n}\n.leidu-bf-tier-cond {\n  font-size: 11.5px;\n  line-height: 1.5;\n  color: #666666;\n}\n.leidu-bf-tier.is-top .leidu-bf-tier-cond {\n  color: rgba(255, 255, 255, 0.80);\n}\n.leidu-bf-table {\n  width: 100%;\n  border-collapse: collapse;\n  font-size: 12.5px;\n  border-top: 1px solid #111111;\n}\n.leidu-bf-table th,\n.leidu-bf-table td {\n  padding: 12px 14px;\n  border-bottom: 1px solid #EBEBEB;\n  text-align: left;\n  line-height: 1.55;\n}\n.leidu-bf-table th {\n  background: #FAFAFA;\n  font-weight: 500;\n  color: #111111;\n  width: 24%;\n}\n.leidu-bf-table td strong {\n  color: #111111;\n  font-weight: 600;\n}\n.leidu-bf-policy-note {\n  margin-top: 16px;\n  padding: 14px 16px;\n  background: #FAFAFA;\n  border: 1px solid #EBEBEB;\n  font-size: 12px;\n  line-height: 1.72;\n  color: #666666;\n}\n.leidu-bf-policy-note strong {\n  color: #111111;\n  font-weight: 500;\n}\n.leidu-bf-steps {\n  display: grid;\n  grid-template-columns: repeat(3, minmax(0, 1fr));\n  gap: 10px;\n  margin-bottom: 16px;\n}\n.leidu-bf-step {\n  background: #FAFAFA;\n  border: 1px solid #EBEBEB;\n  padding: 16px 15px;\n}\n.leidu-bf-step em {\n  display: inline-block;\n  font-style: normal;\n  font-size: 10.5px;\n  font-weight: 500;\n  letter-spacing: 0.12em;\n  color: #767676;\n  margin-bottom: 6px;\n}\n.leidu-bf-step strong {\n  display: block;\n  font-size: 13.5px;\n  font-weight: 500;\n  color: #111111;\n  margin-bottom: 4px;\n}\n.leidu-bf-step span {\n  display: block;\n  font-size: 12px;\n  line-height: 1.6;\n  color: #666666;\n}\n.leidu-bf-inherit-box {\n  background: #FAFAFA;\n  border: 1px solid #EBEBEB;\n  padding: 18px 20px;\n}\n.leidu-bf-help-row {\n  display: flex;\n  flex-wrap: wrap;\n  align-items: center;\n  justify-content: space-between;\n  gap: 12px;\n  font-size: 12.5px;\n  color: #555555;\n}\n.leidu-bf-help-links {\n  display: flex;\n  flex-wrap: wrap;\n  gap: 8px;\n}\n.leidu-bf-help-links a {\n  display: inline-flex;\n  align-items: center;\n  padding: 8px 14px;\n  border: 1px solid #111111;\n  background: #FFFFFF;\n  color: #111111 !important;\n  font-size: 11.5px;\n  font-weight: 400;\n  text-decoration: none !important;\n  border-radius: 0;\n}\n.leidu-bf-dual-showcase {\n  display: grid;\n  grid-template-columns: repeat(2, minmax(0, 1fr));\n  gap: 16px;\n}\n.leidu-bf-showcard {\n  background: #FFFFFF;\n  border: 1px solid #EBEBEB;\n  overflow: hidden;\n  display: flex;\n  flex-direction: column;\n}\n.leidu-bf-showcard-media {\n  position: relative;\n  height: 188px;\n  overflow: hidden;\n  background: #111111;\n}\n.leidu-bf-showcard-media img {\n  width: 100%;\n  height: 100%;\n  object-fit: cover;\n  object-position: center 28%;\n  filter: brightness(0.90);\n}\n.leidu-bf-showcard-pill {\n  position: absolute;\n  left: 14px;\n  bottom: 14px;\n  padding: 4px 9px;\n  background: #111111;\n  border: 1px solid rgba(255, 255, 255, 0.28);\n  color: #FFFFFF;\n  font-size: 10px;\n  font-weight: 500;\n  letter-spacing: 0.1em;\n}\n.leidu-bf-showcard-body {\n  padding: 22px 20px 24px;\n  flex: 1;\n}\n.leidu-bf-showcard-body h3 {\n  margin: 0 0 8px;\n  font-size: 16px;\n  font-weight: 500;\n  color: #111111;\n  line-height: 1.38;\n}\n.leidu-bf-showcard-body p {\n  margin: 0 0 12px;\n  font-size: 12.5px;\n  line-height: 1.7;\n  color: #555555;\n}\n.leidu-bf-showcard-points {\n  padding-top: 12px;\n  border-top: 1px solid #EBEBEB;\n  font-size: 12px;\n  line-height: 1.65;\n  color: #444444;\n}\n.leidu-bf-perks {\n  display: grid;\n  grid-template-columns: repeat(3, minmax(0, 1fr));\n  gap: 12px;\n}\n.leidu-bf-perk {\n  background: #FAFAFA;\n  border: 1px solid #EBEBEB;\n  padding: 20px 18px;\n}\n.leidu-bf-perk-badge {\n  display: inline-block;\n  font-size: 10px;\n  font-weight: 500;\n  padding: 3px 7px;\n  background: #111111;\n  color: #FFFFFF;\n  border-radius: 0;\n  margin-bottom: 10px;\n}\n.leidu-bf-perk h3 {\n  margin: 0 0 8px;\n  font-size: 14.5px;\n  font-weight: 500;\n  color: #111111;\n}\n.leidu-bf-perk p {\n  margin: 0;\n  font-size: 12px;\n  line-height: 1.65;\n  color: #666666;\n}\n.leidu-bf-perk a.leidu-bf-inline-link {\n  display: inline-block;\n  margin-top: 10px;\n  font-size: 11.5px;\n  font-weight: 500;\n  color: #111111 !important;\n  text-decoration: underline !important;\n}\n.leidu-bf-bottom-cta {\n  margin-top: 32px;\n  background: #FAFAFA;\n  color: #111111;\n  padding: 42px 24px;\n  text-align: center;\n  border: 1px solid #111111;\n}\n.leidu-bf-bottom-cta h3 {\n  margin: 0 0 10px;\n  font-family: SUIT, \"Noto Sans TC\", \"PingFang TC\", -apple-system, BlinkMacSystemFont, \"Microsoft JhengHei\", sans-serif;\n  font-size: 20px;\n  font-weight: 500;\n  color: #111111;\n}\n.leidu-bf-bottom-cta p {\n  margin: 0 0 22px;\n  font-size: 13px;\n  line-height: 1.68;\n  color: #555555;\n}\n@media (max-width: 767px) {\n  html body #contents:has(#leidu-benefit-page) { padding-top: 56px !important; }\n  .leidu-bf-hero { padding: 42px 18px 36px; }\n  .leidu-bf-hero h1 { font-size: 21px; }\n  .leidu-bf-hero-desc { font-size: 12.5px; margin-bottom: 16px; }\n  .leidu-bf-hero-pill { font-size: 11px; padding: 4px 9px; }\n  .leidu-bf-btn-kakao, .leidu-bf-btn-shop { width: 100%; min-width: 0; height: 44px; font-size: 12.5px; }\n  .leidu-bf-container { padding: 28px 16px 60px; }\n  .leidu-bf-section { padding: 24px 16px; margin-bottom: 14px; }\n  .leidu-bf-section h2 { font-size: 17px; }\n  .leidu-bf-highlights, .leidu-bf-steps, .leidu-bf-perks, .leidu-bf-dual-showcase { grid-template-columns: 1fr; gap: 10px; }\n  .leidu-bf-tier-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }\n  .leidu-bf-tier { padding: 16px 10px; }\n  .leidu-bf-tier-rate { font-size: 25px; }\n  .leidu-bf-table th, .leidu-bf-table td, .leidu-bf-compare-table th, .leidu-bf-compare-table td { padding: 9px 8px; font-size: 11.5px; }\n  .leidu-bf-bottom-cta { padding: 32px 16px; }\n  .leidu-bf-bottom-cta h3 { font-size: 18px; }\n}";
   var BENEFIT_HTML = "<section class=\"leidu-bf-hero\">\n    <div class=\"leidu-bf-hero-inner\">\n      <div class=\"leidu-bf-eyebrow\">LEIDU OFFICIAL ONLINE BOUTIQUE</div>\n      <h1>LEIDU 官方旗艦店 會員專屬禮遇</h1>\n      <p class=\"leidu-bf-hero-desc\">\n        免費註冊會員<strong>即享 5% 常態折扣 (GLOBAL WELCOME)</strong>，累積消費最高享 <strong>GLOBAL VVIP 10% 無上限自動折抵</strong>，<br />\n        同享<strong>韓國出口零稅率定價</strong>、<strong>單筆滿 NT$2,500 免運直郵（支援宅配／台灣全家超商取貨）</strong>與<strong>全平台 4,000+ 真實穿搭評價</strong>。\n      </p>\n      <div class=\"leidu-bf-hero-pills\">\n        <span class=\"leidu-bf-hero-pill\">免費註冊即享 5% 常態折扣</span>\n        <span class=\"leidu-bf-hero-pill\">VIP 最高享 10% 無上限自動折抵</span>\n        <span class=\"leidu-bf-hero-pill\">單筆滿 NT$2,500 免運 · 支援宅配／台灣全家超商取貨</span>\n        <span class=\"leidu-bf-hero-pill\">整合 4,000+ 韓國買家真實評價</span>\n        <span class=\"leidu-bf-hero-pill\">商品頁內建實穿走秀與直播影片</span>\n      </div>\n      <div class=\"leidu-bf-cta-group\">\n        <a class=\"leidu-bf-btn-kakao\" href=\"/member/login.html\">免費註冊／登入 · 查看我的會員等級 →</a>\n        <a class=\"leidu-bf-btn-shop\" href=\"/\">瀏覽最新上架單品 →</a>\n      </div>\n      <div id=\"leidu-bf-live-status\" class=\"leidu-bf-live-status\" role=\"status\" aria-live=\"polite\"></div>\n    </div>\n  </section>\n  <div class=\"leidu-bf-container\">\n    <section class=\"leidu-bf-section\" aria-labelledby=\"bf-sec-02\">\n      <span class=\"leidu-bf-num\">GLOBAL MEMBERSHIP TIERS</span>\n      <h2 id=\"bf-sec-02\">海外官方旗艦店 專屬會員等級一覽</h2>\n      <p class=\"leidu-bf-lead\">\n        無須領取優惠券、無每月張數限制，登入後於結帳頁面單筆滿 <strong>NT$1,000</strong> 系統即自動折抵會員折扣。\n      </p>\n      <div class=\"leidu-bf-tier-grid\" style=\"grid-template-columns:repeat(3,minmax(0,1fr));\">\n        <div class=\"leidu-bf-tier\">\n          <div class=\"leidu-bf-tier-name\">GLOBAL WELCOME</div>\n          <div class=\"leidu-bf-tier-rate\">5%</div>\n          <div class=\"leidu-bf-tier-off\">無上限常態自動折抵</div>\n          <div class=\"leidu-bf-tier-cond\">免費註冊會員即享<br />滿 NT$1,000 自動折抵</div>\n        </div>\n        <div class=\"leidu-bf-tier\">\n          <div class=\"leidu-bf-tier-name\">GLOBAL VIP</div>\n          <div class=\"leidu-bf-tier-rate\">8%</div>\n          <div class=\"leidu-bf-tier-off\">進階 VIP 常態折抵</div>\n          <div class=\"leidu-bf-tier-cond\">近 1 年累積實付滿<br />NT$8,000 自動升等</div>\n        </div>\n        <div class=\"leidu-bf-tier is-top\">\n          <div class=\"leidu-bf-tier-name\">GLOBAL VVIP</div>\n          <div class=\"leidu-bf-tier-rate\">10%</div>\n          <div class=\"leidu-bf-tier-off\">最高 VVIP 尊榮禮遇</div>\n          <div class=\"leidu-bf-tier-cond\">近 1 年累積實付滿<br />NT$15,000 自動升等</div>\n        </div>\n      </div>\n    </section>\n  </div>";
   var HIDE_KEY = 'leidu_hide_benefit_popup_v3_20261116';
 
@@ -284,7 +241,7 @@ window.LEIDU_EASYPAY_CAMPAIGN_ENABLED=false;
     upsertStyle('leidu-benefit-popup-style', POPUP_CSS);
     root.setAttribute('aria-label', 'LEIDU 官方旗艦店會員專屬禮遇');
     var easypayReady=window.LEIDU_EASYPAY_CAMPAIGN_ENABLED===true;
-    if(easypayReady)upsertStyle('leidu-easypay-approved-style',"#leidu-benefit-popup .leidu-easypay-asset *{box-sizing:border-box}#leidu-benefit-popup .leidu-easypay-asset{margin:0;width:480px;height:620px;background:#111;color:#f5efdf;font-family:-apple-system,BlinkMacSystemFont,\"Apple SD Gothic Neo\",sans-serif}#leidu-benefit-popup .leidu-easypay-asset .card{width:480px;height:620px;padding:28px 32px 26px;border:1px solid #8a7557;background:radial-gradient(ellipse at 100% 0,#3d3324 0,transparent 53%),#111}#leidu-benefit-popup .leidu-easypay-asset .brand{font-family:Georgia,serif;font-size:25px;letter-spacing:8px}#leidu-benefit-popup .leidu-easypay-asset .edition{margin-top:10px;font-size:10px;letter-spacing:3px;color:#bda984}#leidu-benefit-popup .leidu-easypay-asset .rule{height:1px;background:#6b5d46;margin:20px 0}#leidu-benefit-popup .leidu-easypay-asset .eyebrow{font-size:11px;letter-spacing:1.8px;color:#cfba94}#leidu-benefit-popup .leidu-easypay-asset .headline{font-family:Georgia,serif;font-size:24px;letter-spacing:.7px;line-height:1.4;margin:14px 0 19px}#leidu-benefit-popup .leidu-easypay-asset .lead{font-size:23px;font-weight:400;line-height:1.6;margin:0}#leidu-benefit-popup .leidu-easypay-asset .lead strong{font-weight:600;color:#e0c392}#leidu-benefit-popup .leidu-easypay-asset .points{list-style:none;padding:0;margin:26px 0 24px;display:grid;gap:15px;font-size:13px;line-height:1.75;color:#e8e1d3}#leidu-benefit-popup .leidu-easypay-asset .points li{padding-left:27px;position:relative}#leidu-benefit-popup .leidu-easypay-asset .points b{position:absolute;left:0;color:#c7ac7a;font-family:Georgia,serif}#leidu-benefit-popup .leidu-easypay-asset .cta{padding:15px;text-align:center;border:1px solid #cbb38c;background:#e3d4b8;color:#171511;font-size:14px;font-weight:600}#leidu-benefit-popup .leidu-easypay-asset .foot{font-size:10px;line-height:1.7;color:#a99f8e;margin-top:17px}#leidu-benefit-popup .leidu-easypay-modal{position:relative;width:480px;max-width:calc(100vw - 24px);height:620px;max-height:calc(100vh - 24px);padding:0;border:0;overflow:auto;background:#111}#leidu-benefit-popup .leidu-easypay-asset{width:480px;height:620px;max-width:100%;text-align:left}#leidu-benefit-popup .leidu-easypay-asset .card{max-width:100%}#leidu-benefit-popup .leidu-easypay-close{position:absolute;right:10px;top:6px;background:transparent;border:0;color:#f5efdf;font-size:24px;z-index:2}#leidu-benefit-popup .leidu-easypay-hide{position:absolute;right:32px;bottom:8px;border:0;background:transparent;color:#a99f8e;font-size:10px;z-index:2}#leidu-benefit-popup .leidu-easypay-asset .cta{cursor:pointer}");
+    if(easypayReady)upsertStyle('leidu-easypay-approved-style',"#leidu-benefit-popup .leidu-easypay-asset *{box-sizing:border-box}#leidu-benefit-popup .leidu-easypay-asset{margin:0;width:480px;height:620px;background:#111;color:#f5efdf;font-family:SUIT, \"Noto Sans TC\", \"PingFang TC\", -apple-system, BlinkMacSystemFont, \"Microsoft JhengHei\", sans-serif}#leidu-benefit-popup .leidu-easypay-asset .card{width:480px;height:620px;padding:28px 32px 26px;border:1px solid #8a7557;background:radial-gradient(ellipse at 100% 0,#3d3324 0,transparent 53%),#111}#leidu-benefit-popup .leidu-easypay-asset .brand{font-family:Georgia,serif;font-size:25px;letter-spacing:8px}#leidu-benefit-popup .leidu-easypay-asset .edition{margin-top:10px;font-size:10px;letter-spacing:3px;color:#bda984}#leidu-benefit-popup .leidu-easypay-asset .rule{height:1px;background:#6b5d46;margin:20px 0}#leidu-benefit-popup .leidu-easypay-asset .eyebrow{font-size:11px;letter-spacing:1.8px;color:#cfba94}#leidu-benefit-popup .leidu-easypay-asset .headline{font-family:Georgia,serif;font-size:24px;letter-spacing:.7px;line-height:1.4;margin:14px 0 19px}#leidu-benefit-popup .leidu-easypay-asset .lead{font-size:23px;font-weight:400;line-height:1.6;margin:0}#leidu-benefit-popup .leidu-easypay-asset .lead strong{font-weight:600;color:#e0c392}#leidu-benefit-popup .leidu-easypay-asset .points{list-style:none;padding:0;margin:26px 0 24px;display:grid;gap:15px;font-size:13px;line-height:1.75;color:#e8e1d3}#leidu-benefit-popup .leidu-easypay-asset .points li{padding-left:27px;position:relative}#leidu-benefit-popup .leidu-easypay-asset .points b{position:absolute;left:0;color:#c7ac7a;font-family:Georgia,serif}#leidu-benefit-popup .leidu-easypay-asset .cta{padding:15px;text-align:center;border:1px solid #cbb38c;background:#e3d4b8;color:#171511;font-size:14px;font-weight:600}#leidu-benefit-popup .leidu-easypay-asset .foot{font-size:10px;line-height:1.7;color:#a99f8e;margin-top:17px}#leidu-benefit-popup .leidu-easypay-modal{position:relative;width:480px;max-width:calc(100vw - 24px);height:620px;max-height:calc(100vh - 24px);padding:0;border:0;overflow:auto;background:#111}#leidu-benefit-popup .leidu-easypay-asset{width:480px;height:620px;max-width:100%;text-align:left}#leidu-benefit-popup .leidu-easypay-asset .card{max-width:100%}#leidu-benefit-popup .leidu-easypay-close{position:absolute;right:10px;top:6px;background:transparent;border:0;color:#f5efdf;font-size:24px;z-index:2}#leidu-benefit-popup .leidu-easypay-hide{position:absolute;right:32px;bottom:8px;border:0;background:transparent;color:#a99f8e;font-size:10px;z-index:2}#leidu-benefit-popup .leidu-easypay-asset .cta{cursor:pointer}");
     root.innerHTML = easypayReady ? "<div class=\"leidu-bpop-modal leidu-easypay-modal\"><div class=\"leidu-easypay-asset\"><main class=\"card\"><div class=\"brand\">LEIDU</div><div class=\"edition\">A MORE EFFORTLESS WAY TO SHOP</div><div class=\"rule\"></div><div class=\"eyebrow\">NAVER PAY · KAKAO PAY OPEN</div><h1 class=\"headline\">공식몰 회원 12~15% 할인가 그대로,<br>1초 간편결제 오픈</h1><ul class=\"points\"><li><b>01</b>로그인 회원 등급 할인가 적용 후<br>네이버페이·카카오페이로 1초 결제</li><li><b>02</b>4만 원 이상 무제한 상시 할인<br>3만 원 이상 무료배송 · 준비 상품 먼저 분리발송</li><li><b>03</b>최근 배송지 자동 입력으로 3초 결제 완료</li></ul><div class=\"cta\">회원 할인가로 간편하게 쇼핑하기 →</div><p class=\"foot\">등급별 12~15% · 1회 최대 10만 원 할인 · 일부 특가 제외<br>LEIDU OFFICIAL STORE · leidu.co.kr</p></main></div><button class=\"leidu-easypay-close\" type=\"button\" data-bpop-close aria-label=\"팝업 닫기\">×</button><button class=\"leidu-easypay-hide\" type=\"button\" data-bpop-hide-today>오늘 하루 보지 않기</button></div>" : POPUP_HTML;
     if(easypayReady){var cta=root.querySelector('.leidu-easypay-asset .cta');if(cta)cta.addEventListener('click',function(){location.href=__leiduShopHref__('/product/list.html?cate_no=24');});}
 
@@ -369,8 +326,8 @@ window.LEIDU_EASYPAY_CAMPAIGN_ENABLED=false;
   var VOTED_PRODUCT_KEY_PREFIX = 'leidu_live_tryon_done_v1_';
   var SUB_KEY = 'leidu_webpush_subscribed_v1';
 
-  var LIVE_TRYON_CSS = '#leidu-live-tryon-card{margin:16px 0 8px;padding:15px 16px;background:#FAF7F2;border:1px solid #DFD4C3;border-radius:6px;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard",sans-serif;color:#211B16;word-break:keep-all;box-sizing:border-box}#leidu-live-tryon-card *{box-sizing:border-box}.lltr-eyebrow{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:7px;font-size:10.5px;font-weight:700;letter-spacing:0.12em;color:#84694C}.lltr-badge{padding:2px 7px;background:#EFE7DA;border:1px solid #DCD0BE;color:#5B4631;font-size:10px;font-weight:700;letter-spacing:0.06em}.lltr-desc{margin:0 0 11px;font-size:12.5px;line-height:1.5;color:#4E453C}.lltr-btn{width:100%;min-height:44px;padding:10px 14px;border:1px solid #261E18;border-radius:4px;background:#261E18;color:#FAF7F2!important;font-size:13px;font-weight:700;letter-spacing:-0.01em;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:6px;transition:opacity .16s ease,background .16s ease}.lltr-btn:hover{opacity:.93}.lltr-btn.is-voted{background:#EFE7DA;border-color:#C5B297;color:#241B14!important;cursor:default}.lltr-btn.is-has-video{background:#FFFFFF;border-color:#C8AA7E;color:#231B16!important}.lltr-voted-sub{margin:8px 0 0;font-size:11.5px;line-height:1.45;color:#6A5D4F;text-align:center}.lltr-push-nudge{margin-top:10px;padding-top:10px;border-top:1px dashed #DFD5C5;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:12px;color:#3F362E}.lltr-push-btn{appearance:none;border:1px solid #8A6D4B;background:#FFFDF9;color:#5A432B;padding:5px 10px;border-radius:4px;font-size:11.5px;font-weight:700;cursor:pointer;white-space:nowrap}'; 
-  function injectStyle() {
+  var LIVE_TRYON_CSS = '#leidu-live-tryon-card{margin:10px 0 0;padding:11px 0;background:transparent;border:0;border-top:1px solid #EBEBEB;border-bottom:1px solid #EBEBEB;border-radius:0;font-family:SUIT, "Noto Sans TC", "PingFang TC", -apple-system, BlinkMacSystemFont, "Microsoft JhengHei", sans-serif;color:#111111;word-break:keep-all;box-sizing:border-box}#leidu-live-tryon-card *{box-sizing:border-box}.lltr-eyebrow,.lltr-desc{display:none!important}.lltr-btn{width:100%;min-height:36px;padding:8px 12px;border:1px solid #E0E0E0;border-radius:0;background:#FAFAFA;color:#111111!important;font-size:11.5px;font-weight:400;letter-spacing:-0.01em;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:8px;transition:border-color .16s ease,background .16s ease}.lltr-btn:hover{border-color:#111111;background:#FFFFFF}.lltr-btn .lltr-sub{font-size:10.5px;color:#767676;white-space:nowrap}.lltr-btn.is-voted{background:#F5F5F5;border-color:#DCDCDC;color:#111111!important;cursor:default}.lltr-btn.is-has-video{background:#FFFFFF;border-color:#111111;color:#111111!important}.lltr-push-nudge{margin-top:8px;padding-top:8px;border-top:1px solid #F0F0F0;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:11px;color:#666666}.lltr-push-btn{appearance:none;border:1px solid #111111;background:#FFFFFF;color:#111111;padding:4px 9px;border-radius:0;font-size:10.5px;font-weight:500;cursor:pointer;white-space:nowrap}';
+function injectStyle() {
     if (document.getElementById('leidu-live-tryon-style')) return;
     var st = document.createElement('style');
     st.id = 'leidu-live-tryon-style';
@@ -489,9 +446,7 @@ window.LEIDU_EASYPAY_CAMPAIGN_ENABLED=false;
     var videoEl = findExistingLiveVideoElement();
     if (videoEl) {
       card.innerHTML =
-        '<div class="lltr-eyebrow"><span>LIVE FIT ARCHIVE</span><span class="lltr-badge">提供實穿影片</span></div>' +
-        '<p class="lltr-desc">✓ 您可於下方商品詳情直接觀看真實直播穿搭影片。</p>' +
-        '<button type="button" class="lltr-btn is-has-video" data-lltr-scroll="1">🎥 立即觀看實穿直播影片 ↓</button>';
+        '<button type="button" class="lltr-btn is-has-video" data-lltr-scroll="1"><span class="lltr-main">本單品提供實穿直播影片</span><span class="lltr-sub">立即觀看 ↓</span></button>';
       card.querySelector('[data-lltr-scroll]').addEventListener('click', function () {
         var v = findExistingLiveVideoElement();
         if (v) v.scrollIntoView({ behavior: 'smooth', block: 'center' });
@@ -514,19 +469,16 @@ window.LEIDU_EASYPAY_CAMPAIGN_ENABLED=false;
             '</div>'
           : '';
         card.innerHTML =
-          '<div class="lltr-eyebrow"><span>TUESDAY LIVE TRY-ON</span><span class="lltr-badge">已收到實穿申請</span></div>' +
           '<button type="button" class="lltr-btn is-voted" disabled>' +
-            '✓ 已登記直播實穿申請 · 將於週二直播優先為您展示' +
+            '<span class="lltr-main">✓ 已登記直播實穿申請</span><span class="lltr-sub">週二直播優先展示</span>' +
           '</button>' +
           pushRow;
         var pb = card.querySelector('[data-lltr-push]');
         if (pb) pb.addEventListener('click', triggerPushPrompt);
       } else {
         card.innerHTML =
-          '<div class="lltr-eyebrow"><span>TUESDAY LIVE TRY-ON</span><span class="lltr-badge">每週二首爾實穿直播</span></div>' +
-          '<p class="lltr-desc">想確認實際版型與長度嗎？歡迎點選申請，我們將於每週二直播中親自為您試穿展示。</p>' +
           '<button type="button" class="lltr-btn" data-lltr-vote="1">' +
-            '🎥 申請直播實穿展示 (+1)' +
+            '<span class="lltr-main">申請每週二 12:00 直播實穿展示</span><span class="lltr-sub">首爾實穿直播 →</span>' +
           '</button>';
         var vb = card.querySelector('[data-lltr-vote]');
         if (vb) {
@@ -588,8 +540,8 @@ window.LEIDU_EASYPAY_CAMPAIGN_ENABLED=false;
 (function () {
   'use strict';
 
-  var WL79_CSS = 'html.leidu-is-member .leidu-express-payments,html.leidu-is-member #leidu-express-pay-notice,html.leidu-is-member #NaverChk_Button,html.leidu-is-member #NPAY_BUTTON_BOX_ID,html.leidu-is-member .npay_storebtn_bx,html.leidu-is-member .npay_button_box,html.leidu-is-member #appPaymentButtonBox,html.leidu-is-member #kakao-checkout-button,html.leidu-is-member [id^="NC_ID_"]{display:none!important;visibility:hidden!important;height:0!important;margin:0!important;padding:0!important;overflow:hidden!important}html body #contents .xans-product-detail .infoArea .xans-product-action.fixedActionButton{display:flex!important;flex-wrap:wrap!important;gap:8px!important;width:100%!important}html body #contents .xans-product-detail .infoArea .xans-product-action.fixedActionButton .btn_buy{order:-1!important;flex:1 1 100%!important;width:100%!important;max-width:none!important;min-height:50px!important;height:auto!important;padding:13px 16px!important;display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:center!important;gap:6px!important;white-space:nowrap!important;background:#1F1915!important;border:1px solid #1F1915!important;color:#FAF7F2!important;font-size:14.5px!important;font-weight:800!important;letter-spacing:-0.02em!important;line-height:1.2!important;border-radius:3px!important;text-decoration:none!important;box-sizing:border-box!important;margin:0!important}html body #contents .xans-product-detail .infoArea .xans-product-action.fixedActionButton .btn_buy span.leidu-buy-main{color:#FAF7F2!important;font-weight:800!important;white-space:nowrap!important}html body #contents .xans-product-detail .infoArea .xans-product-action.fixedActionButton .btn_buy span.leidu-buy-sub{color:#F5DCB4!important;font-weight:700!important;font-size:13px!important;white-space:nowrap!important}html body #contents .xans-product-detail .infoArea .xans-product-action.fixedActionButton .btn_cart,html body #contents .xans-product-detail .infoArea .xans-product-action.fixedActionButton .leidu-inquiry-button{flex:1 1 calc(50% - 4px)!important;max-width:none!important;margin:0!important;min-height:44px!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;box-sizing:border-box!important}html body .leidu-guest-join-nudge{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:10px!important;width:100%!important;margin:10px 0 8px!important;padding:11px 14px!important;background:linear-gradient(90deg,#1F1813 0%,#33271D 100%)!important;border:1px solid #D9BC90!important;border-radius:4px!important;color:#FAF7F2!important;text-decoration:none!important;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard",sans-serif!important;font-size:12.5px!important;line-height:1.42!important;word-break:keep-all!important;box-sizing:border-box!important;box-shadow:0 6px 18px rgba(24,18,13,0.12)!important}html body #contents .leidu-guest-join-nudge .leidu-guest-join-copy,html body #leidu-wl79-pdp-guest-bar .leidu-guest-join-copy,html body #leidu-wl79-basket-guest-bar .leidu-guest-join-copy{color:#FAF7F2!important;font-size:12.5px!important;font-weight:500!important;line-height:1.42!important}html body #contents .leidu-guest-join-nudge .leidu-guest-join-copy strong,html body #leidu-wl79-pdp-guest-bar .leidu-guest-join-copy strong{color:#FFE2B0!important;font-weight:800!important}html body #contents .leidu-guest-join-nudge .leidu-guest-join-cta,html body #leidu-wl79-pdp-guest-bar .leidu-guest-join-cta,html body #leidu-wl79-basket-guest-bar .leidu-guest-join-cta{flex-shrink:0!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;padding:6px 11px!important;background:#FEE500!important;color:#191400!important;font-size:11.5px!important;font-weight:800!important;border-radius:3px!important;white-space:nowrap!important}html body .leidu-member-safe-bar{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:8px!important;width:100%!important;margin:10px 0 8px!important;padding:10px 13px!important;background:#FAF6EE!important;border:1px solid #DECBA9!important;border-left:3.5px solid #241C16!important;border-radius:3px!important;color:#241C16!important;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard",sans-serif!important;font-size:12px!important;line-height:1.42!important;word-break:keep-all!important;box-sizing:border-box!important}html body .leidu-member-safe-bar span{color:#241C16!important}html body .leidu-member-safe-bar strong{color:#9E3822!important;font-weight:800!important}html body #contents .xans-order-basketpackage .xans-order-totalorder.displaynone,html body #orderFixItem.displaynone,html body #orderFixArea.displaynone{display:none!important}@media (min-width:768px){html body #orderFixArea,html body #contents .xans-order-basketpackage #orderFixArea{display:none!important}}html body #contents > .section.ec-base-help.xans-order-basketguide,html body #contents .xans-order-basketguide{max-width:1440px!important;width:100%!important;margin:72px auto 0!important;padding:0!important;box-sizing:border-box!important}html body #contents .xans-order-basketpackage #leidu-wl79-basket-guest-bar,html body #contents .xans-order-basketpackage #leidu-wl79-basket-member-bar{max-width:648px!important;width:100%!important;margin:16px 0 0 auto!important;box-sizing:border-box!important}html body #contents .xans-order-basketpackage #orderFixItem:not(.displaynone){max-width:648px!important;width:100%!important;margin:12px 0 0 auto!important;display:flex!important;flex-direction:column!important;gap:10px!important}html body #contents .xans-order-basketpackage .xans-order-empty{padding:84px 20px 76px!important;margin-top:20px!important;text-align:center!important;border-top:1px solid #DCDFE2!important;border-bottom:1px solid #DCDFE2!important}html body #contents .xans-order-basketpackage .xans-order-empty p{margin:0!important;font-size:14px!important;color:#333!important;letter-spacing:-0.01em!important}html body #leidu-empty-basket-cta{display:inline-flex!important;align-items:center!important;justify-content:center!important;margin-top:22px!important;min-width:210px!important;height:44px!important;padding:0 28px!important;background:#181512!important;border:1px solid #181512!important;border-radius:4px!important;color:#FAF7F2!important;font-size:12.5px!important;font-weight:600!important;letter-spacing:0.02em!important;text-decoration:none!important}.xans-order-totalorder a.leidu-basket-orderall-upgraded{background:#1F1915!important;border-color:#1F1915!important;color:#FAF7F2!important;font-weight:800!important}#leidu-orderform-member-card{margin:14px 0;padding:15px 16px;background:#FAF7F2;border:1.5px solid #241C16;border-radius:5px;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard",sans-serif;color:#211B16;box-sizing:border-box}#leidu-orderform-member-card .lomc-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px;padding-bottom:8px;border-bottom:1px solid #E3DACB;font-size:12px;font-weight:800;color:#241C16}#leidu-orderform-member-card .lomc-badge{padding:2px 8px;background:#241C16;color:#F5DCB4!important;font-size:10.5px;font-weight:800;letter-spacing:0.08em;border-radius:2px;white-space:nowrap}#leidu-orderform-member-card .lomc-row{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:5px 0;font-size:13px;color:#4E453C;white-space:nowrap}#leidu-orderform-member-card .lomc-row.is-disc{color:#A63D26;font-weight:800}#leidu-orderform-member-card .lomc-row.is-disc span{color:#A63D26!important;font-weight:800!important}#leidu-orderform-member-card .lomc-row.is-final{margin-top:9px;padding-top:9px;border-top:1px dashed #D8CBB8;font-size:15px;font-weight:800;color:#18130F}@media (max-width:767px){html body #contents .xans-order-basketpackage #leidu-wl79-basket-guest-bar,html body #contents .xans-order-basketpackage #leidu-wl79-basket-member-bar{max-width:100%!important;margin:12px 0 8px!important}html body #orderFixArea:not(.displaynone){left:0!important;right:0!important;bottom:0!important;width:100%!important;max-width:none!important;margin:0!important;padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px))!important;background:rgba(255,255,255,0.98)!important;border-top:1px solid #E5E5E5!important;box-sizing:border-box!important;z-index:980!important}html body #orderFixArea .ec-base-button.gColumn{width:100%!important;margin:0!important;display:flex!important;gap:8px!important}html body #orderFixArea .ec-base-button.gColumn a{flex:1 1 50%!important;height:44px!important;min-height:44px!important;margin:0!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;font-size:12px!important;white-space:nowrap!important;padding:0 8px!important}html body .leidu-guest-join-nudge{flex-direction:column!important;align-items:stretch!important;gap:8px!important;padding:11px 12px!important}html body .leidu-guest-join-nudge .leidu-guest-join-cta{width:100%!important;padding:7px 10px!important;font-size:12px!important;box-sizing:border-box!important;max-width:100%!important}html body #contents .xans-product-detail .infoArea .xans-product-action.fixedActionButton .btn_buy{font-size:13.5px!important;padding:12px 10px!important}html body #contents .xans-product-detail .infoArea .xans-product-action.fixedActionButton .btn_buy span.leidu-buy-sub{font-size:12px!important}}'; 
-  function injectWl79Style() {
+  var WL79_CSS = 'html.leidu-is-member .leidu-express-payments,html.leidu-is-member #leidu-express-pay-notice,html.leidu-is-member #NaverChk_Button,html.leidu-is-member #NPAY_BUTTON_BOX_ID,html.leidu-is-member .npay_storebtn_bx,html.leidu-is-member .npay_button_box,html.leidu-is-member #appPaymentButtonBox,html.leidu-is-member #kakao-checkout-button,html.leidu-is-member [id^="NC_ID_"]{display:none!important;visibility:hidden!important;height:0!important;margin:0!important;padding:0!important;overflow:hidden!important}html body .leidu-guest-join-nudge{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:10px!important;width:100%!important;margin:12px 0 8px!important;padding:11px 14px!important;background:#FAFAFA!important;border:1px solid #EBEBEB!important;border-left:2px solid #111111!important;border-radius:0!important;color:#111111!important;text-decoration:none!important;font-family:SUIT, "Noto Sans TC", "PingFang TC", -apple-system, BlinkMacSystemFont, "Microsoft JhengHei", sans-serif!important;font-size:12px!important;line-height:1.45!important;word-break:keep-all!important;box-sizing:border-box!important;box-shadow:none!important}html body #contents .leidu-guest-join-nudge .leidu-guest-join-copy,html body #leidu-wl79-basket-guest-bar .leidu-guest-join-copy{color:#111111!important;font-size:12px!important;font-weight:400!important;line-height:1.45!important}html body #contents .leidu-guest-join-nudge .leidu-guest-join-copy strong,html body #leidu-wl79-basket-guest-bar .leidu-guest-join-copy strong{color:#111111!important;font-weight:600!important}html body #contents .leidu-guest-join-nudge .leidu-guest-join-cta,html body #leidu-wl79-basket-guest-bar .leidu-guest-join-cta{flex-shrink:0!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;padding:6px 12px!important;background:#111111!important;color:#FFFFFF!important;font-size:11px!important;font-weight:400!important;border-radius:0!important;white-space:nowrap!important}html body .leidu-member-safe-bar{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:8px!important;width:100%!important;margin:12px 0 8px!important;padding:10px 14px!important;background:#FAFAFA!important;border:1px solid #EBEBEB!important;border-left:2px solid #111111!important;border-radius:0!important;color:#111111!important;font-family:SUIT, "Noto Sans TC", "PingFang TC", -apple-system, BlinkMacSystemFont, "Microsoft JhengHei", sans-serif!important;font-size:11.5px!important;line-height:1.45!important;word-break:keep-all!important;box-sizing:border-box!important}html body .leidu-member-safe-bar span{color:#444444!important}html body .leidu-member-safe-bar strong{color:#111111!important;font-weight:600!important}html body #contents .xans-order-basketpackage .xans-order-totalorder.displaynone,html body #orderFixItem.displaynone,html body #orderFixArea.displaynone{display:none!important}@media (min-width:768px){html body #orderFixArea,html body #contents .xans-order-basketpackage #orderFixArea{display:none!important}}html body #contents > .section.ec-base-help.xans-order-basketguide,html body #contents .xans-order-basketguide{max-width:1440px!important;width:100%!important;margin:72px auto 0!important;padding:0!important;box-sizing:border-box!important}html body #contents .xans-order-basketpackage #leidu-wl79-basket-guest-bar,html body #contents .xans-order-basketpackage #leidu-wl79-basket-member-bar{max-width:648px!important;width:100%!important;margin:16px 0 0 auto!important;box-sizing:border-box!important}html body #contents .xans-order-basketpackage #orderFixItem:not(.displaynone){max-width:648px!important;width:100%!important;margin:12px 0 0 auto!important;display:flex!important;flex-direction:column!important;gap:10px!important}html body #contents .xans-order-basketpackage .xans-order-empty{padding:84px 20px 76px!important;margin-top:20px!important;text-align:center!important;border-top:1px solid #EBEBEB!important;border-bottom:1px solid #EBEBEB!important}html body #contents .xans-order-basketpackage .xans-order-empty p{margin:0!important;font-size:13px!important;color:#555555!important;letter-spacing:-0.01em!important}html body #leidu-empty-basket-cta{display:inline-flex!important;align-items:center!important;justify-content:center!important;margin-top:22px!important;min-width:200px!important;height:42px!important;padding:0 26px!important;background:#111111!important;border:1px solid #111111!important;border-radius:0!important;color:#FFFFFF!important;font-size:12px!important;font-weight:400!important;letter-spacing:0.02em!important;text-decoration:none!important}.xans-order-totalorder a.leidu-basket-orderall-upgraded{background:#111111!important;border-color:#111111!important;border-radius:0!important;color:#FFFFFF!important;font-weight:500!important}#leidu-orderform-member-card{margin:14px 0;padding:15px 16px;background:#FAFAFA;border:1px solid #111111;border-radius:0;font-family:SUIT, "Noto Sans TC", "PingFang TC", -apple-system, BlinkMacSystemFont, "Microsoft JhengHei", sans-serif;color:#111111;box-sizing:border-box}#leidu-orderform-member-card .lomc-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px;padding-bottom:8px;border-bottom:1px solid #EBEBEB;font-size:11.5px;font-weight:600;color:#111111}#leidu-orderform-member-card .lomc-badge{padding:2px 7px;background:#111111;color:#FFFFFF!important;font-size:10px;font-weight:500;letter-spacing:0.08em;border-radius:0;white-space:nowrap}#leidu-orderform-member-card .lomc-row{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:5px 0;font-size:12.5px;color:#555555;white-space:nowrap}#leidu-orderform-member-card .lomc-row.is-disc{color:#111111;font-weight:600}#leidu-orderform-member-card .lomc-row.is-disc span{color:#111111!important;font-weight:600!important}#leidu-orderform-member-card .lomc-row.is-final{margin-top:9px;padding-top:9px;border-top:1px solid #EBEBEB;font-size:14px;font-weight:600;color:#111111}@media (max-width:767px){html body #contents .xans-order-basketpackage #leidu-wl79-basket-guest-bar,html body #contents .xans-order-basketpackage #leidu-wl79-basket-member-bar{max-width:100%!important;margin:12px 0 8px!important}html body #orderFixArea:not(.displaynone){left:0!important;right:0!important;bottom:0!important;width:100%!important;max-width:none!important;margin:0!important;padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px))!important;background:rgba(255,255,255,0.98)!important;border-top:1px solid #EBEBEB!important;box-sizing:border-box!important;z-index:980!important}html body #orderFixArea .ec-base-button.gColumn{width:100%!important;margin:0!important;display:flex!important;gap:8px!important}html body #orderFixArea .ec-base-button.gColumn a{flex:1 1 50%!important;height:42px!important;min-height:42px!important;margin:0!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;font-size:12px!important;border-radius:0!important;white-space:nowrap!important;padding:0 8px!important}html body .leidu-guest-join-nudge{flex-direction:column!important;align-items:stretch!important;gap:8px!important;padding:11px 12px!important}html body .leidu-guest-join-nudge .leidu-guest-join-cta{width:100%!important;padding:7px 10px!important;font-size:11.5px!important;box-sizing:border-box!important;max-width:100%!important}}';
+function injectWl79Style() {
     if (document.getElementById('leidu-wl79-checkout-guard-style')) return;
     var st = document.createElement('style');
     st.id = 'leidu-wl79-checkout-guard-style';
@@ -613,8 +565,8 @@ window.LEIDU_EASYPAY_CAMPAIGN_ENABLED=false;
     a.className = 'leidu-guest-join-nudge';
     a.href = buildLoginReturnHref();
     a.innerHTML =
-      '<span class="leidu-guest-join-copy" style="color:#FAF7F2!important;">⚡ 免費註冊會員即享 <strong style="color:#FFE2B0!important;">分級專屬禮遇（5%~10% 折扣）</strong> · 單筆滿 NT$2,500 免運（支援宅配／全家取貨）</span>' +
-      '<span class="leidu-guest-join-cta" style="color:#191400!important;">免費註冊／登入 →</span>';
+      '<span class="leidu-guest-join-copy">免費註冊會員即享 <strong>5% ~ 10% 會員禮遇</strong> · 滿 NT$2,500 免運</span>' +
+      '<span class="leidu-guest-join-cta">登入 · 免費註冊 →</span>';
     return a;
   }
 
@@ -634,40 +586,14 @@ window.LEIDU_EASYPAY_CAMPAIGN_ENABLED=false;
     var rateText = info.rate ? (info.rate + '%') : '5~10%';
     var tierLabel = info.groupName ? ('[' + info.groupName + '] ' + rateText) : ('會員 ' + rateText);
 
-    /* A. Product Detail Page (product/detail.html) */
+    /* A. Product Detail Page (product/detail.html) — handled by #leidu-gm-pdp-member-line */
     var pdpAction = document.querySelector('.xans-product-detail .xans-product-action.fixedActionButton');
     if (pdpAction) {
       var oldGuestBar = document.getElementById('leidu-wl79-pdp-guest-bar');
       var oldMemberBar = document.getElementById('leidu-wl79-pdp-member-bar');
-      var buyBtn = pdpAction.querySelector('.btn_buy, a[onclick*="product_submit(1"]');
-
-      if (info.isLogged) {
-        if (oldGuestBar) oldGuestBar.remove();
-        if (buyBtn && buyBtn.dataset.wl79Upgraded !== 'member') {
-          buyBtn.dataset.wl79Upgraded = 'member';
-          buyBtn.innerHTML = '<span class="leidu-buy-main">立即購買</span><span class="leidu-buy-sub">(自動套用會員 5~10% 折扣)</span>';
-        }
-        /* Also update mobile sticky bottom buy button if present */
-        document.querySelectorAll('#orderFixArea a.btnSubmit[onclick*="product_submit(1"]').forEach(function (mb) {
-          if (mb.dataset.wl79Upgraded !== 'member') {
-            mb.dataset.wl79Upgraded = 'member';
-            mb.textContent = '立即購買 (套用會員折扣)';
-          }
-        });
-        if (!oldMemberBar && pdpAction.parentNode) {
-          var mbar = document.createElement('div');
-          mbar.id = 'leidu-wl79-pdp-member-bar';
-          mbar.className = 'leidu-member-safe-bar';
-          mbar.innerHTML =
-            '<span>✓ 已啟用 <strong>' + tierLabel + ' 無上限自動折抵</strong> · 點選 <strong>[立即購買 / 加入購物車]</strong> 於結帳頁自動折抵 (滿 NT$1,000)</span>';
-          pdpAction.parentNode.insertBefore(mbar, pdpAction);
-        }
-      } else {
-        if (oldMemberBar) oldMemberBar.remove();
-        if (!oldGuestBar && pdpAction.parentNode) {
-          pdpAction.parentNode.insertBefore(createGuestJoinBar('leidu-wl79-pdp-guest-bar'), pdpAction);
-        }
-      }
+      if (oldGuestBar) oldGuestBar.remove();
+      if (oldMemberBar) oldMemberBar.remove();
+      if (typeof window.leiduSyncGmPdp === 'function') window.leiduSyncGmPdp();
     }
 
     /* B. Basket Page (order/basket.html) */
@@ -807,7 +733,7 @@ window.LEIDU_EASYPAY_CAMPAIGN_ENABLED=false;
   document.documentElement.classList.toggle('leidu-is-checkout', checkout);
   document.documentElement.classList.toggle('leidu-is-login', /\/member\/login\.html$/.test(path));
   var st = document.createElement('style'); st.id = 'leidu-wl143-wl137-style';
-  st.textContent = "\nhtml body .leidu-guest-join-nudge,html body .leidu-guest-join-nudge *,html body .leidu-guest-join-cta{box-sizing:border-box!important;max-width:100%!important}\nhtml body #contents .xans-product-detail .infoArea .xans-product-action.fixedActionButton > .gColumn{width:100%!important;flex:1 1 100%!important;display:grid!important;grid-template-columns:122px minmax(0,1fr)!important;gap:8px!important;box-sizing:border-box!important;margin:0!important}\nhtml body #contents .xans-product-detail .infoArea .xans-product-action.fixedActionButton > .gColumn button.leidu-inquiry-button:not(.displaynone){grid-column:1!important;grid-row:1!important;width:100%!important;height:50px!important;min-height:50px!important;padding:0 12px!important;box-sizing:border-box!important;background:#FEE500!important;border:1px solid #E5CE00!important;border-radius:8px!important;color:#191919!important;font-size:13.5px!important;font-weight:700!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:6px!important;cursor:pointer!important}\nhtml body #contents .xans-product-detail .infoArea .xans-product-action.fixedActionButton > .gColumn a.btn_buy:not(.displaynone){grid-column:2!important;grid-row:1!important;width:100%!important;height:50px!important;min-height:50px!important;border-radius:8px!important;margin:0!important;box-sizing:border-box!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:5px!important}\nhtml body #contents .xans-product-detail .infoArea .xans-product-action.fixedActionButton > .gColumn a.btn_cart:not(.displaynone){grid-column:1/-1!important;grid-row:2!important;justify-self:center!important}\nhtml body #leidu-pwa-chip,html body #leidu-pwa-chip .lpwa-chip-btn,html body #leidu-pwa-chip .lpwa-chip-btn span,html body #leidu-pwa-chip .lpwa-chip-close{color:#FAF7F2!important}\nhtml.leidu-is-checkout #leidu-pwa-chip,html.leidu-is-login #leidu-pwa-chip{display:none!important}\nhtml body #leidu-floating-chat-btn{position:fixed;right:14px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:9891;height:44px;padding:0 15px;border-radius:999px;background:#FEE500!important;border:1px solid #E5CE00!important;color:#191919!important;font-weight:800!important;font-size:13px!important;box-shadow:0 8px 22px rgba(0,0,0,0.22);display:inline-flex;align-items:center;justify-content:center;gap:6px;cursor:pointer;font-family:-apple-system,BlinkMacSystemFont,\"Apple SD Gothic Neo\",\"Pretendard\",sans-serif;box-sizing:border-box!important;width:auto!important;max-width:none!important}\nhtml body:has(dialog#leidu-messenger[open]) #leidu-floating-chat-btn{display:none!important}\n@media(max-width:767px){html body #leidu-pwa-chip{left:12px!important;max-width:calc(100vw - 108px)!important}html.leidu-has-sticky-buy body #leidu-pwa-chip,html.leidu-has-sticky-buy body #leidu-floating-chat-btn{bottom:calc(max(76px,var(--leidu-sticky-buy-clearance,76px)) + env(safe-area-inset-bottom,0px))!important}}\n"; (document.head || document.documentElement).appendChild(st);
+  st.textContent = "\nhtml body .leidu-guest-join-nudge,html body .leidu-guest-join-nudge *,html body .leidu-guest-join-cta{box-sizing:border-box!important;max-width:100%!important}\nhtml body #contents .xans-product-detail .infoArea .xans-product-action.fixedActionButton > .gColumn{width:100%!important;flex:1 1 100%!important;display:flex!important;flex-direction:column!important;gap:7px!important;box-sizing:border-box!important;margin:0!important}\nhtml body #contents .xans-product-detail .infoArea .xans-product-action.fixedActionButton button.leidu-inquiry-button{display:none!important}\nhtml body #leidu-pwa-chip,html body #leidu-pwa-chip .lpwa-chip-btn,html body #leidu-pwa-chip .lpwa-chip-btn span,html body #leidu-pwa-chip .lpwa-chip-close{color:#FAF7F2!important}\nhtml.leidu-is-checkout #leidu-pwa-chip,html.leidu-is-login #leidu-pwa-chip{display:none!important}\nhtml body #leidu-floating-chat-btn{position:fixed;right:14px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:9891;height:44px;padding:0 15px;border-radius:999px;background:#FEE500!important;border:1px solid #E5CE00!important;color:#191919!important;font-weight:800!important;font-size:13px!important;box-shadow:0 8px 22px rgba(0,0,0,0.22);display:inline-flex;align-items:center;justify-content:center;gap:6px;cursor:pointer;font-family:SUIT, \"Noto Sans TC\", \"PingFang TC\", -apple-system, BlinkMacSystemFont, \"Microsoft JhengHei\", sans-serif;box-sizing:border-box!important;width:auto!important;max-width:none!important}\nhtml body:has(dialog#leidu-messenger[open]) #leidu-floating-chat-btn{display:none!important}\n@media(max-width:767px){html body #leidu-pwa-chip{left:12px!important;max-width:calc(100vw - 108px)!important}html.leidu-has-sticky-buy body #leidu-pwa-chip,html.leidu-has-sticky-buy body #leidu-floating-chat-btn{bottom:calc(max(76px,var(--leidu-sticky-buy-clearance,76px)) + env(safe-area-inset-bottom,0px))!important}}\n"; (document.head || document.documentElement).appendChild(st);
   var icon = "<svg viewBox=\"0 0 20 20\" width=\"17\" height=\"17\" aria-hidden=\"true\" style=\"flex:none;display:block\"><path fill=\"#191919\" d=\"M10 2.4c-4.75 0-8.6 3.04-8.6 6.8 0 2.38 1.55 4.48 3.9 5.69-.15.86-.56 2.13-.96 2.75-.13.2.05.45.28.38 1.14-.34 2.68-1.15 3.66-1.9.57.08 1.14.12 1.72.12 4.75 0 8.6-3.04 8.6-6.8S14.75 2.4 10 2.4Z\"/></svg>";
   function start() {
     document.querySelectorAll('.xans-product-detail button.leidu-inquiry-button').forEach(function (b) {
@@ -1199,7 +1125,7 @@ window.LEIDU_EASYPAY_CAMPAIGN_ENABLED=false;
       var link = event.target.closest('a[href*="/shopinfo/guide.html#leidu-contact"],a[href="#leidu-contact"],a[href*="pf.kakao.com/_txmcxgG"]');
       if (!link) return;
       event.preventDefault();
-      var trigger = document.querySelector('.xans-product-detail .leidu-inquiry-button') || fab;
+      var trigger = fab || document.querySelector('.leidu-inquiry-button');
       trigger.click();
     });
     var frame = 0;
@@ -1301,7 +1227,7 @@ window.LEIDU_EASYPAY_CAMPAIGN_ENABLED=false;
     var banner = document.createElement('div'); banner.id = 'leidu-autofill-addr-notice';
     banner.setAttribute('role', 'status');
     banner.textContent = '✓ 已自動帶入您最近一次的收件地址';
-    banner.style.cssText = 'margin:0 0 10px;padding:10px 12px;border:1px solid #ddd8cd;border-radius:6px;background:#faf9f5;color:#4a5143;font-size:12px;line-height:1.6;word-break:keep-all;box-sizing:border-box;max-width:100%';
+    banner.style.cssText = 'margin:0 0 10px;padding:10px 12px;border:1px solid #E5E5E5;border-radius:0;background:#FAFAFA;color:#333333;font-size:12px;line-height:1.6;word-break:keep-all;box-sizing:border-box;max-width:100%';
     target.parentNode.insertBefore(banner, target);
   }
   function recalculateShipping() {
@@ -1463,7 +1389,7 @@ window.LEIDU_EASYPAY_CAMPAIGN_ENABLED=false;
     if (!target || !target.parentNode) return;
     var note = document.createElement('div'); note.id = 'leidu-shipping-memory-notice'; note.setAttribute('role','status');
     note.textContent = '✓ 已自動還原您先前填寫的收件資訊';
-    note.style.cssText = 'margin:6px 0 10px;color:#4a5143;font-size:12px;line-height:1.6;word-break:keep-all';
+    note.style.cssText = 'margin:6px 0 10px;color:#555555;font-size:12px;line-height:1.6;word-break:keep-all';
     target.parentNode.insertBefore(note,target);
   }
   function read(m) {
@@ -1540,10 +1466,10 @@ window.LEIDU_EASYPAY_CAMPAIGN_ENABLED=false;
     var member=profile(),host=document.querySelector("#contents,main");
     if (!member||!host) return false;
     var card=document.createElement("section");card.id="leidu-membership-self-match";
-    card.style.cssText="box-sizing:border-box;max-width:100%;margin:16px 0;padding:20px;border:1px solid #ded8cc;background:#faf8f3;color:#29251f;line-height:1.6";
-    card.innerHTML='<h3 style="margin:0 0 8px;font-size:17px">스마트스토어 구매내역 연결</h3><p style="margin:0 0 12px">스마트스토어 주문자 성함과 휴대폰 번호를 입력하면 등급과 배송지를 연결합니다.</p><form style="display:flex;flex-wrap:wrap;gap:8px"><label style="flex:1;min-width:160px">스마트스토어 주문자 성함<input type="text" name="name" autocomplete="name" required minlength="2" maxlength="80" style="box-sizing:border-box;width:100%;min-height:42px;padding:9px;border:1px solid #ccc5b9"></label><label style="flex:1;min-width:180px">휴대폰 번호<input type="tel" name="cellphone" autocomplete="tel" inputmode="tel" required maxlength="20" style="box-sizing:border-box;width:100%;min-height:42px;padding:9px;border:1px solid #ccc5b9"></label><button type="submit" style="align-self:end;min-height:42px;padding:9px 18px;border:1px solid #29251f;background:#29251f;color:white">1초 등급·배송지 연결</button></form><p role="status" aria-live="polite" style="margin:10px 0 0"></p><a href="/member/modify.html" hidden>회원정보 확인·수정</a>';
+    card.style.cssText="box-sizing:border-box;max-width:100%;margin:16px 0;padding:20px;border:1px solid #EBEBEB;background:#FAFAFA;color:#111111;line-height:1.6";
+    card.innerHTML='<h3 style="margin:0 0 8px;font-size:17px">스마트스토어 구매내역 연결</h3><p style="margin:0 0 12px">스마트스토어 주문자 성함과 휴대폰 번호를 입력하면 등급과 배송지를 연결합니다.</p><form style="display:flex;flex-wrap:wrap;gap:8px"><label style="flex:1;min-width:160px">스마트스토어 주문자 성함<input type="text" name="name" autocomplete="name" required minlength="2" maxlength="80" style="box-sizing:border-box;width:100%;min-height:42px;padding:9px;border:1px solid #DCDCDC;border-radius:0"></label><label style="flex:1;min-width:180px">휴대폰 번호<input type="tel" name="cellphone" autocomplete="tel" inputmode="tel" required maxlength="20" style="box-sizing:border-box;width:100%;min-height:42px;padding:9px;border:1px solid #DCDCDC;border-radius:0"></label><button type="submit" style="align-self:end;min-height:42px;padding:9px 18px;border:1px solid #111111;background:#111111;color:#FFFFFF">1초 등급·배송지 연결</button></form><p role="status" aria-live="polite" style="margin:10px 0 0"></p><a href="/member/modify.html" hidden>회원정보 확인·수정</a>';
     host.insertBefore(card,host.firstChild);
-    var relogin=document.createElement('a');relogin.href='/exec/front/Member/logout/?returnUrl=%2Fmember%2Flogin.html';relogin.textContent='🔄 1초 재로그인하여 등급 바로 반영하기';relogin.setAttribute('role','button');relogin.hidden=true;relogin.style.cssText='display:none;box-sizing:border-box;min-height:42px;margin-top:14px;padding:11px 14px;border:1px solid #baa17c;background:#fff8eb;color:#3c3020;font-weight:700;text-align:center;text-decoration:none';card.appendChild(relogin);
+    var relogin=document.createElement('a');relogin.href='/exec/front/Member/logout/?returnUrl=%2Fmember%2Flogin.html';relogin.textContent='🔄 1초 재로그인하여 등급 바로 반영하기';relogin.setAttribute('role','button');relogin.hidden=true;relogin.style.cssText='display:none;box-sizing:border-box;min-height:42px;margin-top:14px;padding:11px 14px;border:1px solid #111111;background:#FAFAFA;color:#111111;font-weight:700;text-align:center;text-decoration:none';card.appendChild(relogin);
     var form=card.querySelector("form"),phone=card.querySelector('[name="cellphone"]'),name=card.querySelector('[name="name"]'),button=card.querySelector("button"),status=card.querySelector('[role="status"]'),help=card.querySelector("a");
     phone.value=member.cellphone;name.value=member.name;
     form.addEventListener("submit",async function(event){
@@ -1603,7 +1529,7 @@ window.leiduMembershipSelfMatch=window.leiduMembershipSelfMatch||async function(
   function reloginCopy(host,key){
     if(!host||host.querySelector('[data-leidu-relogin-copy="'+key+'"]'))return;
     var box=document.createElement("aside");box.dataset.leiduReloginCopy=key;
-    box.style.cssText="box-sizing:border-box;margin:14px 0;padding:14px 16px;border:1px solid #d7c8ad;background:#faf7ef;color:#332b22;font-size:13px;line-height:1.65";
+    box.style.cssText="box-sizing:border-box;margin:14px 0;padding:14px 16px;border:1px solid #EBEBEB;background:#FAFAFA;color:#111111;font-size:13px;line-height:1.65";
     var text=document.createElement("p");text.textContent=COPY;text.style.margin="0 0 8px";
     var link=document.createElement("a");link.href=RELOGIN;link.textContent="🔄 重新登入以更新會員狀態";link.style.cssText="color:inherit;font-weight:600;text-decoration:underline";
     box.append(text,link);if(key==="join"){var heading=host.querySelector("h1,h2,h3,.title");if(heading)heading.after(box);else host.prepend(box);}else host.appendChild(box);
@@ -1653,8 +1579,8 @@ window.leiduMembershipSelfMatch=window.leiduMembershipSelfMatch||async function(
     if(document.getElementById("leidu-vip-welcome-sheet")||document.querySelector("#leidu-messenger[open]"))return;
     var sheet=document.createElement("dialog");sheet.id="leidu-vip-welcome-sheet";
     sheet.setAttribute("aria-labelledby","leidu-vip-welcome-title");
-    sheet.style.cssText="box-sizing:border-box;max-width:calc(100vw - 32px);width:440px;padding:30px 26px;border:1px solid #b29a72;background:#111;color:#f8f3e8;border-radius:3px;box-shadow:0 20px 80px #0007";
-    sheet.innerHTML='<h2 id="leidu-vip-welcome-title" style="margin:0 0 14px;font-size:21px;line-height:1.5;font-weight:500">✨ 스마트스토어 단골 등급(최대 15% VVIP) 1초 연결</h2><p style="margin:0 0 22px;font-size:13px;line-height:1.8">간편가입 계정은 아래 성함·연락처 입력 시 스마트스토어 VIP 등급과 최근 배송지가 1초 만에 자동 승계됩니다.</p><form><label style="display:block;margin-bottom:14px">스마트스토어 주문자 성함<input name="name" autocomplete="name" required minlength="2" maxlength="80" style="box-sizing:border-box;width:100%;margin-top:7px;padding:12px;background:#fbf7ee;border:1px solid #c4bba8;border-radius:0;color:#111;font-size:16px"></label><label style="display:block;margin-bottom:18px">휴대폰 번호<input name="cellphone" placeholder="010-0000-0000" type="tel" autocomplete="tel" inputmode="tel" required maxlength="20" style="box-sizing:border-box;width:100%;margin-top:7px;padding:12px;background:#fbf7ee;border:1px solid #c4bba8;border-radius:0;color:#111;font-size:16px"></label><button type="submit" style="width:100%;padding:14px;border:1px solid #e5d9bd;background:#efe6d1;color:#111;font-size:14px;font-weight:600">내 등급 &amp; 배송지 1초 연결하기</button></form><p role="status" aria-live="polite" style="font-size:13px;line-height:1.8"></p><button type="button" data-vip-dismiss style="width:100%;padding:10px 0;border:0;background:transparent;color:#f8f3e8;font-size:12px;text-decoration:underline">신규 고객이에요 · 12% 할인가로 바로 쇼핑하기</button>';
+    sheet.style.cssText="box-sizing:border-box;max-width:calc(100vw - 32px);width:440px;padding:30px 26px;border:1px solid #111111;background:#FFFFFF;color:#111111;border-radius:0;box-shadow:0 20px 80px #0007";
+    sheet.innerHTML='<h2 id="leidu-vip-welcome-title" style="margin:0 0 14px;font-size:21px;line-height:1.5;font-weight:500">✨ 스마트스토어 단골 등급(최대 15% VVIP) 1초 연결</h2><p style="margin:0 0 22px;font-size:13px;line-height:1.8">간편가입 계정은 아래 성함·연락처 입력 시 스마트스토어 VIP 등급과 최근 배송지가 1초 만에 자동 승계됩니다.</p><form><label style="display:block;margin-bottom:14px">스마트스토어 주문자 성함<input name="name" autocomplete="name" required minlength="2" maxlength="80" style="box-sizing:border-box;width:100%;margin-top:7px;padding:12px;background:#FFFFFF;border:1px solid #DCDCDC;border-radius:0;color:#111;font-size:16px"></label><label style="display:block;margin-bottom:18px">휴대폰 번호<input name="cellphone" placeholder="010-0000-0000" type="tel" autocomplete="tel" inputmode="tel" required maxlength="20" style="box-sizing:border-box;width:100%;margin-top:7px;padding:12px;background:#FFFFFF;border:1px solid #DCDCDC;border-radius:0;color:#111;font-size:16px"></label><button type="submit" style="width:100%;padding:14px;border:1px solid #111111;background:#111111;color:#FFFFFF;font-size:14px;font-weight:600">내 등급 &amp; 배송지 1초 연결하기</button></form><p role="status" aria-live="polite" style="font-size:13px;line-height:1.8"></p><button type="button" data-vip-dismiss style="width:100%;padding:10px 0;border:0;background:transparent;color:#767676;font-size:12px;text-decoration:underline">신규 고객이에요 · 12% 할인가로 바로 쇼핑하기</button>';
     document.body.appendChild(sheet);reloginCopy(sheet,"welcome");
     var form=sheet.querySelector("form"),name=form.elements.name,phone=form.elements.cellphone,status=sheet.querySelector('[role="status"]'),button=form.querySelector("button");
     name.value=m.name;phone.value=m.phone;
@@ -1694,11 +1620,7 @@ window.leiduMembershipSelfMatch=window.leiduMembershipSelfMatch||async function(
     document.querySelectorAll(".xans-member-joincomplete").forEach(function(el){reloginCopy(el,"join");});
     if(/\/member\/login\.html$/.test(location.pathname))reloginCopy(document.querySelector(".snsArea,.snsLogin,.xans-member-login")||document.querySelector("#contents"),"login");
     if(/^\/myshop\//.test(location.pathname))reloginCopy(document.getElementById("leidu-membership-self-match")||document.querySelector("#contents"),"myshop");
-    document.querySelectorAll(".leidu-product-notes details:has(.leidu-size-note) > summary,.xans-product-detail a,.xans-product-detail button").forEach(function(el){
-      var sizeBox=el.getBoundingClientRect();
-      if(!sizeBox.width||!sizeBox.height)return;
-      if(/사이즈|SIZE/i.test(el.textContent||"")){el.style.setProperty("color","#967b4e");el.style.setProperty("font-weight","600");el.style.setProperty("text-decoration","underline");el.title="詳細平量尺寸 (cm)";if(!el.querySelector("[data-leidu-size-badge]")){var badge=document.createElement("small");badge.dataset.leiduSizeBadge="1";badge.textContent="平量尺寸表";badge.style.cssText="margin-left:6px;font-size:11px;color:#967b4e";el.appendChild(badge);}}
-    });
+    /* WL-167 size underline removed for Gentle Monster minimal consistency */
     mountWelcome();
   }
   window.leiduVerifiedMembershipBridge=window.leiduVerifiedMembershipBridge||{};
@@ -1735,7 +1657,7 @@ window.leiduMembershipSelfMatch=window.leiduMembershipSelfMatch||async function(
 
   var st = document.createElement('style');
   st.id = 'leidu-wl349-guest-price-lock-style';
-  st.textContent = '#cafe24pro_locale_mount,#leidu-wl349-guest-lock-card{display:none!important;visibility:hidden!important;pointer-events:none!important;opacity:0!important}html.leidu-is-guest body #contents .xans-product-detail .infoArea .info_table tr.leidu-has-member-price #span_product_price_text{color:#111111!important;font-size:19px!important;font-weight:700!important;line-height:25px!important;text-decoration:none!important;text-decoration-line:none!important;letter-spacing:-0.015em!important}html.leidu-is-guest body #contents .xans-product-detail .infoArea .info_table .leidu-pdp-benefit-wrap,html.leidu-is-guest body #contents .xans-product-detail .infoArea .leidu-pdp-total-benefit{display:none!important}';
+  st.textContent = '#cafe24pro_locale_mount,#leidu-wl349-guest-lock-card{display:none!important;visibility:hidden!important;pointer-events:none!important;opacity:0!important}html.leidu-is-guest body #contents .xans-product-detail .infoArea .info_table tr.leidu-has-member-price #span_product_price_text{color:#111111!important;font-size:13px!important;font-weight:400!important;line-height:1.45!important;text-decoration:none!important;text-decoration-line:none!important;letter-spacing:-0.015em!important}html.leidu-is-guest body #contents .xans-product-detail .infoArea .info_table .leidu-pdp-benefit-wrap,html.leidu-is-guest body #contents .xans-product-detail .infoArea .leidu-pdp-total-benefit{display:none!important}';
   (document.head || document.documentElement).appendChild(st);
 
   function syncWl349Pdp() {
@@ -1792,7 +1714,7 @@ window.leiduMembershipSelfMatch=window.leiduMembershipSelfMatch||async function(
     'html body #contents .prdList > li .description .spec > li.deco_price{display:flex!important;align-items:center!important;justify-content:flex-start!important;flex-wrap:wrap!important;gap:4px 6px!important}',
     'html body #contents .prdList > li .description .spec > li.leidu-price-spec-row > strong.title.displaynone,',
     'html body #contents .prdList > li .description .spec > li.leidu-spec-empty-hide{display:none!important}',
-    'html body #contents .prdList > li .description .spec > li em.leidu-gm-rev-chip{display:inline-flex!important;align-items:baseline!important;gap:3px!important;margin-left:auto!important;font-style:normal!important;font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",sans-serif!important;font-size:11px!important;font-weight:500!important;line-height:1.2!important;color:#8A8A8A!important;white-space:nowrap!important;font-variant-numeric:tabular-nums!important;text-decoration:none!important}',
+    'html body #contents .prdList > li .description .spec > li em.leidu-gm-rev-chip{display:inline-flex!important;align-items:baseline!important;gap:3px!important;margin-left:auto!important;font-style:normal!important;font-family:SUIT,"Noto Sans TC","PingFang TC",-apple-system,BlinkMacSystemFont,"Microsoft JhengHei",sans-serif!important;font-size:11px!important;font-weight:500!important;line-height:1.2!important;color:#8A8A8A!important;white-space:nowrap!important;font-variant-numeric:tabular-nums!important;text-decoration:none!important}',
     'html body #contents .prdList > li .description .spec > li em.leidu-gm-rev-chip b{font-size:12px!important;font-weight:600!important;color:#111111!important;font-style:normal!important;text-decoration:none!important}',
     '.leidu-runway-col .leidu-runway-rev-chip{display:inline-flex!important;align-items:baseline!important;align-self:flex-start!important;width:fit-content!important;max-width:max-content!important;gap:3px!important;margin:2px 0 2px 0!important;padding:2px 7px!important;border-radius:999px!important;background:rgba(255,255,255,0.16)!important;border:1px solid rgba(255,255,255,0.32)!important;font-style:normal!important;font-size:10px!important;font-weight:500!important;line-height:1.25!important;color:rgba(255,255,255,0.95)!important;letter-spacing:0.02em!important;flex:0 0 auto!important}',
     '.leidu-runway-col .leidu-runway-rev-chip b{font-weight:700!important;color:#ffffff!important}',
@@ -1800,7 +1722,7 @@ window.leiduMembershipSelfMatch=window.leiduMembershipSelfMatch||async function(
     '.leidu-pdp-top-rev-link b{color:#111111!important;font-weight:700!important}',
     '@media(max-width:767px){html body #contents .prdList > li .description .spec > li em.leidu-gm-rev-chip{font-size:10px!important}html body #contents .prdList > li .description .spec > li em.leidu-gm-rev-chip b{font-size:11px!important}}'
   ].join('');
-  var GM_CHECKOUT_CSS = "html.leidu-is-checkout,html.leidu-is-checkout body,html body#userStyle ,html body#userStyle #wrap,html body#userStyle #container,html body#userStyle #contents,html body#userStyle .orderWrap,html body#userStyle #mCafe24Order{background:#FFFFFF!important;background-color:#FFFFFF!important;font-family:\"Pretendard\",-apple-system,BlinkMacSystemFont,\"Apple SD Gothic Neo\",\"Noto Sans KR\",sans-serif!important;color:#111111!important;-webkit-font-smoothing:antialiased}html body#userStyle #header{background:#FFFFFF!important;border:0!important;border-bottom:1px solid #EAEAEA!important;max-width:100%!important;padding:0!important}html body#userStyle #header .header{max-width:1180px!important;margin:0 auto!important;height:60px!important;padding:0 24px!important;display:flex!important;align-items:center!important;justify-content:space-between!important;border:0!important;position:relative!important}html body#userStyle #header .header h1{position:static!important;margin:0!important;padding:0!important}html body#userStyle #header .header h1 a{font-family:\"Pretendard\",\"Helvetica Neue\",Arial,sans-serif!important;font-size:21px!important;font-weight:800!important;letter-spacing:0.12em!important;color:#111111!important;text-decoration:none!important}html body#userStyle #header .headerMenu{position:static!important;display:flex!important;align-items:center!important;gap:20px!important;width:auto!important}html body#userStyle #header .headerMenu span.btnBasket,html body#userStyle #header .headerMenu a{position:static!important;display:inline-flex!important;align-items:baseline!important;width:auto!important;height:auto!important;min-width:max-content!important;white-space:nowrap!important;background:none!important;text-indent:0!important;font-size:12.5px!important;font-weight:500!important;color:#111111!important;text-decoration:none!important;margin:0!important;padding:0!important}html body#userStyle #header .headerMenu a::before,html body#userStyle #header .headerMenu a::after{display:none!important;content:none!important}html body#userStyle #header .headerMenu .count{position:static!important;display:inline!important;background:none!important;color:#111111!important;font-size:12.5px!important;font-weight:600!important;padding:0 0 0 3px!important}html body#userStyle #header .headerMenu .EC-Layout-Basket-count::before{content:\"(\"}html body#userStyle #header .headerMenu .EC-Layout-Basket-count::after{content:\")\"}html body#userStyle #header .titleArea{max-width:1180px!important;margin:0 auto!important;padding:28px 24px 16px!important;border:0!important;background:#FFFFFF!important;text-align:left!important}html body#userStyle #header .titleArea h1{font-size:19px!important;font-weight:600!important;letter-spacing:-0.02em!important;color:#111111!important;margin:0!important;padding:0!important}html body#userStyle #mCafe24Order .rightGroup,html body#userStyle #mCafe24Order .rightGroup > div,html body#userStyle #mCafe24Order .leftGroup,html body#userStyle #mCafe24Order .leftGroup > *{background:#FFFFFF!important;border-top-width:0!important}html body#userStyle #mCafe24Order .ec-base-fold,html body#userStyle #mCafe24Order .pannelArea{border:0!important;border-top:1.5px solid #111111!important;margin:0 0 34px!important;padding:0!important;background:#FFFFFF!important;box-shadow:none!important}html body#userStyle #mCafe24Order .ec-base-fold > .title,html body#userStyle #mCafe24Order .pannelArea > .title{padding:16px 0 14px!important;background:#FFFFFF!important;border:0!important;border-bottom:1px solid #EBEBEB!important}html body#userStyle #mCafe24Order .ec-base-fold > .title::before,html body#userStyle #mCafe24Order .ec-base-fold > .title::after,html body#userStyle #mCafe24Order .ec-base-fold > .title h2::before{display:none!important;content:none!important;background:none!important}html body#userStyle #mCafe24Order .ec-base-fold > .title h2,html body#userStyle #mCafe24Order .pannelArea > .title h2{padding:0!important;margin:0!important;font-size:14px!important;font-weight:700!important;color:#111111!important}html body#userStyle #mCafe24Order .ec-base-fold > .contents,html body#userStyle #mCafe24Order .pannelArea > .contents{padding:18px 0 0!important;max-width:100%!important;width:100%!important}html body#userStyle #mCafe24Order .ec-base-table,html body#userStyle #mCafe24Order .ec-base-table table,html body#userStyle #mCafe24Order .ec-base-table th,html body#userStyle #mCafe24Order .ec-base-table td,html body#userStyle #mCafe24Order .ec-address{max-width:100%!important}html body#userStyle #mCafe24Order .leftGroup input[type=\"text\"],html body#userStyle #mCafe24Order .leftGroup input[type=\"password\"],html body#userStyle #mCafe24Order .leftGroup input[type=\"tel\"],html body#userStyle #mCafe24Order .leftGroup input[type=\"email\"],html body#userStyle #mCafe24Order .leftGroup select{border:1px solid #D8D8D8!important;border-radius:0!important;background:#FFFFFF!important;height:44px!important;font-size:13px!important;color:#111111!important;box-shadow:none!important;box-sizing:border-box!important}html body#userStyle #mCafe24Order .leftGroup textarea{border:1px solid #D8D8D8!important;border-radius:0!important;background:#FFFFFF!important;font-size:13px!important;color:#111111!important;box-shadow:none!important;box-sizing:border-box!important}html body#userStyle #mCafe24Order #btn_search_rzipcode{height:44px!important;border:1px solid #111111!important;border-radius:0!important;background:#FFFFFF!important;color:#111111!important;font-size:12.5px!important;font-weight:600!important}html body#userStyle #mCafe24Order #ec-jigsaw-area-orderProduct .thumbnail img{border-radius:0!important;object-fit:cover!important}html body#userStyle #mCafe24Order #ec-jigsaw-area-orderProduct .totalPrice{background:#F8F8F8!important;border-radius:0!important;padding:13px 16px!important;border:0!important}html body#userStyle #ec-jigsaw-area-paymethod .payMethod > li,html body#userStyle #ec-jigsaw-area-paymethod .column,html body#userStyle #ec-jigsaw-area-paymethod .column > div,html body#userStyle #ec-jigsaw-area-paymethod .column > div > div,html body#userStyle #ec-jigsaw-area-paymethod .inner,html body#userStyle #payment_input_direct_card,html body#userStyle #ec-order-payment-directpay-card-form{border:0!important;outline:0!important;background:#FFFFFF!important;border-radius:0!important;box-shadow:none!important;padding-left:0!important;padding-right:0!important}html body#userStyle #ec-jigsaw-area-paymethod .ec-paymethod-newArea *,html body#userStyle #ec-jigsaw-area-paymethod .payMethod *{border-left-width:0!important}html body#userStyle #ec-jigsaw-area-paymethod.leidu-gm-pay-ready .column > div > div > span.ec-base-label,html body#userStyle #ec-jigsaw-area-paymethod.leidu-gm-pay-ready ul.payMethod > li > input[name=\"addr_paymethod\"],html body#userStyle #ec-jigsaw-area-paymethod.leidu-gm-pay-ready ul.payMethod > li > label{display:none!important}#leidu-gm-pay-selector{display:flex;flex-direction:column;gap:18px;margin-bottom:20px;padding-bottom:20px;border-bottom:1px solid #EFEFEF}.leidu-gm-pay-group-label{font-size:12px;font-weight:600;color:#666666;margin-bottom:8px}.leidu-gm-pay-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.leidu-gm-pay-btn{height:46px;padding:0 10px;border:1px solid #D8D8D8;border-radius:0;background:#FFFFFF;color:#111111;font-size:12.5px;font-weight:500;display:flex;align-items:center;justify-content:center;gap:6px;cursor:pointer;white-space:nowrap;box-sizing:border-box}.leidu-gm-pay-btn.is-selected{border:1.5px solid #111111;background:#111111;color:#FFFFFF;font-weight:600}.leidu-gm-pay-btn.is-coming-soon{border:1px dashed #DFDFDF;background:#FAFAFA;color:#9E9E9E;cursor:not-allowed}.leidu-gm-pay-soon-tag{font-size:10.5px;color:#A8A8A8;font-weight:400}.leidu-gm-pay-badge{display:inline-flex;align-items:center;justify-content:center;height:17px;padding:0 5px;font-size:9.5px;font-weight:800}.leidu-gm-pay-btn.is-coming-soon .leidu-gm-pay-badge{opacity:0.55}.leidu-gm-pay-badge.is-npay{background:#03C75A;color:#FFFFFF}.leidu-gm-pay-badge.is-kakao{background:#FEE500;color:#191919}html body#userStyle #ec-order-payment-directpay-card-form table,html body#userStyle #ec-order-payment-directpay-card-form tbody,html body#userStyle #ec-order-payment-directpay-card-form tr{display:block!important;width:100%!important;border:0!important}html body#userStyle #ec-order-payment-directpay-card-form tr:nth-child(n+3):not(:has(#directpay_card_installment_select)){display:none!important}html body#userStyle #ec-order-payment-directpay-card-form th{display:block!important;width:100%!important;padding:4px 0 8px!important;font-size:12px!important;font-weight:600!important;color:#666666!important;background:transparent!important;border:0!important;text-align:left!important}html body#userStyle #ec-order-payment-directpay-card-form td{display:block!important;width:100%!important;padding:0 0 16px!important;border:0!important}html body#userStyle #ec-order-payment-directpay-card-form .ec-paymethod-card{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:8px!important;width:100%!important}html body#userStyle #ec-order-payment-directpay-card-form .ec-paymethod-card .ec-base-label{display:block!important;width:100%!important;max-width:none!important;min-width:0!important;height:auto!important;margin:0!important;padding:0!important}html body#userStyle #ec-order-payment-directpay-card-form .ec-paymethod-card input[type=\"radio\"]{position:absolute!important;opacity:0!important;pointer-events:none!important}html body#userStyle #ec-order-payment-directpay-card-form .ec-paymethod-card label{width:100%!important;max-width:none!important;min-width:0!important;height:46px!important;padding:0 10px!important;margin:0!important;box-sizing:border-box!important;border:1px solid #DCDCDC!important;border-radius:0!important;background:#FFFFFF!important;display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:center!important;gap:7px!important;font-size:12.5px!important;font-weight:500!important;color:#111111!important;white-space:nowrap!important;cursor:pointer!important}html body#userStyle #ec-order-payment-directpay-card-form .ec-paymethod-card input:checked + label{border:1.5px solid #111111!important;background:#F6F6F6!important;font-weight:700!important}html body#userStyle #ec-order-payment-directpay-card-form .ec-paymethod-card label img{width:18px!important;height:18px!important;margin:0!important;flex:none!important}html body#userStyle #mCafe24Order .rightGroup #ec-jigsaw-area-payment{border:1px solid #111111!important;padding:24px 24px 20px!important;margin:0!important;background:#FFFFFF!important}html body#userStyle #mCafe24Order #ec-jigsaw-area-payment > .title{padding:0 0 14px!important;border-bottom:1px solid #111111!important}html body#userStyle #mCafe24Order #ec-jigsaw-area-payment > .title h2{font-size:15px!important;font-weight:700!important}html body#userStyle #mCafe24Order #ec-jigsaw-area-payment > .contents{padding:14px 0 0!important}html body#userStyle #mCafe24Order #ec-jigsaw-area-payment table th,html body#userStyle #mCafe24Order #ec-jigsaw-area-payment table td{padding:7px 0!important;font-size:13px!important;border:0!important;background:transparent!important}html body#userStyle #mCafe24Order #ec-jigsaw-area-payment .totalPay{margin-top:12px!important;padding:15px 0 0!important;border-top:1px solid #E5E5E5!important;background:transparent!important}html body#userStyle #mCafe24Order #btn_payment,html body#userStyle #mCafe24Order .btnSubmit{width:100%!important;height:52px!important;line-height:52px!important;background:#111111!important;border:1px solid #111111!important;border-radius:0!important;color:#FFFFFF!important;font-size:14px!important;font-weight:600!important;letter-spacing:0.02em!important}html body#userStyle #mCafe24Order #ec-jigsaw-area-agreement,html body#userStyle #mCafe24Order .agreeArea{border:1px solid #E5E5E5!important;border-top:0!important;border-radius:0!important;padding:16px 22px!important;margin:0!important;background:#FAFAFA!important;box-shadow:none!important}@media(min-width:960px){html body#userStyle #mCafe24Order{max-width:1180px!important;width:100%!important;box-sizing:border-box!important;margin:0 auto!important;padding:8px 24px 100px!important;display:grid!important;grid-template-columns:minmax(0,1fr) 380px!important;gap:56px!important;align-items:start!important;border:0!important;box-shadow:none!important}html body#userStyle #mCafe24Order .leftGroup{width:100%!important;max-width:none!important;float:none!important;margin:0!important;padding:0!important}html body#userStyle #mCafe24Order .rightGroup{width:380px!important;float:none!important;position:sticky!important;top:24px!important;margin:0!important;padding:0!important}html body#userStyle #mCafe24Order .leftGroup input[type=\"text\"]:not(#rzipcode1):not([id*=\"phone\"]):not(#oemail1):not(#oemail2),html body#userStyle #mCafe24Order .leftGroup input[type=\"password\"],html body#userStyle #mCafe24Order .leftGroup select:not([id*=\"phone\"]):not([name*=\"phone\"]),html body#userStyle #mCafe24Order .leftGroup textarea{width:100%!important;max-width:100%!important}html body#userStyle #mCafe24Order #rzipcode1{width:calc(100% - 104px)!important;display:inline-block!important}html body#userStyle #mCafe24Order #btn_search_rzipcode{width:96px!important;margin-left:8px!important;padding:0!important;vertical-align:top!important}}@media(max-width:959px){html body#userStyle #header .header{height:54px!important;padding:0 16px!important}html body#userStyle #header .titleArea{padding:20px 16px 12px!important}html body#userStyle #mCafe24Order{max-width:100%!important;width:100%!important;box-sizing:border-box!important;padding:4px 16px 88px!important;display:block!important}html body#userStyle #mCafe24Order .leftGroup,html body#userStyle #mCafe24Order .rightGroup{width:100%!important;max-width:100%!important;float:none!important;position:static!important;margin:0!important;padding:0!important}.leidu-gm-pay-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}html body#userStyle #ec-order-payment-directpay-card-form .ec-paymethod-card{grid-template-columns:repeat(2,minmax(0,1fr))!important}}";
+  var GM_CHECKOUT_CSS = "html.leidu-is-checkout,html.leidu-is-checkout body,html body#userStyle ,html body#userStyle #wrap,html body#userStyle #container,html body#userStyle #contents,html body#userStyle .orderWrap,html body#userStyle #mCafe24Order{background:#FFFFFF!important;background-color:#FFFFFF!important;font-family:SUIT, \"Noto Sans TC\", \"PingFang TC\", -apple-system, BlinkMacSystemFont, \"Microsoft JhengHei\", sans-serif!important;color:#111111!important;-webkit-font-smoothing:antialiased}html body#userStyle #header{background:#FFFFFF!important;border:0!important;border-bottom:1px solid #EAEAEA!important;max-width:100%!important;padding:0!important}html body#userStyle #header .header{max-width:1180px!important;margin:0 auto!important;height:60px!important;padding:0 24px!important;display:flex!important;align-items:center!important;justify-content:space-between!important;border:0!important;position:relative!important}html body#userStyle #header .header h1{position:static!important;margin:0!important;padding:0!important}html body#userStyle #header .header h1 a{font-family:\"Pretendard\",\"Helvetica Neue\",Arial,sans-serif!important;font-size:21px!important;font-weight:800!important;letter-spacing:0.12em!important;color:#111111!important;text-decoration:none!important}html body#userStyle #header .headerMenu{position:static!important;display:flex!important;align-items:center!important;gap:20px!important;width:auto!important}html body#userStyle #header .headerMenu span.btnBasket,html body#userStyle #header .headerMenu a{position:static!important;display:inline-flex!important;align-items:baseline!important;width:auto!important;height:auto!important;min-width:max-content!important;white-space:nowrap!important;background:none!important;text-indent:0!important;font-size:12.5px!important;font-weight:500!important;color:#111111!important;text-decoration:none!important;margin:0!important;padding:0!important}html body#userStyle #header .headerMenu a::before,html body#userStyle #header .headerMenu a::after{display:none!important;content:none!important}html body#userStyle #header .headerMenu .count{position:static!important;display:inline!important;background:none!important;color:#111111!important;font-size:12.5px!important;font-weight:600!important;padding:0 0 0 3px!important}html body#userStyle #header .headerMenu .EC-Layout-Basket-count::before{content:\"(\"}html body#userStyle #header .headerMenu .EC-Layout-Basket-count::after{content:\")\"}html body#userStyle #header .titleArea{max-width:1180px!important;margin:0 auto!important;padding:28px 24px 16px!important;border:0!important;background:#FFFFFF!important;text-align:left!important}html body#userStyle #header .titleArea h1{font-size:19px!important;font-weight:600!important;letter-spacing:-0.02em!important;color:#111111!important;margin:0!important;padding:0!important}html body#userStyle #mCafe24Order .rightGroup,html body#userStyle #mCafe24Order .rightGroup > div,html body#userStyle #mCafe24Order .leftGroup,html body#userStyle #mCafe24Order .leftGroup > *{background:#FFFFFF!important;border-top-width:0!important}html body#userStyle #mCafe24Order .ec-base-fold,html body#userStyle #mCafe24Order .pannelArea{border:0!important;border-top:1.5px solid #111111!important;margin:0 0 34px!important;padding:0!important;background:#FFFFFF!important;box-shadow:none!important}html body#userStyle #mCafe24Order .ec-base-fold > .title,html body#userStyle #mCafe24Order .pannelArea > .title{padding:16px 0 14px!important;background:#FFFFFF!important;border:0!important;border-bottom:1px solid #EBEBEB!important}html body#userStyle #mCafe24Order .ec-base-fold > .title::before,html body#userStyle #mCafe24Order .ec-base-fold > .title::after,html body#userStyle #mCafe24Order .ec-base-fold > .title h2::before{display:none!important;content:none!important;background:none!important}html body#userStyle #mCafe24Order .ec-base-fold > .title h2,html body#userStyle #mCafe24Order .pannelArea > .title h2{padding:0!important;margin:0!important;font-size:14px!important;font-weight:700!important;color:#111111!important}html body#userStyle #mCafe24Order .ec-base-fold > .contents,html body#userStyle #mCafe24Order .pannelArea > .contents{padding:18px 0 0!important;max-width:100%!important;width:100%!important}html body#userStyle #mCafe24Order .ec-base-table,html body#userStyle #mCafe24Order .ec-base-table table,html body#userStyle #mCafe24Order .ec-base-table th,html body#userStyle #mCafe24Order .ec-base-table td,html body#userStyle #mCafe24Order .ec-address{max-width:100%!important}html body#userStyle #mCafe24Order .leftGroup input[type=\"text\"],html body#userStyle #mCafe24Order .leftGroup input[type=\"password\"],html body#userStyle #mCafe24Order .leftGroup input[type=\"tel\"],html body#userStyle #mCafe24Order .leftGroup input[type=\"email\"],html body#userStyle #mCafe24Order .leftGroup select{border:1px solid #D8D8D8!important;border-radius:0!important;background:#FFFFFF!important;height:44px!important;font-size:13px!important;color:#111111!important;box-shadow:none!important;box-sizing:border-box!important}html body#userStyle #mCafe24Order .leftGroup textarea{border:1px solid #D8D8D8!important;border-radius:0!important;background:#FFFFFF!important;font-size:13px!important;color:#111111!important;box-shadow:none!important;box-sizing:border-box!important}html body#userStyle #mCafe24Order #btn_search_rzipcode{height:44px!important;border:1px solid #111111!important;border-radius:0!important;background:#FFFFFF!important;color:#111111!important;font-size:12.5px!important;font-weight:600!important}html body#userStyle #mCafe24Order #ec-jigsaw-area-orderProduct .thumbnail img{border-radius:0!important;object-fit:cover!important}html body#userStyle #mCafe24Order #ec-jigsaw-area-orderProduct .totalPrice{background:#F8F8F8!important;border-radius:0!important;padding:13px 16px!important;border:0!important}html body#userStyle #ec-jigsaw-area-paymethod .payMethod > li,html body#userStyle #ec-jigsaw-area-paymethod .column,html body#userStyle #ec-jigsaw-area-paymethod .column > div,html body#userStyle #ec-jigsaw-area-paymethod .column > div > div,html body#userStyle #ec-jigsaw-area-paymethod .inner,html body#userStyle #payment_input_direct_card,html body#userStyle #ec-order-payment-directpay-card-form{border:0!important;outline:0!important;background:#FFFFFF!important;border-radius:0!important;box-shadow:none!important;padding-left:0!important;padding-right:0!important}html body#userStyle #ec-jigsaw-area-paymethod .ec-paymethod-newArea *,html body#userStyle #ec-jigsaw-area-paymethod .payMethod *{border-left-width:0!important}html body#userStyle #ec-jigsaw-area-paymethod.leidu-gm-pay-ready .column > div > div > span.ec-base-label,html body#userStyle #ec-jigsaw-area-paymethod.leidu-gm-pay-ready ul.payMethod > li > input[name=\"addr_paymethod\"],html body#userStyle #ec-jigsaw-area-paymethod.leidu-gm-pay-ready ul.payMethod > li > label{display:none!important}#leidu-gm-pay-selector{display:flex;flex-direction:column;gap:18px;margin-bottom:20px;padding-bottom:20px;border-bottom:1px solid #EFEFEF}.leidu-gm-pay-group-label{font-size:12px;font-weight:600;color:#666666;margin-bottom:8px}.leidu-gm-pay-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.leidu-gm-pay-btn{height:46px;padding:0 10px;border:1px solid #D8D8D8;border-radius:0;background:#FFFFFF;color:#111111;font-size:12.5px;font-weight:500;display:flex;align-items:center;justify-content:center;gap:6px;cursor:pointer;white-space:nowrap;box-sizing:border-box}.leidu-gm-pay-btn.is-selected{border:1.5px solid #111111;background:#111111;color:#FFFFFF;font-weight:600}.leidu-gm-pay-btn.is-coming-soon{border:1px dashed #DFDFDF;background:#FAFAFA;color:#9E9E9E;cursor:not-allowed}.leidu-gm-pay-soon-tag{font-size:10.5px;color:#A8A8A8;font-weight:400}.leidu-gm-pay-badge{display:inline-flex;align-items:center;justify-content:center;height:17px;padding:0 5px;font-size:9.5px;font-weight:800}.leidu-gm-pay-btn.is-coming-soon .leidu-gm-pay-badge{opacity:0.55}.leidu-gm-pay-badge.is-npay{background:#03C75A;color:#FFFFFF}.leidu-gm-pay-badge.is-kakao{background:#FEE500;color:#191919}html body#userStyle #ec-order-payment-directpay-card-form table,html body#userStyle #ec-order-payment-directpay-card-form tbody,html body#userStyle #ec-order-payment-directpay-card-form tr{display:block!important;width:100%!important;border:0!important}html body#userStyle #ec-order-payment-directpay-card-form tr:nth-child(n+3):not(:has(#directpay_card_installment_select)){display:none!important}html body#userStyle #ec-order-payment-directpay-card-form th{display:block!important;width:100%!important;padding:4px 0 8px!important;font-size:12px!important;font-weight:600!important;color:#666666!important;background:transparent!important;border:0!important;text-align:left!important}html body#userStyle #ec-order-payment-directpay-card-form td{display:block!important;width:100%!important;padding:0 0 16px!important;border:0!important}html body#userStyle #ec-order-payment-directpay-card-form .ec-paymethod-card{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:8px!important;width:100%!important}html body#userStyle #ec-order-payment-directpay-card-form .ec-paymethod-card .ec-base-label{display:block!important;width:100%!important;max-width:none!important;min-width:0!important;height:auto!important;margin:0!important;padding:0!important}html body#userStyle #ec-order-payment-directpay-card-form .ec-paymethod-card input[type=\"radio\"]{position:absolute!important;opacity:0!important;pointer-events:none!important}html body#userStyle #ec-order-payment-directpay-card-form .ec-paymethod-card label{width:100%!important;max-width:none!important;min-width:0!important;height:46px!important;padding:0 10px!important;margin:0!important;box-sizing:border-box!important;border:1px solid #DCDCDC!important;border-radius:0!important;background:#FFFFFF!important;display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:center!important;gap:7px!important;font-size:12.5px!important;font-weight:500!important;color:#111111!important;white-space:nowrap!important;cursor:pointer!important}html body#userStyle #ec-order-payment-directpay-card-form .ec-paymethod-card input:checked + label{border:1.5px solid #111111!important;background:#F6F6F6!important;font-weight:700!important}html body#userStyle #ec-order-payment-directpay-card-form .ec-paymethod-card label img{width:18px!important;height:18px!important;margin:0!important;flex:none!important}html body#userStyle #mCafe24Order .rightGroup #ec-jigsaw-area-payment{border:1px solid #111111!important;padding:24px 24px 20px!important;margin:0!important;background:#FFFFFF!important}html body#userStyle #mCafe24Order #ec-jigsaw-area-payment > .title{padding:0 0 14px!important;border-bottom:1px solid #111111!important}html body#userStyle #mCafe24Order #ec-jigsaw-area-payment > .title h2{font-size:15px!important;font-weight:700!important}html body#userStyle #mCafe24Order #ec-jigsaw-area-payment > .contents{padding:14px 0 0!important}html body#userStyle #mCafe24Order #ec-jigsaw-area-payment table th,html body#userStyle #mCafe24Order #ec-jigsaw-area-payment table td{padding:7px 0!important;font-size:13px!important;border:0!important;background:transparent!important}html body#userStyle #mCafe24Order #ec-jigsaw-area-payment .totalPay{margin-top:12px!important;padding:15px 0 0!important;border-top:1px solid #E5E5E5!important;background:transparent!important}html body#userStyle #mCafe24Order #btn_payment,html body#userStyle #mCafe24Order .btnSubmit{width:100%!important;height:52px!important;line-height:52px!important;background:#111111!important;border:1px solid #111111!important;border-radius:0!important;color:#FFFFFF!important;font-size:14px!important;font-weight:600!important;letter-spacing:0.02em!important}html body#userStyle #mCafe24Order #ec-jigsaw-area-agreement,html body#userStyle #mCafe24Order .agreeArea{border:1px solid #E5E5E5!important;border-top:0!important;border-radius:0!important;padding:16px 22px!important;margin:0!important;background:#FAFAFA!important;box-shadow:none!important}@media(min-width:960px){html body#userStyle #mCafe24Order{max-width:1180px!important;width:100%!important;box-sizing:border-box!important;margin:0 auto!important;padding:8px 24px 100px!important;display:grid!important;grid-template-columns:minmax(0,1fr) 380px!important;gap:56px!important;align-items:start!important;border:0!important;box-shadow:none!important}html body#userStyle #mCafe24Order .leftGroup{width:100%!important;max-width:none!important;float:none!important;margin:0!important;padding:0!important}html body#userStyle #mCafe24Order .rightGroup{width:380px!important;float:none!important;position:sticky!important;top:24px!important;margin:0!important;padding:0!important}html body#userStyle #mCafe24Order .leftGroup input[type=\"text\"]:not(#rzipcode1):not([id*=\"phone\"]):not(#oemail1):not(#oemail2),html body#userStyle #mCafe24Order .leftGroup input[type=\"password\"],html body#userStyle #mCafe24Order .leftGroup select:not([id*=\"phone\"]):not([name*=\"phone\"]),html body#userStyle #mCafe24Order .leftGroup textarea{width:100%!important;max-width:100%!important}html body#userStyle #mCafe24Order #rzipcode1{width:calc(100% - 104px)!important;display:inline-block!important}html body#userStyle #mCafe24Order #btn_search_rzipcode{width:96px!important;margin-left:8px!important;padding:0!important;vertical-align:top!important}}@media(max-width:959px){html body#userStyle #header .header{height:54px!important;padding:0 16px!important}html body#userStyle #header .titleArea{padding:20px 16px 12px!important}html body#userStyle #mCafe24Order{max-width:100%!important;width:100%!important;box-sizing:border-box!important;padding:4px 16px 88px!important;display:block!important}html body#userStyle #mCafe24Order .leftGroup,html body#userStyle #mCafe24Order .rightGroup{width:100%!important;max-width:100%!important;float:none!important;position:static!important;margin:0!important;padding:0!important}.leidu-gm-pay-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}html body#userStyle #ec-order-payment-directpay-card-form .ec-paymethod-card{grid-template-columns:repeat(2,minmax(0,1fr))!important}}";
   var revCountsMap = null;
   function injectOnce(id, css) { if (!document.getElementById(id)) { var s = document.createElement('style'); s.id = id; s.textContent = css; (document.head || document.documentElement).appendChild(s); } }
   function attachHeroRunwayGuard() {
@@ -1928,7 +1850,7 @@ window.leiduMembershipSelfMatch=window.leiduMembershipSelfMatch||async function(
           var topLink = document.createElement('a');
           topLink.href = '#prdReview';
           topLink.className = 'leidu-pdp-top-rev-link';
-          topLink.innerHTML = '★ 實購評價 <b>' + finalCnt.toLocaleString('en-US') + '</b> 則 ›';
+          topLink.innerHTML = '買家評價 <b>' + finalCnt.toLocaleString('en-US') + '</b> 則 ›';
           topLink.addEventListener('click', function (ev) {
             ev.preventDefault();
             var d = document.getElementById('prdReview')?.closest('details');
@@ -2461,7 +2383,7 @@ window.leiduMembershipSelfMatch=window.leiduMembershipSelfMatch||async function(
         if (paySel && paySel.parentNode) {
           var rNote = document.createElement('div');
           rNote.id = 'leidu-tw-return-policy-note';
-          rNote.style.cssText = 'margin:10px 0 6px;padding:10px 12px;background:#faf8f5;border:1px solid #e6dfd5;font-size:12px;line-height:1.6;color:#444;';
+          rNote.style.cssText = 'margin:10px 0 6px;padding:10px 12px;background:#FAFAFA;border:1px solid #E5E5E5;font-size:12px;line-height:1.6;color:#333333;';
           rNote.innerHTML = '<strong>海外直郵退換須知：</strong>韓國官方空運直寄商品恕不受理個人因素（尺寸不合／改變心意）退換貨；如遇重大瑕疵或寄錯商品，請於簽收後 7 日內保持吊牌完整並透過右下角「線上客服」傳圖聯繫辦理。';
           paySel.parentNode.insertBefore(rNote, paySel.nextSibling);
         }
@@ -2672,4 +2594,681 @@ window.leiduMembershipSelfMatch=window.leiduMembershipSelfMatch||async function(
   syncTwCheckoutFields();
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { restoreDraftFieldsOnce(); syncTwCheckoutFields(); }, { once: true });
   window.addEventListener('load', function () { restoreDraftFieldsOnce(); syncTwCheckoutFields(); setTimeout(syncTwCheckoutFields, 500); });
+})();
+
+/* LEIDU Shop7 1:1 KR-TW Layout, Font (SUIT + Noto Sans TC / Noto Serif TC) & Editorial Archive Parity */
+(function () {
+  'use strict';
+  if (window.__leiduTwMasterParityV2) return;
+  window.__leiduTwMasterParityV2 = true;
+
+  var ISSUE_DATE_MAP = {
+    '01': '2026-09-09',
+    '02': '2026-09-14',
+    '03': '2026-10-05',
+    '04': '2026-10-12',
+    '05': '2026-11-02',
+    '06': '2026-11-16',
+    '07': '2026-11-23',
+    '08': '2026-11-30'
+  };
+
+  var MASTER_CSS = [
+    'html body, html body *:not(svg):not(path):not(.leidu-bpop-logo):not(.leidu-tw-serif) {',
+    '  font-family: SUIT, "Noto Sans TC", "PingFang TC", -apple-system, BlinkMacSystemFont, "Microsoft JhengHei", sans-serif !important;',
+    '}',
+    '.leidu-bpop-logo, .leidu-tw-serif {',
+    '  font-family: Georgia, "Noto Serif TC", "Songti TC", "Times New Roman", serif !important;',
+    '}',
+    'img[src*="img_board"], .xans-board-title p.imgArea {',
+    '  display: none !important;',
+    '}',
+    '.xans-board-listpackage-8 .titleArea {',
+    '  display: flex !important;',
+    '  flex-direction: column !important;',
+    '  align-items: center !important;',
+    '  text-align: center !important;',
+    '  margin: 19px auto 48px !important;',
+    '  padding: 0 0 28px !important;',
+    '  border-bottom: 1px solid #e6e2d8 !important;',
+    '}',
+    '.xans-board-listpackage-8 .titleArea::before {',
+    '  content: "EDITORIAL ARCHIVE" !important;',
+    '  display: block !important;',
+    '  font-family: SUIT, "Noto Sans TC", sans-serif !important;',
+    '  font-size: 11px !important;',
+    '  font-weight: 600 !important;',
+    '  letter-spacing: 2.42px !important;',
+    '  color: #7b756b !important;',
+    '  margin-bottom: 10px !important;',
+    '}',
+    '.xans-board-listpackage-8 .titleArea h2,',
+    '.xans-board-listpackage-8 .titleArea h2 font {',
+    '  font-family: Arial, SUIT, "Noto Sans TC", sans-serif !important;',
+    '  font-size: 28px !important;',
+    '  font-weight: 500 !important;',
+    '  letter-spacing: 2.24px !important;',
+    '  line-height: 22px !important;',
+    '  color: #171615 !important;',
+    '  margin: 0 !important;',
+    '}',
+    '.xans-board-listpackage-8 .titleArea p:not(.imgArea) {',
+    '  display: block !important;',
+    '  margin: 24px 0 0 !important;',
+    '  font-size: 12px !important;',
+    '  font-weight: 400 !important;',
+    '  line-height: 19.2px !important;',
+    '  letter-spacing: 0.24px !important;',
+    '  color: #6f6a61 !important;',
+    '}'
+  ].join('\n');
+
+  function ensureMasterHead() {
+    var h = document.head || document.getElementsByTagName('head')[0] || document.documentElement;
+    if (!h) return;
+    if (!document.getElementById('leidu-tw-noto-tc-font')) {
+      var pc1 = document.createElement('link');
+      pc1.rel = 'preconnect';
+      pc1.href = 'https://fonts.googleapis.com';
+      var pc2 = document.createElement('link');
+      pc2.rel = 'preconnect';
+      pc2.href = 'https://fonts.gstatic.com';
+      pc2.crossOrigin = 'anonymous';
+      var lk = document.createElement('link');
+      lk.id = 'leidu-tw-noto-tc-font';
+      lk.rel = 'stylesheet';
+      lk.href = 'https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600;700&family=Noto+Serif+TC:wght@400;600&display=swap';
+      h.appendChild(pc1);
+      h.appendChild(pc2);
+      h.appendChild(lk);
+    }
+    var st = document.getElementById('leidu-tw-master-parity');
+    if (!st) {
+      st = document.createElement('style');
+      st.id = 'leidu-tw-master-parity';
+      st.textContent = MASTER_CSS;
+      h.appendChild(st);
+    } else if (h.lastElementChild !== st) {
+      h.appendChild(st);
+    }
+  }
+
+  function syncBoard8AndTitles() {
+    ensureMasterHead();
+    var t = (document.title || '').trim();
+    if (t === 'LEIDU') {
+      document.title = 'LEIDU 韓國女裝官方旗艦店 | 首爾直營實穿美學';
+    } else if (t === 'ALL - LEIDU') {
+      document.title = 'LEIDU 全系列新品典藏 | LEIDU 韓國女裝官方旗艦店';
+    } else if (/雜誌.*LEIDU|MAGAZINE.*LEIDU/i.test(t) && location.pathname.indexOf('/article/') === -1) {
+      document.title = 'MAGAZINE | LEIDU 韓國女裝官方旗艦店';
+    }
+
+    // Mark intentional editorial serif headings on company.html / benefit.html to match KR
+    if (location.pathname.indexOf('/shopinfo/company.html') !== -1 || location.pathname.indexOf('/benefit.html') !== -1) {
+      document.querySelectorAll('h1, h2').forEach(function (el) {
+        var ff = el.getAttribute('style') || '';
+        if (/Georgia|Myeongjo|serif/i.test(ff)) el.classList.add('leidu-tw-serif');
+      });
+    }
+
+    var pkg = document.querySelector('.xans-board-listpackage-8');
+    if (!pkg) return;
+    var h2f = pkg.querySelector('.titleArea h2 font') || pkg.querySelector('.titleArea h2');
+    if (h2f && h2f.textContent.trim() !== 'MAGAZINE') {
+      h2f.textContent = 'MAGAZINE';
+    }
+    var infoP = pkg.querySelector('.titleArea p:not(.imgArea)');
+    if (infoP) {
+      var wantDesc = '每週發行的 LEIDU 視角與造型特輯典藏';
+      if (infoP.textContent.trim() !== wantDesc) infoP.textContent = wantDesc;
+    }
+
+    function applyCardDates() {
+      pkg.querySelectorAll('.xans-board-list-8 > ul > li').forEach(function (li) {
+        var volEl = li.querySelector('.leidu-mag-card-vol');
+        var rawTxt = (volEl ? volEl.textContent : li.textContent) || '';
+        var m = rawTxt.match(/VOL\.\s*0?(\d+)/i) || rawTxt.match(/WEEKLY\s*0?(\d+)/i);
+        var em = li.querySelector('span strong em');
+        if (!em) return;
+        if (m) {
+          var v2 = ('0' + m[1]).slice(-2);
+          if (ISSUE_DATE_MAP[v2]) {
+            if (em.textContent.trim() !== ISSUE_DATE_MAP[v2]) em.textContent = ISSUE_DATE_MAP[v2];
+            return;
+          }
+        }
+        var cleanD = em.textContent.trim().split(' ')[0].replace(/\./g, '-');
+        if (cleanD && em.textContent.trim() !== cleanD) em.textContent = cleanD;
+      });
+    }
+    applyCardDates();
+
+    if (!window.__leiduTwMagDatesFetched) {
+      window.__leiduTwMagDatesFetched = true;
+      fetch('https://designerko.github.io/leidu-cdn/leidu_promo_assets/cafe24_magazine_state_zh_tw.json')
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (st) {
+          if (!st || !Array.isArray(st.issues)) return;
+          st.issues.forEach(function (it) {
+            var k = ('0' + it.issue).slice(-2);
+            if (it.issue_date) ISSUE_DATE_MAP[k] = it.issue_date;
+          });
+          applyCardDates();
+        })
+        .catch(function () {});
+    }
+  }
+
+  ensureMasterHead();
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', function () {
+      syncBoard8AndTitles();
+      setTimeout(syncBoard8AndTitles, 120);
+    }, { once: true });
+  } else {
+    syncBoard8AndTitles();
+  }
+  window.addEventListener('load', function () {
+    syncBoard8AndTitles();
+    setTimeout(syncBoard8AndTitles, 300);
+  }, { once: true });
+})();
+/* LEIDU Gentle Monster Minimal Monochrome Storefront Format (All Pages KR & TW 1:1, 2026-12-01) */
+(function () {
+  'use strict';
+  if (window.__leiduGmStorefrontFormatV1) return;
+  window.__leiduGmStorefrontFormatV1 = true;
+
+  var host = String(location.hostname || '').toLowerCase();
+  var path = String(location.pathname || '');
+  var isTw = host === 'tw.leidu.co.kr' || host === 'm.tw.leidu.co.kr' || /^\/shop7(?=\/|$)/.test(path) || document.documentElement.lang === 'zh-TW';
+  var SHOP_PREFIX = /^\/shop7(?=\/|$)/.test(path) ? '/shop7' : '';
+  var FONT_STACK = isTw
+    ? 'SUIT, "Noto Sans TC", "PingFang TC", -apple-system, BlinkMacSystemFont, "Microsoft JhengHei", sans-serif'
+    : 'SUIT, "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif';
+
+  var EXCLUDED_PRODUCT_NOS = {
+    7938:1, 7753:1, 7644:1, 7620:1, 7616:1, 7591:1, 7576:1, 7570:1, 7554:1, 7539:1,
+    7538:1, 7536:1, 7527:1, 7499:1, 7485:1, 7439:1, 7431:1, 7424:1, 7359:1, 7308:1,
+    7275:1, 7271:1, 7267:1, 7259:1, 7191:1, 7187:1, 7174:1, 7157:1, 7153:1, 7133:1,
+    7112:1, 7109:1, 7098:1, 7097:1, 7090:1, 7078:1, 7065:1, 7054:1, 7043:1, 7041:1,
+    7029:1, 7018:1, 7011:1, 7004:1, 7001:1
+  };
+  var MIN_ORDER = isTw ? 1000 : 40000;
+  var MAX_DISCOUNT = isTw ? 3000 : 100000;
+  var FREE_SHIP_MIN = isTw ? 2500 : 30000;
+
+  var GM_CSS = [
+    /* PDP Top Meta Bar ([오늘출발][무료배송] <-> [🔗][♡]) */
+    '#leidu-gm-pdp-meta-bar{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:8px!important;width:100%!important;min-height:22px!important;margin:0 0 8px!important;padding:0!important;box-sizing:border-box!important}',
+    '#leidu-gm-pdp-meta-bar .leidu-gm-meta-badges{display:inline-flex!important;align-items:center!important;flex-wrap:wrap!important;gap:5px!important;min-height:19px!important}',
+    '#leidu-gm-pdp-meta-bar .leidu-gm-badge{display:inline-flex!important;align-items:center!important;justify-content:center!important;height:19px!important;padding:0 6px!important;font-family:' + FONT_STACK + '!important;font-size:10.5px!important;line-height:1!important;border-radius:0!important;letter-spacing:0.01em!important;white-space:nowrap!important;box-sizing:border-box!important}',
+    '#leidu-gm-pdp-meta-bar .leidu-gm-badge.is-today{background:#111111!important;border:1px solid #111111!important;color:#FFFFFF!important;font-weight:500!important}',
+    '#leidu-gm-pdp-meta-bar .leidu-gm-badge.is-partial{background:#F5F5F5!important;border:1px solid #D4D4D4!important;color:#222222!important;font-weight:400!important}',
+    '#leidu-gm-pdp-meta-bar .leidu-gm-badge.is-freeship{background:#F5F5F5!important;border:1px solid #DFDFDF!important;color:#444444!important;font-weight:400!important}',
+    'html body #contents .xans-product-detail .infoArea .info_table .deco_title td .leidu-detail-badges,html body #contents .xans-product-detail .infoArea .info_table .deco_title td > .leidu-today-badge{display:none!important}',
+    'html body #contents .xans-product-detail .infoArea #leidu-gm-pdp-meta-bar .top_btn{position:static!important;inset:auto!important;top:auto!important;right:auto!important;margin:0 0 0 auto!important;padding:0!important;display:inline-flex!important;align-items:center!important;gap:8px!important;z-index:2!important}',
+    'html body #contents .xans-product-detail .infoArea #leidu-pdp-share-btn{appearance:none!important;-webkit-appearance:none!important;border:0!important;background:transparent!important;width:22px!important;height:22px!important;padding:0!important;margin:0!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;color:#111111!important;cursor:pointer!important;transition:opacity .15s ease!important}',
+    'html body #contents .xans-product-detail .infoArea #leidu-pdp-share-btn:hover{opacity:0.55!important}',
+    'html body #contents .xans-product-detail .infoArea #leidu-gm-pdp-meta-bar .top_btn .wish{display:inline-flex!important;width:22px!important;height:22px!important;margin:0!important;padding:0!important;align-items:center!important;justify-content:center!important;cursor:pointer!important}',
+    'html body #contents .xans-product-detail .infoArea #leidu-gm-pdp-meta-bar .top_btn .wish img{width:18px!important;height:18px!important;object-fit:contain!important}',
+
+    /* PDP Title, Price & Single Hairline Member Benefit Row */
+    'html body #contents .xans-product-detail .infoArea .info_table .deco_title td{padding:0 0 6px 0!important}',
+    'html body #contents .xans-product-detail .infoArea .info_table .deco_title td span:not(.leidu-detail-badges):not(.leidu-today-badge){font-family:' + FONT_STACK + '!important;font-size:14px!important;font-weight:400!important;line-height:1.45!important;letter-spacing:-0.01em!important;color:#111111!important}',
+    'html body #contents .xans-product-detail .infoArea .info_table .deco_price td{padding:0 0 12px 0!important}',
+    'html body #contents .xans-product-detail .infoArea #span_product_price_text,html body #contents .xans-product-detail .infoArea .info_table tr.leidu-has-member-price #span_product_price_text,html body #contents .xans-product-detail .infoArea #span_product_price_sale{font-family:' + FONT_STACK + '!important;font-size:13.5px!important;font-weight:400!important;line-height:1.4!important;color:#111111!important;text-decoration:none!important;text-decoration-line:none!important;letter-spacing:0!important}',
+    '#leidu-wl349-guest-lock-card,#leidu-wl79-pdp-guest-bar,#leidu-wl79-pdp-member-bar,html body #contents .xans-product-detail .infoArea .info_table .leidu-pdp-benefit-wrap,html body #contents .xans-product-detail .infoArea .leidu-pdp-total-benefit{display:none!important}',
+    'html body #contents .xans-product-detail .infoArea a.leidu-pdp-top-rev-link{display:inline-flex!important;align-items:baseline!important;gap:3px!important;margin:4px 0 0!important;font-family:' + FONT_STACK + '!important;font-size:11px!important;font-weight:400!important;color:#767676!important;text-decoration:none!important}',
+    'html body #contents .xans-product-detail .infoArea a.leidu-pdp-top-rev-link b{font-weight:500!important;color:#111111!important}',
+    'html body #contents .xans-product-detail .infoArea a.leidu-pdp-top-rev-link:hover{color:#111111!important;text-decoration:underline!important;text-underline-offset:3px!important}',
+    '#leidu-gm-pdp-member-line{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:10px!important;width:100%!important;padding:11px 0!important;margin:0 0 14px!important;border-top:1px solid #EBEBEB!important;border-bottom:1px solid #EBEBEB!important;font-family:' + FONT_STACK + '!important;box-sizing:border-box!important}',
+    '#leidu-gm-pdp-member-line .gm-ml-left{min-width:0;display:flex;flex-direction:column;gap:2px}',
+    '#leidu-gm-pdp-member-line .gm-ml-main{font-size:12px!important;font-weight:500!important;line-height:1.4!important;color:#111111!important}',
+    '#leidu-gm-pdp-member-line .gm-ml-sub{font-size:11px!important;font-weight:400!important;line-height:1.4!important;color:#767676!important;word-break:keep-all!important}',
+    '#leidu-gm-pdp-member-line a.gm-ml-cta{flex-shrink:0;font-size:11px!important;font-weight:400!important;line-height:1.25!important;color:#111111!important;text-decoration:none!important;border-bottom:1px solid #111111!important;padding-bottom:1px!important;white-space:nowrap!important}',
+    '#leidu-gm-pdp-member-line a.gm-ml-cta:hover{opacity:0.65}',
+    '#leidu-gm-pdp-member-line span.gm-ml-tag{flex-shrink:0;font-size:10.5px!important;font-weight:500!important;line-height:1.2!important;color:#333333!important;background:#F5F5F5!important;border:1px solid #DFDFDF!important;padding:3px 6px!important;white-space:nowrap!important}',
+
+    /* PDP Options, Quantity, Total Price & Purchase Buttons */
+    'html body #contents .xans-product-detail .infoArea > .xans-product-option th{font-size:11.5px!important;font-weight:400!important;color:#555555!important;width:56px!important;max-width:56px!important}',
+    'html body #contents .xans-product-detail .infoArea select,html body #contents .xans-product-detail .infoArea .leidu-option-trigger{height:38px!important;min-height:38px!important;border:1px solid #DCDCDC!important;border-radius:0!important;background-color:#FFFFFF!important;font-family:' + FONT_STACK + '!important;font-size:12px!important;font-weight:400!important;color:#111111!important}',
+    'html body #contents .xans-product-detail .infoArea .leidu-option-picker .leidu-today-badge:not(.is-partial){background:#111111!important;border:1px solid #111111!important;color:#FFFFFF!important;border-radius:0!important;font-size:9.5px!important;font-weight:500!important;line-height:15px!important;padding:0 5px!important}',
+    'html body #contents .xans-product-detail .infoArea .leidu-option-picker .leidu-today-badge.is-partial{background:#F5F5F5!important;border:1px solid #D8D8D8!important;color:#333333!important;border-radius:0!important;font-size:9.5px!important;font-weight:400!important;line-height:15px!important;padding:0 5px!important}',
+    'html body #contents .xans-product-detail .infoArea .ec-base-qty{border:1px solid #DCDCDC!important;border-radius:0!important;height:28px!important}',
+    'html body #contents .xans-product-detail .totalPrice{margin-top:6px!important;padding:11px 0!important;border-top:1px solid #EBEBEB!important;display:flex!important;align-items:baseline!important;justify-content:space-between!important;font-size:11.5px!important;color:#555555!important}',
+    'html body #contents .xans-product-detail .totalPrice strong{font-size:11.5px!important;font-weight:400!important;color:#555555!important}',
+    'html body #contents .xans-product-detail .totalPrice .total,html body #contents .xans-product-detail .totalPrice em{font-size:13px!important;font-weight:500!important;color:#111111!important;font-style:normal!important}',
+    'html body #contents .xans-product-detail .infoArea .xans-product-action.fixedActionButton{padding:0!important;margin:0!important}',
+    'html body #contents .xans-product-detail .infoArea .xans-product-action.fixedActionButton > .gColumn{display:flex!important;flex-direction:column!important;gap:7px!important;width:100%!important;margin:0!important}',
+    'html body #contents .xans-product-detail .infoArea .xans-product-action.fixedActionButton button.leidu-inquiry-button{display:none!important}',
+    'html body #contents .xans-product-detail .infoArea .xans-product-action.fixedActionButton > .gColumn a.btn_buy:not(.displaynone){order:1!important;width:100%!important;height:42px!important;min-height:42px!important;padding:0 16px!important;margin:0!important;background:#111111!important;border:1px solid #111111!important;border-radius:0!important;color:#FFFFFF!important;font-family:' + FONT_STACK + '!important;font-size:12px!important;font-weight:400!important;letter-spacing:0.03em!important;text-decoration:none!important;display:flex!important;align-items:center!important;justify-content:center!important;box-sizing:border-box!important}',
+    'html body #contents .xans-product-detail .infoArea .xans-product-action.fixedActionButton > .gColumn a.btn_cart:not(.displaynone){order:2!important;width:100%!important;height:42px!important;min-height:42px!important;padding:0 16px!important;margin:0!important;background:#FFFFFF!important;border:1px solid #111111!important;border-radius:0!important;color:#111111!important;font-family:' + FONT_STACK + '!important;font-size:12px!important;font-weight:400!important;letter-spacing:0.02em!important;text-decoration:none!important;display:flex!important;align-items:center!important;justify-content:center!important;box-sizing:border-box!important}',
+    'html body #contents .xans-product-detail .infoArea .xans-product-action.fixedActionButton > .gColumn .btn_soldout:not(.displaynone){order:1!important;width:100%!important;height:42px!important;min-height:42px!important;background:#F5F5F5!important;border:1px solid #DCDCDC!important;border-radius:0!important;color:#888888!important;font-size:12px!important;font-weight:400!important;display:flex!important;align-items:center!important;justify-content:center!important}',
+    'html body #contents .xans-product-detail .infoArea .leidu-express-pay-notice,html body #contents .xans-product-detail .infoArea #leidu-express-pay-notice{margin:8px 0 2px!important;padding:0!important;background:transparent!important;border:0!important;border-radius:0!important;color:#888888!important;font-size:10.5px!important;line-height:1.55!important}',
+    'html body #contents .xans-product-detail .infoArea #leidu-express-pay-notice strong{color:#666666!important;font-weight:400!important}',
+    'html body #contents .xans-product-detail .leidu-express-payments{width:100%!important;margin:12px 0 14px!important;gap:8px!important}',
+    'html body #contents .xans-product-detail .leidu-product-notes{margin-top:24px!important}',
+    'html body #contents .xans-product-detail .leidu-product-notes details{border:0!important;border-bottom:1px solid #EBEBEB!important}',
+    'html body #contents .xans-product-detail .leidu-product-notes details:first-child{border-top:1px solid #EBEBEB!important}',
+    'html body #contents .xans-product-detail .leidu-product-notes summary{min-height:44px!important;font-size:12px!important;font-weight:400!important;color:#111111!important;text-decoration:none!important}',
+
+    /* Magazine (/magazine.html & Board 8) Monochrome Editorial Polish */
+    'html body #contents:has(#leidu-magazine-app){background:#FFFFFF!important}',
+    'html body #leidu-magazine-app .leidu-mag-issue{background:#FFFFFF!important;color:#111111!important;box-shadow:none!important;border:1px solid #EBEBEB!important}',
+    'html body #leidu-magazine-app .leidu-mag-spread{background:#FFFFFF!important}',
+    'html body #leidu-magazine-app .leidu-mag-topbar{background:rgba(255,255,255,0.96)!important;border-bottom:1px solid #EBEBEB!important}',
+    'html body #leidu-magazine-app .leidu-mag-allbtn{background:#111111!important;color:#FFFFFF!important;border-radius:0!important;font-weight:400!important}',
+    'html body #leidu-magazine-app .leidu-mag-vol{color:#666666!important;font-weight:500!important}',
+    'html body #leidu-magazine-app .leidu-mag-navbtn,html body #leidu-magazine-app #leidu-mag-share-btn{appearance:none!important;background:#FFFFFF!important;border:1px solid #DCDCDC!important;color:#111111!important;border-radius:0!important;font-family:' + FONT_STACK + '!important;font-size:11.5px!important;font-weight:400!important;padding:6px 10px!important;line-height:1!important;cursor:pointer!important;display:inline-flex!important;align-items:center!important;gap:4px!important;text-decoration:none!important}',
+    'html body #leidu-magazine-app .leidu-mag-navbtn:hover,html body #leidu-magazine-app #leidu-mag-share-btn:hover{border-color:#111111!important}',
+    'html body .leidu-mag-seo-head h1{color:#111111!important;font-weight:500!important}',
+    'html body .leidu-mag-seo-head span{color:#767676!important}',
+    'html body .xans-board-listpackage-8 .titleArea{border-bottom:1px solid #EBEBEB!important}',
+    'html body .xans-board-listpackage-8 .titleArea::before{color:#767676!important}',
+    'html body .xans-board-listpackage-8 .titleArea h2,html body .xans-board-listpackage-8 .titleArea h2 font{color:#111111!important}',
+    'html body .xans-board-listpackage-8 .titleArea p:not(.imgArea){color:#767676!important}',
+
+    /* Remaining Subpages (Guide FAQ, Basket Guest Hint, Login, Messenger Dialog) */
+    'html body .leidu-service-layout .leidu-faq-item{background:transparent!important;border:0!important;border-bottom:1px solid #EBEBEB!important;border-radius:0!important;margin:0!important}',
+    'html body .leidu-service-layout .leidu-faq-item:first-child{border-top:1px solid #EBEBEB!important}',
+    'html body .leidu-service-layout .leidu-faq-item summary{padding:18px 4px!important;font-size:12.5px!important;color:#111111!important}',
+    'html body .xans-order-basketpackage .leidu-basket-guest-benefit{background:#FAFAFA!important;border:1px solid #EBEBEB!important;border-radius:0!important;color:#111111!important}',
+    'html.leidu-is-login body #contents ul.snsArea > li > a,html.leidu-is-login body #contents input,html.leidu-is-login body #contents .btnSubmit,html.leidu-is-login body #contents a[class*="btn"]{border-radius:0!important}',
+    'html body #leidu-messenger{border:1px solid #111111!important;border-radius:0!important;box-shadow:0 18px 48px rgba(0,0,0,0.16)!important}',
+    'html body #leidu-messenger .leidu-messenger-context,html body #leidu-messenger textarea,html body #leidu-messenger .leidu-messenger-compose > button,html body #leidu-messenger .leidu-messenger-message{border-radius:0!important}',
+    'html body #leidu-messenger .leidu-messenger-compose > button,html body #leidu-messenger .leidu-messenger-message.customer{background:#111111!important;color:#FFFFFF!important}',
+
+
+    '\n    /* Strict Single-Font & 3-Size Regular-Weight System Across PDP & Subpages */\n    html, html body, html body *:not(svg):not(path):not(circle):not(rect):not(line) {\n      font-family: "SUIT Variable", SUIT, "Noto Sans TC", "PingFang TC", -apple-system, BlinkMacSystemFont, "Microsoft JhengHei", sans-serif !important;\n    }\n    html body .leidu-header a, html body .leidu-header summary, html body .leidu-header button {\n      font-size: 12px !important;\n      font-weight: 400 !important;\n    }\n    html body #contents .prdList > li .description .spec > li em.leidu-gm-rev-chip,\n    html body #contents .prdList > li .description .spec > li em.leidu-gm-rev-chip b {\n      font-size: 11px !important;\n      font-weight: 400 !important;\n      color: #767676 !important;\n    }\n\n\n    html body #contents .xans-product-detail .infoArea .info_table .deco_price th {\n      display: none !important;\n    }\n    html body #contents .xans-product-detail .infoArea button.leidu-inquiry-button {\n      display: none !important;\n    }\n    html body #contents .xans-product-detail .infoArea .leidu-option-picker button,\n    html body #contents .xans-product-detail .infoArea .leidu-option-picker button span,\n    html body #contents .xans-product-detail .infoArea .leidu-option-picker li,\n    html body #contents .xans-product-detail .infoArea .leidu-option-picker li span {\n      font-size: 12px !important;\n      font-weight: 400 !important;\n    }\n    html body #contents .xans-product-detail .leidu-product-notes .leidu-note-content strong,\n    html body #contents .xans-product-detail .leidu-product-notes .leidu-note-content b {\n      font-size: 11.5px !important;\n      font-weight: 400 !important;\n      color: #111111 !important;\n    }\n\n    /* PDP Title & Price: Restrained 13px Regular (Tier 1) */\n    html body #contents .xans-product-detail .infoArea .info_table .deco_title td span:not(.leidu-detail-badges):not(.leidu-today-badge) {\n      font-size: 13px !important;\n      font-weight: 400 !important;\n      line-height: 1.48 !important;\n      letter-spacing: -0.01em !important;\n      color: #111111 !important;\n    }\n    html body #contents .xans-product-detail .infoArea #span_product_price_text,\n    html body #contents .xans-product-detail .infoArea .info_table tr.leidu-has-member-price #span_product_price_text,\n    html body #contents .xans-product-detail .infoArea #span_product_price_sale {\n      font-size: 13px !important;\n      font-weight: 400 !important;\n      line-height: 1.45 !important;\n      color: #111111 !important;\n    }\n    #leidu-gm-pdp-member-line .gm-ml-main {\n      font-size: 11.5px !important;\n      font-weight: 400 !important;\n      color: #111111 !important;\n    }\n    #leidu-gm-pdp-member-line .gm-ml-sub {\n      font-size: 11px !important;\n      font-weight: 400 !important;\n      color: #767676 !important;\n    }\n    html body #contents .xans-product-detail .totalPrice .total,\n    html body #contents .xans-product-detail .totalPrice em {\n      font-size: 12.5px !important;\n      font-weight: 400 !important;\n      color: #111111 !important;\n    }\n\n    /* PDP Accordion Summaries & 세부 정보 / 사이즈 / 배송 및 반품 (Tier 2: 12px / Tier 3: 11.5px, All Weight 400) */\n    html body #contents .xans-product-detail .leidu-product-notes summary {\n      min-height: 44px !important;\n      font-size: 12px !important;\n      font-weight: 400 !important;\n      color: #111111 !important;\n      text-decoration: none !important;\n      letter-spacing: 0 !important;\n    }\n    html body #contents .xans-product-detail .leidu-product-notes summary small[data-leidu-size-badge] {\n      display: none !important;\n    }\n    html body #contents .xans-product-detail .leidu-product-notes .leidu-note-content {\n      padding: 4px 0 18px !important;\n      font-size: 11.5px !important;\n      font-weight: 400 !important;\n      line-height: 1.72 !important;\n      color: #444444 !important;\n    }\n    html body #contents .xans-product-detail .leidu-product-notes .leidu-description-note p.leidu-desc-para,\n    html body #contents .xans-product-detail .leidu-product-notes .leidu-description-note p.leidu-desc-para.is-notice {\n      font-size: 11.5px !important;\n      font-weight: 400 !important;\n      line-height: 1.74 !important;\n      color: #333333 !important;\n      margin: 0 0 10px 0 !important;\n      letter-spacing: 0 !important;\n    }\n    html body #contents .xans-product-detail .leidu-product-notes .leidu-description-note p.leidu-desc-notice-title {\n      font-size: 11px !important;\n      font-weight: 400 !important;\n      color: #767676 !important;\n      margin: 12px 0 4px 0 !important;\n    }\n\n    /* Borderless Hairline Spec & Size Tables inside .leidu-product-notes (No 4-sided grid boxes!) */\n    html body #contents .xans-product-detail .leidu-product-notes .leidu-size-table-scroll {\n      margin: 14px 0 0 !important;\n    }\n    html body #contents .xans-product-detail .leidu-product-notes :is(.leidu-description-note, .leidu-size-note, .leidu-delivery-note) table {\n      width: 100% !important;\n      border-collapse: collapse !important;\n      border: 0 !important;\n      border-top: 1px solid #EBEBEB !important;\n    }\n    html body #contents .xans-product-detail .leidu-product-notes :is(.leidu-description-note, .leidu-size-note, .leidu-delivery-note) :is(th, td),\n    html body #contents .xans-product-detail .leidu-product-notes :is(.leidu-description-note, .leidu-size-note, .leidu-delivery-note) :is(th, td) span,\n    html body #contents .xans-product-detail .leidu-product-notes :is(.leidu-description-note, .leidu-size-note, .leidu-delivery-note) :is(th, td) strong {\n      border: 0 !important;\n      border-bottom: 1px solid #F0F0F0 !important;\n      background: transparent !important;\n      padding: 8px 6px !important;\n      font-size: 11.5px !important;\n      font-weight: 400 !important;\n      line-height: 1.55 !important;\n    }\n    html body #contents .xans-product-detail .leidu-product-notes .leidu-description-note .leidu-size-table-scroll th,\n    html body #contents .xans-product-detail .leidu-product-notes .leidu-delivery-table th {\n      width: 82px !important;\n      padding-left: 0 !important;\n      text-align: left !important;\n      color: #767676 !important;\n      font-size: 11px !important;\n    }\n    html body #contents .xans-product-detail .leidu-product-notes .leidu-description-note .leidu-size-table-scroll td,\n    html body #contents .xans-product-detail .leidu-product-notes .leidu-delivery-table td {\n      padding-right: 0 !important;\n      text-align: left !important;\n      color: #333333 !important;\n    }\n    html body #contents .xans-product-detail .leidu-product-notes .leidu-size-diagram text {\n      font-size: 10.5px !important;\n      font-weight: 400 !important;\n      fill: #666666 !important;\n    }\n    html body #contents .xans-product-detail .leidu-product-notes #prdInfo h3 {\n      font-size: 11.5px !important;\n      font-weight: 400 !important;\n      color: #111111 !important;\n    }\n    html body #contents .xans-product-detail .leidu-product-notes .leidu-note-content > a {\n      display: block !important;\n      padding: 6px 0 !important;\n      font-size: 11.5px !important;\n      font-weight: 400 !important;\n      color: #444444 !important;\n      text-decoration: none !important;\n    }\n    html body #contents .xans-product-detail .leidu-product-notes .leidu-note-content > a:hover {\n      color: #111111 !important;\n    }\n\n    /* WITH ITEM (.leidu-mounted-with-item / [data-leidu-with-item]) — Quiet, Unbolded, Minimal Hairline List */\n    html body #contents section.leidu-mounted-with-item,\n    html body #contents [data-leidu-with-item] {\n      max-width: 100% !important;\n      width: 100% !important;\n      margin: 14px 0 !important;\n      padding: 14px 0 !important;\n      border: 0 !important;\n      border-top: 1px solid #EBEBEB !important;\n      border-bottom: 1px solid #EBEBEB !important;\n      background: transparent !important;\n      text-align: left !important;\n      font-family: "SUIT Variable", SUIT, "Noto Sans TC", "PingFang TC", -apple-system, BlinkMacSystemFont, "Microsoft JhengHei", sans-serif !important;\n      box-sizing: border-box !important;\n    }\n    html body #contents :is(section.leidu-mounted-with-item, [data-leidu-with-item]) > p:first-of-type {\n      margin: 0 0 10px 0 !important;\n      font-size: 11px !important;\n      font-weight: 400 !important;\n      letter-spacing: 0.06em !important;\n      color: #767676 !important;\n      line-height: 1.4 !important;\n      text-align: left !important;\n    }\n    html body #contents :is(section.leidu-mounted-with-item, [data-leidu-with-item]) > p:nth-of-type(n+2) {\n      display: none !important;\n    }\n    html body #contents :is(section.leidu-mounted-with-item, [data-leidu-with-item]) > a {\n      display: flex !important;\n      align-items: center !important;\n      gap: 12px !important;\n      max-width: 100% !important;\n      width: 100% !important;\n      margin: 0 !important;\n      padding: 9px 0 !important;\n      border: 0 !important;\n      border-top: 1px solid #F2F2F2 !important;\n      background: transparent !important;\n      text-decoration: none !important;\n      color: #111111 !important;\n      text-align: left !important;\n      box-sizing: border-box !important;\n    }\n    html body #contents :is(section.leidu-mounted-with-item, [data-leidu-with-item]) > a:first-of-type {\n      border-top: 0 !important;\n      padding-top: 2px !important;\n    }\n    html body #contents :is(section.leidu-mounted-with-item, [data-leidu-with-item]) > a:last-of-type {\n      padding-bottom: 2px !important;\n    }\n    html body #contents :is(section.leidu-mounted-with-item, [data-leidu-with-item]) > a > img {\n      width: 52px !important;\n      height: 66px !important;\n      min-width: 52px !important;\n      object-fit: cover !important;\n      border: 0 !important;\n      background: #F5F5F5 !important;\n      display: block !important;\n      flex-shrink: 0 !important;\n    }\n    html body #contents :is(section.leidu-mounted-with-item, [data-leidu-with-item]) > a > span {\n      display: flex !important;\n      flex-direction: column !important;\n      gap: 2px !important;\n      min-width: 0 !important;\n      flex: 1 1 auto !important;\n    }\n    /* Role label (OUTER · VEST) */\n    html body #contents :is(section.leidu-mounted-with-item, [data-leidu-with-item]) > a > span > span:first-child {\n      font-size: 10px !important;\n      font-weight: 400 !important;\n      letter-spacing: 0.04em !important;\n      color: #888888 !important;\n      margin: 0 !important;\n      line-height: 1.3 !important;\n    }\n    /* Product Name (strong) — Regular 12px, NOT bold! */\n    html body #contents :is(section.leidu-mounted-with-item, [data-leidu-with-item]) > a > span > strong {\n      font-size: 12px !important;\n      font-weight: 400 !important;\n      color: #111111 !important;\n      margin: 0 !important;\n      line-height: 1.4 !important;\n    }\n    /* Option & Price (베이지 · FREE · 110,000원) */\n    html body #contents :is(section.leidu-mounted-with-item, [data-leidu-with-item]) > a > span > span:nth-of-type(2) {\n      font-size: 11px !important;\n      font-weight: 400 !important;\n      color: #767676 !important;\n      margin: 0 !important;\n      line-height: 1.4 !important;\n    }\n    /* Link CTA (상품 보기 ->) — Quiet 11px gray, NO bold, NO underline bar! */\n    html body #contents :is(section.leidu-mounted-with-item, [data-leidu-with-item]) > a > span > span:last-child {\n      display: inline-block !important;\n      font-size: 11px !important;\n      font-weight: 400 !important;\n      color: #888888 !important;\n      border: 0 !important;\n      border-bottom: 0 !important;\n      padding: 0 !important;\n      margin: 1px 0 0 0 !important;\n      line-height: 1.3 !important;\n      text-decoration: none !important;\n    }\n    html body #contents :is(section.leidu-mounted-with-item, [data-leidu-with-item]) > a:hover > span > strong,\n    html body #contents :is(section.leidu-mounted-with-item, [data-leidu-with-item]) > a:hover > span > span:last-child {\n      color: #111111 !important;\n    }\n',
+    /* Minimal Monochrome Share Toast */
+    '#leidu-gm-share-toast{position:fixed;left:50%;bottom:32px;transform:translateX(-50%) translateY(8px);z-index:10020;padding:10px 18px;background:#111111;color:#FFFFFF;font-family:' + FONT_STACK + ';font-size:12px;font-weight:400;letter-spacing:0.01em;border-radius:0;opacity:0;pointer-events:none;transition:opacity .18s ease,transform .18s ease;white-space:nowrap}',
+    '#leidu-gm-share-toast.is-visible{opacity:1;transform:translateX(-50%) translateY(0)}'
+  ].join('\n');
+
+  function injectMasterCss() {
+    var st = document.getElementById('leidu-gm-storefront-master-style');
+    if (!st) {
+      st = document.createElement('style');
+      st.id = 'leidu-gm-storefront-master-style';
+      st.textContent = GM_CSS;
+      (document.body || document.head || document.documentElement).appendChild(st);
+    } else if (document.body && st.parentNode !== document.body) {
+      document.body.appendChild(st);
+    }
+  }
+
+  var toastTimer = 0;
+  function showShareToast(msg) {
+    var el = document.getElementById('leidu-gm-share-toast');
+    if (!el) {
+      el = document.createElement('div');
+      el.id = 'leidu-gm-share-toast';
+      el.setAttribute('role', 'status');
+      el.setAttribute('aria-live', 'polite');
+      document.body.appendChild(el);
+    }
+    el.textContent = msg;
+    el.classList.add('is-visible');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { el.classList.remove('is-visible'); }, 2200);
+  }
+
+  function detectPdpNo() {
+    if (typeof window.iProductNo === 'number' && window.iProductNo > 0) return window.iProductNo;
+    if (typeof window.iProductNo === 'string' && /^\d+$/.test(window.iProductNo.trim())) return parseInt(window.iProductNo.trim(), 10);
+    var m = String(location.href).match(/[?&]product_no=(\d+)/) || String(location.pathname).match(/\/product\/[^/]+\/(\d+)(?:\/|$)/);
+    return m ? (parseInt(m[1], 10) || 0) : 0;
+  }
+
+  function copyOrShareUrl(url, title, copiedMsg) {
+    var isMobile = window.matchMedia && window.matchMedia('(max-width: 767px)').matches;
+    if (isMobile && navigator.share) {
+      navigator.share({ title: title || document.title, url: url }).catch(function () {});
+      return;
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function () {
+        showShareToast(copiedMsg);
+      }).catch(function () {
+        fallbackCopy(url, copiedMsg);
+      });
+    } else {
+      fallbackCopy(url, copiedMsg);
+    }
+  }
+
+  function fallbackCopy(url, copiedMsg) {
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.cssText = 'position:fixed;left:-9999px;top:0';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      ta.remove();
+      showShareToast(copiedMsg);
+    } catch (_) {}
+  }
+
+  function parseMoney(txt) {
+    if (!txt) return 0;
+    var s = String(txt);
+    var m = isTw ? (s.match(/NT\$\s*([\d,]+)/i) || s.match(/(\d[\d,]*)/)) : (s.match(/(\d[\d,]*)\s*원/) || s.match(/(\d[\d,]*)/));
+    return (m && m[1]) ? (parseInt(m[1].replace(/,/g, ''), 10) || 0) : 0;
+  }
+
+  function formatMoney(n) {
+    var v = Math.max(0, Math.round(Number(n) || 0));
+    var f = String(v).replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+    return isTw ? ('NT$' + f) : (f + '원');
+  }
+
+  function computePdpTodayState(detail) {
+    var sec = detail.querySelector('.leidu-today-stock[data-leidu-today-version="1"]')
+      || document.querySelector('#prdDetail .leidu-today-stock[data-leidu-today-version="1"]')
+      || document.querySelector('.leidu-today-stock[data-leidu-today-version="1"]');
+    if (sec) {
+      var rows = sec.querySelectorAll('[data-variant-code]');
+      if (rows.length > 0) {
+        var readyCnt = 0;
+        for (var i = 0; i < rows.length; i++) {
+          var r = rows[i];
+          var isToday = (r.dataset ? r.dataset.today : r.getAttribute('data-today')) === 'true';
+          var st = Number(r.dataset ? r.dataset.readyStock : r.getAttribute('data-ready-stock'));
+          if (isToday && st > 0) readyCnt++;
+        }
+        if (readyCnt > 0) return readyCnt === rows.length ? 'full' : 'partial';
+      }
+    }
+    var rawTb = detail.querySelector('.deco_title .leidu-today-badge');
+    if (rawTb) {
+      var t = String(rawTb.textContent || '');
+      if (/일부|部分/.test(t)) return 'partial';
+      return 'full';
+    }
+    return 'none';
+  }
+
+  var syncingGm = false;
+  function syncGentleMonsterStorefront() {
+    if (syncingGm) return;
+    syncingGm = true;
+    try {
+      injectMasterCss();
+
+      // A. PDP (.xans-product-detail .infoArea)
+      var detail = document.querySelector('.xans-product-detail');
+      var infoArea = detail ? detail.querySelector('.infoArea') : null;
+      if (detail && infoArea) {
+        var detailDesign = infoArea.querySelector('.xans-product-detaildesign') || infoArea;
+        var infoTable = detailDesign.querySelector('table.info_table') || infoArea.querySelector('table.info_table');
+        var pno = detectPdpNo();
+
+        // 1) Strip empty [] from product title
+        var titleTd = infoArea.querySelector('.info_table .deco_title td');
+        if (titleTd) {
+          var w = document.createTreeWalker(titleTd, NodeFilter.SHOW_TEXT);
+          var tn;
+          while ((tn = w.nextNode())) {
+            if (tn.parentElement && tn.parentElement.closest('.leidu-detail-badges, .leidu-pdp-top-rev-link')) continue;
+            var v = tn.nodeValue || '';
+            if (/^\s*\[\s*\]/.test(v)) {
+              tn.nodeValue = v.replace(/^\s*\[\s*\]\s*/, '');
+            }
+          }
+        }
+        var h2 = detail.querySelector('.headingArea h2');
+        if (h2 && /^\s*\[\s*\]/.test(h2.textContent || '')) {
+          h2.textContent = h2.textContent.replace(/^\s*\[\s*\]\s*/, '');
+        }
+
+        // 2) Top Meta Bar: Left [오늘출발][무료배송] <-> Right [🔗 링크복사][♡ 하트]
+        var metaBar = document.getElementById('leidu-gm-pdp-meta-bar');
+        if (!metaBar) {
+          metaBar = document.createElement('div');
+          metaBar.id = 'leidu-gm-pdp-meta-bar';
+          metaBar.innerHTML = '<span class="leidu-gm-meta-badges"></span>';
+          detailDesign.insertBefore(metaBar, detailDesign.firstChild);
+        }
+        var topBtn = infoArea.querySelector('.top_btn');
+        if (topBtn && topBtn.parentNode !== metaBar) {
+          metaBar.appendChild(topBtn);
+        }
+        if (topBtn && !document.getElementById('leidu-pdp-share-btn')) {
+          var shareBtn = document.createElement('button');
+          shareBtn.type = 'button';
+          shareBtn.id = 'leidu-pdp-share-btn';
+          shareBtn.setAttribute('aria-label', isTw ? '複製商品連結' : '상품 링크 복사');
+          shareBtn.setAttribute('title', isTw ? '複製商品連結' : '링크 복사');
+          shareBtn.innerHTML = '<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>';
+          shareBtn.addEventListener('click', function (ev) {
+            ev.preventDefault();
+            ev.stopPropagation();
+            var curPno = detectPdpNo();
+            var origin = isTw ? 'https://tw.leidu.co.kr' : 'https://leidu.co.kr';
+            var canonical = curPno ? (origin + '/product/detail.html?product_no=' + curPno) : (origin + location.pathname);
+            copyOrShareUrl(canonical, document.title, isTw ? '✓ 已複製商品連結' : '✓ 상품 링크가 복사되었습니다');
+          });
+          topBtn.insertBefore(shareBtn, topBtn.firstChild);
+        }
+
+        var priceSpan = infoArea.querySelector('#span_product_price_sale:not(.displaynone)') || infoArea.querySelector('#span_product_price_text');
+        var basePrice = 0;
+        if (priceSpan) {
+          basePrice = parseInt(priceSpan.dataset.leiduBasePrice || '0', 10);
+          if (!basePrice) {
+            basePrice = parseMoney(priceSpan.textContent);
+            if (basePrice > 0) priceSpan.dataset.leiduBasePrice = String(basePrice);
+          }
+        }
+        var buyAvailable = !!infoArea.querySelector('.btn_buy:not(.displaynone)');
+        var todayState = buyAvailable ? computePdpTodayState(detail) : 'none';
+        var freeShip = buyAvailable && (basePrice >= FREE_SHIP_MIN || !!infoArea.querySelector('.deco_title .leidu-free-shipping-badge, .deco_title .leidu-card-fs-badge'));
+        var badgeSig = todayState + '|' + (freeShip ? '1' : '0') + '|' + (isTw ? 'tw' : 'kr');
+        var badgeWrap = metaBar.querySelector('.leidu-gm-meta-badges');
+        if (badgeWrap && badgeWrap.dataset.sig !== badgeSig) {
+          badgeWrap.dataset.sig = badgeSig;
+          var bHtml = '';
+          if (todayState === 'full') {
+            bHtml += '<span class="leidu-gm-badge is-today">' + (isTw ? '今日出貨' : '오늘출발') + '</span>';
+          } else if (todayState === 'partial') {
+            bHtml += '<span class="leidu-gm-badge is-partial">' + (isTw ? '部分今日出貨' : '일부 오늘출발') + '</span>';
+          }
+          if (freeShip) {
+            bHtml += '<span class="leidu-gm-badge is-freeship">' + (isTw ? '滿 NT$2,500 免運' : '무료배송') + '</span>';
+          }
+          badgeWrap.innerHTML = bHtml;
+        }
+
+        // 3) Clean Purchase Button Labels (KR: 구매하기 / 장바구니 담기 | TW: 立即購買 / 加入購物車)
+        var buyBtn = infoArea.querySelector('.xans-product-action.fixedActionButton a.btn_buy');
+        var wantBuy = isTw ? '立即購買' : '구매하기';
+        if (buyBtn && buyBtn.textContent.trim() !== wantBuy) {
+          buyBtn.textContent = wantBuy;
+        }
+        var cartBtn = infoArea.querySelector('.xans-product-action.fixedActionButton a.btn_cart');
+        var wantCart = isTw ? '加入購物車' : '장바구니 담기';
+        if (cartBtn && cartBtn.textContent.trim() !== wantCart) {
+          cartBtn.textContent = wantCart;
+        }
+
+        // 4) Unified 1-Line Hairline Member Benefit Row (#leidu-gm-pdp-member-line)
+        var tier = (typeof window.leiduGetMemberTierInfo === 'function')
+          ? window.leiduGetMemberTierInfo()
+          : { isLogged: document.documentElement.classList.contains('leidu-is-member'), gradeName: '', rate: isTw ? 5 : 12 };
+        var hasSale = !!infoArea.querySelector('#span_product_price_sale:not(.displaynone), .sale_price:not(.displaynone)');
+        var isExcl = !!(pno && EXCLUDED_PRODUCT_NOS[pno]) || hasSale;
+        var totalEm = infoArea.querySelector('.totalPrice .total em, .totalPrice em');
+        var selTotal = totalEm ? parseMoney(totalEm.textContent) : 0;
+        var effAmt = selTotal > 0 ? selTotal : basePrice;
+        var mLine = document.getElementById('leidu-gm-pdp-member-line');
+
+        if (basePrice > 0 && infoTable && infoTable.parentNode) {
+          if (!mLine) {
+            mLine = document.createElement('div');
+            mLine.id = 'leidu-gm-pdp-member-line';
+            infoTable.insertAdjacentElement('afterend', mLine);
+          }
+          var retHref = (SHOP_PREFIX + '/member/login.html') + '?returnUrl=' + encodeURIComponent(location.pathname + location.search);
+          var rate = tier.isLogged ? (Number(tier.rate) || (isTw ? 5 : 12)) : (isTw ? 5 : 12);
+          var disc = Math.min(MAX_DISCOUNT, Math.floor((basePrice * rate) / 100));
+          var memPrice = Math.max(0, basePrice - disc);
+          var isUnder = effAmt > 0 && effAmt < MIN_ORDER;
+          var diff = isUnder ? (MIN_ORDER - effAmt) : 0;
+          var mlSig = [tier.isLogged ? 1 : 0, tier.gradeName || '', rate, basePrice, effAmt, isExcl ? 1 : 0].join('|');
+
+          if (mLine.dataset.sig !== mlSig) {
+            mLine.dataset.sig = mlSig;
+            var mainTxt = '', subTxt = '', rightHtml = '';
+            if (isExcl) {
+              if (isTw) {
+                mainTxt = '特別企劃優惠單品';
+                subTxt = '搭配一般單品滿 NT$1,000 即享 5~10% 會員折抵';
+                rightHtml = tier.isLogged ? '<span class="gm-ml-tag">企劃價</span>' : '<a class="gm-ml-cta" href="' + retHref + '">登入 · 免費註冊 →</a>';
+              } else {
+                mainTxt = '특별 기획가 상품';
+                subTxt = '일반 상품 4만원↑ 함께 주문 시 12~15% 회원 할인 적용';
+                rightHtml = tier.isLogged ? '<span class="gm-ml-tag">기획가</span>' : '<a class="gm-ml-cta" href="' + retHref + '">로그인 · 1초 가입 →</a>';
+              }
+            } else if (tier.isLogged) {
+              var gLabel = tier.gradeName || (isTw ? 'GLOBAL WELCOME' : 'SILVER');
+              if (isTw) {
+                mainTxt = gLabel + ' 會員價 ' + formatMoney(memPrice);
+                subTxt = isUnder
+                  ? ('再湊 ' + formatMoney(diff) + '（滿 NT$1,000）結帳自動折抵 ' + rate + '%')
+                  : ('結帳頁自動折抵 ' + rate + '% 無上限優惠');
+                rightHtml = '<span class="gm-ml-tag">' + rate + '% 適用</span>';
+              } else {
+                mainTxt = gLabel + ' 회원 적용가 ' + formatMoney(memPrice);
+                subTxt = isUnder
+                  ? (formatMoney(diff) + ' 더 담으면(4만원↑) 주문서 ' + rate + '% 자동 차감')
+                  : ('주문서에서 ' + rate + '% 무제한 자동 차감 (4만원↑)');
+                rightHtml = '<span class="gm-ml-tag">' + rate + '% 적용</span>';
+              }
+            } else {
+              if (isTw) {
+                mainTxt = (isUnder ? '滿 NT$1,000 會員價 ' : '會員專屬價 ') + formatMoney(memPrice);
+                subTxt = isUnder
+                  ? ('註冊後再湊 ' + formatMoney(diff) + ' 即享全單 5~10% 常態折抵')
+                  : '免費註冊享 5% · VIP 最高享 10% 常態折抵';
+                rightHtml = '<a class="gm-ml-cta" href="' + retHref + '">登入 · 免費註冊 →</a>';
+              } else {
+                mainTxt = (isUnder ? '4만원↑ 합포장 회원가 ' : '회원 전용가 ') + formatMoney(memPrice);
+                subTxt = isUnder
+                  ? (formatMoney(diff) + ' 더 담으면 전체 12~15% 즉시 할인')
+                  : '신규 즉시 12% · 등급별 최대 15% 상시 할인';
+                rightHtml = '<a class="gm-ml-cta" href="' + retHref + '">로그인 · 1초 가입 →</a>';
+              }
+            }
+            mLine.innerHTML =
+              '<div class="gm-ml-left"><span class="gm-ml-main">' + mainTxt + '</span><span class="gm-ml-sub">' + subTxt + '</span></div>' +
+              rightHtml;
+          }
+        } else if (mLine) {
+          mLine.remove();
+        }
+
+        // 5) KR PDP subtle review count jump link (matching TW 1:1)
+        if (!isTw && titleTd && pno && !infoArea.querySelector('.leidu-pdp-top-rev-link')) {
+          try {
+            var rc = JSON.parse(sessionStorage.getItem('leidu_rev_counts_cache_v1') || 'null');
+            var rCnt = rc && rc.map ? Number(rc.map[String(pno)] || 0) : 0;
+            if (rCnt > 0) {
+              var rl = document.createElement('a');
+              rl.href = '#prdReview';
+              rl.className = 'leidu-pdp-top-rev-link';
+              rl.innerHTML = '리뷰 <b>' + rCnt.toLocaleString('ko-KR') + '</b>건 보기 ›';
+              rl.addEventListener('click', function (ev) {
+                ev.preventDefault();
+                var revEl = document.getElementById('prdReview');
+                var detEl = revEl && revEl.closest ? revEl.closest('details') : null;
+                if (detEl) detEl.open = true;
+                var scTarget = detEl || revEl;
+                if (scTarget) scTarget.scrollIntoView({ behavior: 'smooth', block: 'start' });
+              });
+              titleTd.appendChild(document.createElement('br'));
+              titleTd.appendChild(rl);
+            }
+          } catch (_) {}
+        }
+      }
+
+      // B. Magazine (/magazine.html): 1-click issue link copy button in .leidu-mag-topbar
+      var magTop = document.querySelector('#leidu-magazine-app .leidu-mag-topbar');
+      if (magTop && !document.getElementById('leidu-mag-share-btn')) {
+        var pn = magTop.querySelector('.leidu-mag-prevnext') || magTop;
+        var msb = document.createElement('button');
+        msb.type = 'button';
+        msb.id = 'leidu-mag-share-btn';
+        msb.innerHTML = '<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg><span>' + (isTw ? '複製連結' : '링크 복사') + '</span>';
+        msb.addEventListener('click', function (ev) {
+          ev.preventDefault();
+          var issueEl = document.querySelector('#leidu-magazine-app .leidu-mag-issue');
+          var issDate = issueEl ? (issueEl.getAttribute('data-issue-date') || '') : '';
+          var origin = isTw ? 'https://tw.leidu.co.kr' : 'https://leidu.co.kr';
+          var shareUrl = origin + '/magazine.html' + (issDate ? ('?issue=' + encodeURIComponent(issDate)) : '');
+          copyOrShareUrl(shareUrl, document.title, isTw ? '✓ 已複製本期雜誌連結' : '✓ 매거진 링크가 복사되었습니다');
+        });
+        pn.appendChild(msb);
+      }
+
+      // C. Polish WITH ITEM lazy thumbnails & quiet CTA text + clean WL-167 size summary inline styles
+      document.querySelectorAll('.leidu-mounted-with-item, [data-leidu-with-item]').forEach(function (sec) {
+        sec.querySelectorAll('img').forEach(function (img) {
+          var realSrc = img.getAttribute('ec-data-src') || img.getAttribute('data-src') || '';
+          var curSrc = img.getAttribute('src') || '';
+          if (realSrc && (!curSrc || curSrc.indexOf('data:image') === 0)) {
+            img.setAttribute('src', realSrc);
+          }
+        });
+        sec.querySelectorAll('a > span > span:last-child').forEach(function (ctaSpan) {
+          var wantCta = isTw ? '查看單品 →' : '상품 보기 →';
+          if (ctaSpan.textContent.trim() !== wantCta) ctaSpan.textContent = wantCta;
+        });
+      });
+      document.querySelectorAll('.leidu-product-notes summary').forEach(function (sum) {
+        if (sum.style && (sum.style.textDecoration || sum.style.fontWeight)) {
+          sum.style.removeProperty('text-decoration');
+          sum.style.removeProperty('font-weight');
+          sum.style.removeProperty('color');
+        }
+        var b = sum.querySelector('[data-leidu-size-badge]');
+        if (b) b.remove();
+      });
+
+    } finally {
+      syncingGm = false;
+    }
+  }
+
+  window.leiduSyncGmPdp = syncGentleMonsterStorefront;
+  syncGentleMonsterStorefront();
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', syncGentleMonsterStorefront);
+  }
+  window.addEventListener('load', function () {
+    syncGentleMonsterStorefront();
+    setTimeout(syncGentleMonsterStorefront, 350);
+    setTimeout(syncGentleMonsterStorefront, 1100);
+  });
+  window.addEventListener('leidu:membership-linked', syncGentleMonsterStorefront);
+
+  if (typeof MutationObserver !== 'undefined') {
+    var gmRaf = 0;
+    var gmObs = new MutationObserver(function () {
+      if (syncingGm || gmRaf) return;
+      gmRaf = requestAnimationFrame(function () {
+        gmRaf = 0;
+        syncGentleMonsterStorefront();
+      });
+    });
+    var attachGmObs = function () {
+      var target = document.querySelector('.xans-product-detail .infoArea') || document.getElementById('leidu-magazine-app');
+      if (target) gmObs.observe(target, { childList: true, subtree: true, characterData: true });
+    };
+    if (document.body) attachGmObs();
+    else document.addEventListener('DOMContentLoaded', attachGmObs, { once: true });
+  }
 })();
