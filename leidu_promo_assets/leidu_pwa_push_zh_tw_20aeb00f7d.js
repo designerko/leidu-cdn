@@ -6,7 +6,7 @@
       var _gmLk = document.createElement('link');
       _gmLk.id = 'leidu-gm-tw-head-link';
       _gmLk.rel = 'stylesheet';
-      _gmLk.href = 'https://designerko.github.io/leidu-cdn/leidu_promo_assets/leidu_gm_head_tw_3ae7fb846e.css';
+      _gmLk.href = 'https://designerko.github.io/leidu-cdn/leidu_promo_assets/leidu_gm_head_tw_24913478a3.css';
       (document.head || document.documentElement).appendChild(_gmLk);
     }
   } catch (_) {}

@@ -1,7 +1,7 @@
 /* LEIDU 0ms Head Critical Gentle Monster Stylesheet */
 #leidu-gm-pdp-meta-bar{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:8px!important;width:100%!important;min-height:22px!important;margin:0 0 8px!important;padding:0!important;box-sizing:border-box!important}
 #leidu-gm-pdp-meta-bar .leidu-gm-meta-badges{display:inline-flex!important;align-items:center!important;flex-wrap:wrap!important;gap:5px!important;min-height:19px!important}
-#leidu-gm-pdp-meta-bar .leidu-gm-badge{display:inline-flex!important;align-items:center!important;justify-content:center!important;height:19px!important;padding:0 6px!important;font-family:"SUIT Variable", SUIT, "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif!important;font-size:10.5px!important;line-height:1!important;border-radius:0!important;letter-spacing:0.01em!important;white-space:nowrap!important;box-sizing:border-box!important}
+#leidu-gm-pdp-meta-bar .leidu-gm-badge{display:inline-flex!important;align-items:center!important;justify-content:center!important;height:19px!important;padding:0 6px!important;font-family:"SUIT Variable", SUIT, "Noto Sans TC", "PingFang TC", -apple-system, BlinkMacSystemFont, "Microsoft JhengHei", sans-serif!important;font-size:10.5px!important;line-height:1!important;border-radius:0!important;letter-spacing:0.01em!important;white-space:nowrap!important;box-sizing:border-box!important}
 #leidu-gm-pdp-meta-bar .leidu-gm-badge.is-today{background:#111111!important;border:1px solid #111111!important;color:#FFFFFF!important;font-weight:500!important}
 #leidu-gm-pdp-meta-bar .leidu-gm-badge.is-partial{background:#F5F5F5!important;border:1px solid #D4D4D4!important;color:#222222!important;font-weight:400!important}
 #leidu-gm-pdp-meta-bar .leidu-gm-badge.is-freeship{background:#F5F5F5!important;border:1px solid #DFDFDF!important;color:#444444!important;font-weight:400!important}
@@ -12,14 +12,14 @@ html:not(#_gm0) body #contents .xans-product-detail .infoArea #leidu-pdp-share-b
 html:not(#_gm0) body #contents .xans-product-detail .infoArea #leidu-gm-pdp-meta-bar .top_btn .wish{display:inline-flex!important;width:22px!important;height:22px!important;margin:0!important;padding:0!important;align-items:center!important;justify-content:center!important;cursor:pointer!important}
 html:not(#_gm0) body #contents .xans-product-detail .infoArea #leidu-gm-pdp-meta-bar .top_btn .wish img{width:18px!important;height:18px!important;object-fit:contain!important}
 html:not(#_gm0) body #contents .xans-product-detail .infoArea .info_table .deco_title td{padding:0 0 6px 0!important}
-html:not(#_gm0) body #contents .xans-product-detail .infoArea .info_table .deco_title td span:not(.leidu-detail-badges):not(.leidu-today-badge){font-family:"SUIT Variable", SUIT, "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif!important;font-size:14px!important;font-weight:400!important;line-height:1.45!important;letter-spacing:-0.01em!important;color:#111111!important}
+html:not(#_gm0) body #contents .xans-product-detail .infoArea .info_table .deco_title td span:not(.leidu-detail-badges):not(.leidu-today-badge){font-family:"SUIT Variable", SUIT, "Noto Sans TC", "PingFang TC", -apple-system, BlinkMacSystemFont, "Microsoft JhengHei", sans-serif!important;font-size:14px!important;font-weight:400!important;line-height:1.45!important;letter-spacing:-0.01em!important;color:#111111!important}
 html:not(#_gm0) body #contents .xans-product-detail .infoArea .info_table .deco_price td{padding:0 0 12px 0!important}
-html:not(#_gm0) body #contents .xans-product-detail .infoArea #span_product_price_text,html:not(#_gm0) body #contents .xans-product-detail .infoArea .info_table tr.leidu-has-member-price #span_product_price_text,html:not(#_gm0) body #contents .xans-product-detail .infoArea #span_product_price_sale{font-family:"SUIT Variable", SUIT, "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif!important;font-size:13.5px!important;font-weight:400!important;line-height:1.4!important;color:#111111!important;text-decoration:none!important;text-decoration-line:none!important;letter-spacing:0!important}
+html:not(#_gm0) body #contents .xans-product-detail .infoArea #span_product_price_text,html:not(#_gm0) body #contents .xans-product-detail .infoArea .info_table tr.leidu-has-member-price #span_product_price_text,html:not(#_gm0) body #contents .xans-product-detail .infoArea #span_product_price_sale{font-family:"SUIT Variable", SUIT, "Noto Sans TC", "PingFang TC", -apple-system, BlinkMacSystemFont, "Microsoft JhengHei", sans-serif!important;font-size:13.5px!important;font-weight:400!important;line-height:1.4!important;color:#111111!important;text-decoration:none!important;text-decoration-line:none!important;letter-spacing:0!important}
 #leidu-wl349-guest-lock-card,#leidu-wl79-pdp-guest-bar,#leidu-wl79-pdp-member-bar,html:not(#_gm0) body #contents .xans-product-detail .infoArea .info_table .leidu-pdp-benefit-wrap,html:not(#_gm0) body #contents .xans-product-detail .infoArea .leidu-pdp-total-benefit{display:none!important}
 html:not(#_gm0) body #contents .xans-product-detail .infoArea a.leidu-pdp-top-rev-link{display:none!important}
-html:not(#_gm0) body #contents .xans-product-detail .infoArea #leidu-gm-pdp-meta-bar .top_btn #leidu-pdp-meta-rev-link{display:inline-flex!important;align-items:center!important;height:22px!important;margin:0 2px 0 0!important;padding:0!important;font-family:"SUIT Variable", SUIT, "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif!important;font-size:11px!important;font-weight:400!important;line-height:1!important;color:#555555!important;text-decoration:none!important;white-space:nowrap!important;cursor:pointer!important}
+html:not(#_gm0) body #contents .xans-product-detail .infoArea #leidu-gm-pdp-meta-bar .top_btn #leidu-pdp-meta-rev-link{display:inline-flex!important;align-items:center!important;height:22px!important;margin:0 2px 0 0!important;padding:0!important;font-family:"SUIT Variable", SUIT, "Noto Sans TC", "PingFang TC", -apple-system, BlinkMacSystemFont, "Microsoft JhengHei", sans-serif!important;font-size:11px!important;font-weight:400!important;line-height:1!important;color:#555555!important;text-decoration:none!important;white-space:nowrap!important;cursor:pointer!important}
 html:not(#_gm0) body #contents .xans-product-detail .infoArea #leidu-gm-pdp-meta-bar .top_btn #leidu-pdp-meta-rev-link:hover{color:#111111!important;text-decoration:underline!important;text-underline-offset:3px!important}
-#leidu-gm-pdp-member-line{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:10px!important;width:100%!important;padding:11px 0!important;margin:0 0 14px!important;border-top:1px solid #EBEBEB!important;border-bottom:1px solid #EBEBEB!important;font-family:"SUIT Variable", SUIT, "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif!important;box-sizing:border-box!important}
+#leidu-gm-pdp-member-line{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:10px!important;width:100%!important;padding:11px 0!important;margin:0 0 14px!important;border-top:1px solid #EBEBEB!important;border-bottom:1px solid #EBEBEB!important;font-family:"SUIT Variable", SUIT, "Noto Sans TC", "PingFang TC", -apple-system, BlinkMacSystemFont, "Microsoft JhengHei", sans-serif!important;box-sizing:border-box!important}
 #leidu-gm-pdp-member-line .gm-ml-left{min-width:0;display:flex;flex-direction:column;gap:2px}
 #leidu-gm-pdp-member-line .gm-ml-main{font-size:12px!important;font-weight:500!important;line-height:1.4!important;color:#111111!important}
 #leidu-gm-pdp-member-line .gm-ml-sub{font-size:11px!important;font-weight:400!important;line-height:1.4!important;color:#767676!important;word-break:keep-all!important}
@@ -27,7 +27,7 @@ html:not(#_gm0) body #contents .xans-product-detail .infoArea #leidu-gm-pdp-meta
 #leidu-gm-pdp-member-line a.gm-ml-cta:hover{opacity:0.65}
 #leidu-gm-pdp-member-line span.gm-ml-tag{flex-shrink:0;font-size:10.5px!important;font-weight:500!important;line-height:1.2!important;color:#333333!important;background:#F5F5F5!important;border:1px solid #DFDFDF!important;padding:3px 6px!important;white-space:nowrap!important}
 html:not(#_gm0) body #contents .xans-product-detail .infoArea > .xans-product-option th{font-size:11.5px!important;font-weight:400!important;color:#555555!important;width:56px!important;max-width:56px!important}
-html:not(#_gm0) body #contents .xans-product-detail .infoArea select,html:not(#_gm0) body #contents .xans-product-detail .infoArea .leidu-option-trigger{height:38px!important;min-height:38px!important;border:1px solid #DCDCDC!important;border-radius:0!important;background-color:#FFFFFF!important;font-family:"SUIT Variable", SUIT, "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif!important;font-size:12px!important;font-weight:400!important;color:#111111!important}
+html:not(#_gm0) body #contents .xans-product-detail .infoArea select,html:not(#_gm0) body #contents .xans-product-detail .infoArea .leidu-option-trigger{height:38px!important;min-height:38px!important;border:1px solid #DCDCDC!important;border-radius:0!important;background-color:#FFFFFF!important;font-family:"SUIT Variable", SUIT, "Noto Sans TC", "PingFang TC", -apple-system, BlinkMacSystemFont, "Microsoft JhengHei", sans-serif!important;font-size:12px!important;font-weight:400!important;color:#111111!important}
 html:not(#_gm0) body #contents .xans-product-detail .infoArea .leidu-option-picker .leidu-today-badge:not(.is-partial){background:#111111!important;border:1px solid #111111!important;color:#FFFFFF!important;border-radius:0!important;font-size:9.5px!important;font-weight:500!important;line-height:15px!important;padding:0 5px!important}
 html:not(#_gm0) body #contents .xans-product-detail .infoArea .leidu-option-picker .leidu-today-badge.is-partial{background:#F5F5F5!important;border:1px solid #D8D8D8!important;color:#333333!important;border-radius:0!important;font-size:9.5px!important;font-weight:400!important;line-height:15px!important;padding:0 5px!important}
 html:not(#_gm0) body #contents .xans-product-detail .infoArea .ec-base-qty{border:1px solid #DCDCDC!important;border-radius:0!important;height:28px!important}
@@ -37,8 +37,8 @@ html:not(#_gm0) body #contents .xans-product-detail .totalPrice .total,html:not(
 html:not(#_gm0) body #contents .xans-product-detail .infoArea .xans-product-action.fixedActionButton{padding:0!important;margin:0!important}
 html:not(#_gm0) body #contents .xans-product-detail .infoArea .xans-product-action.fixedActionButton > .gColumn{display:flex!important;flex-direction:column!important;gap:7px!important;width:100%!important;margin:0!important}
 html:not(#_gm0) body #contents .xans-product-detail .infoArea .xans-product-action.fixedActionButton button.leidu-inquiry-button{display:none!important}
-html:not(#_gm0) body #contents .xans-product-detail .infoArea .xans-product-action.fixedActionButton > .gColumn a.btn_buy:not(.displaynone){order:1!important;width:100%!important;height:42px!important;min-height:42px!important;padding:0 16px!important;margin:0!important;background:#111111!important;border:1px solid #111111!important;border-radius:0!important;color:#FFFFFF!important;font-family:"SUIT Variable", SUIT, "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif!important;font-size:12px!important;font-weight:400!important;letter-spacing:0.03em!important;text-decoration:none!important;display:flex!important;align-items:center!important;justify-content:center!important;box-sizing:border-box!important}
-html:not(#_gm0) body #contents .xans-product-detail .infoArea .xans-product-action.fixedActionButton > .gColumn a.btn_cart:not(.displaynone){order:2!important;width:100%!important;height:42px!important;min-height:42px!important;padding:0 16px!important;margin:0!important;background:#FFFFFF!important;border:1px solid #111111!important;border-radius:0!important;color:#111111!important;font-family:"SUIT Variable", SUIT, "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif!important;font-size:12px!important;font-weight:400!important;letter-spacing:0.02em!important;text-decoration:none!important;display:flex!important;align-items:center!important;justify-content:center!important;box-sizing:border-box!important}
+html:not(#_gm0) body #contents .xans-product-detail .infoArea .xans-product-action.fixedActionButton > .gColumn a.btn_buy:not(.displaynone){order:1!important;width:100%!important;height:42px!important;min-height:42px!important;padding:0 16px!important;margin:0!important;background:#111111!important;border:1px solid #111111!important;border-radius:0!important;color:#FFFFFF!important;font-family:"SUIT Variable", SUIT, "Noto Sans TC", "PingFang TC", -apple-system, BlinkMacSystemFont, "Microsoft JhengHei", sans-serif!important;font-size:12px!important;font-weight:400!important;letter-spacing:0.03em!important;text-decoration:none!important;display:flex!important;align-items:center!important;justify-content:center!important;box-sizing:border-box!important}
+html:not(#_gm0) body #contents .xans-product-detail .infoArea .xans-product-action.fixedActionButton > .gColumn a.btn_cart:not(.displaynone){order:2!important;width:100%!important;height:42px!important;min-height:42px!important;padding:0 16px!important;margin:0!important;background:#FFFFFF!important;border:1px solid #111111!important;border-radius:0!important;color:#111111!important;font-family:"SUIT Variable", SUIT, "Noto Sans TC", "PingFang TC", -apple-system, BlinkMacSystemFont, "Microsoft JhengHei", sans-serif!important;font-size:12px!important;font-weight:400!important;letter-spacing:0.02em!important;text-decoration:none!important;display:flex!important;align-items:center!important;justify-content:center!important;box-sizing:border-box!important}
 html:not(#_gm0) body #contents .xans-product-detail .infoArea .xans-product-action.fixedActionButton > .gColumn .btn_soldout:not(.displaynone){order:1!important;width:100%!important;height:42px!important;min-height:42px!important;background:#F5F5F5!important;border:1px solid #DCDCDC!important;border-radius:0!important;color:#888888!important;font-size:12px!important;font-weight:400!important;display:flex!important;align-items:center!important;justify-content:center!important}
 html:not(#_gm0) body #contents .xans-product-detail .infoArea .leidu-express-pay-notice,html:not(#_gm0) body #contents .xans-product-detail .infoArea #leidu-express-pay-notice{margin:8px 0 2px!important;padding:0!important;background:transparent!important;border:0!important;border-radius:0!important;color:#888888!important;font-size:10.5px!important;line-height:1.55!important}
 html:not(#_gm0) body #contents .xans-product-detail .infoArea #leidu-express-pay-notice strong{color:#666666!important;font-weight:400!important}
@@ -53,7 +53,7 @@ html:not(#_gm0) body #leidu-magazine-app .leidu-mag-spread{background:#FFFFFF!im
 html:not(#_gm0) body #leidu-magazine-app .leidu-mag-topbar{background:rgba(255,255,255,0.96)!important;border-bottom:1px solid #EBEBEB!important}
 html:not(#_gm0) body #leidu-magazine-app .leidu-mag-allbtn{background:#111111!important;color:#FFFFFF!important;border-radius:0!important;font-weight:400!important}
 html:not(#_gm0) body #leidu-magazine-app .leidu-mag-vol{color:#666666!important;font-weight:500!important}
-html:not(#_gm0) body #leidu-magazine-app .leidu-mag-navbtn,html:not(#_gm0) body #leidu-magazine-app #leidu-mag-share-btn{appearance:none!important;background:#FFFFFF!important;border:1px solid #DCDCDC!important;color:#111111!important;border-radius:0!important;font-family:"SUIT Variable", SUIT, "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif!important;font-size:11.5px!important;font-weight:400!important;padding:6px 10px!important;line-height:1!important;cursor:pointer!important;display:inline-flex!important;align-items:center!important;gap:4px!important;text-decoration:none!important}
+html:not(#_gm0) body #leidu-magazine-app .leidu-mag-navbtn,html:not(#_gm0) body #leidu-magazine-app #leidu-mag-share-btn{appearance:none!important;background:#FFFFFF!important;border:1px solid #DCDCDC!important;color:#111111!important;border-radius:0!important;font-family:"SUIT Variable", SUIT, "Noto Sans TC", "PingFang TC", -apple-system, BlinkMacSystemFont, "Microsoft JhengHei", sans-serif!important;font-size:11.5px!important;font-weight:400!important;padding:6px 10px!important;line-height:1!important;cursor:pointer!important;display:inline-flex!important;align-items:center!important;gap:4px!important;text-decoration:none!important}
 html:not(#_gm0) body #leidu-magazine-app .leidu-mag-navbtn:hover,html:not(#_gm0) body #leidu-magazine-app #leidu-mag-share-btn:hover{border-color:#111111!important}
 html:not(#_gm0) body .leidu-mag-seo-head h1{color:#111111!important;font-weight:500!important}
 html:not(#_gm0) body .leidu-mag-seo-head span{color:#767676!important}
@@ -83,44 +83,10 @@ html:not(#_gm0) body #leidu-messenger .leidu-messenger-compose > button,html:not
       opacity: 1 !important;
       transition: opacity 0.06s linear !important;
     }
-    @media (min-width: 768px) {
-      html:not(#_gm0) body #contents .xans-product-detail .detailArea > .leidu-gm-info-sticky-rail {
-        position: sticky !important;
-        top: 90px !important;
-        align-self: start !important;
-        width: 100% !important;
-        min-width: 0 !important;
-        overflow: visible !important;
-      }
-      html:not(#_gm0) body #contents .xans-product-detail .detailArea > .leidu-gm-info-sticky-rail > .infoArea {
-        position: relative !important;
-        top: auto !important;
-        width: 100% !important;
-        max-height: calc(100dvh - 90px) !important;
-        overflow-y: auto !important;
-        overflow-x: hidden !important;
-        -webkit-overflow-scrolling: touch !important;
-        overscroll-behavior-y: contain !important;
-        touch-action: pan-y !important;
-        transform: translateZ(0);
-      }
-    }
-    @media (max-width: 767px) {
-      html:not(#_gm0) body #contents .xans-product-detail .detailArea > .leidu-gm-info-sticky-rail {
-        display: contents !important;
-        position: static !important;
-      }
-      html:not(#_gm0) body #contents .xans-product-detail .detailArea > .leidu-gm-info-sticky-rail > .infoArea {
-        position: static !important;
-        max-height: none !important;
-        overflow: visible !important;
-        transform: none !important;
-      }
-    }
 
     /* Strict Single-Font & 3-Size Regular-Weight System Across PDP & Subpages */
     html:not(#_gm0), html:not(#_gm0) body, html:not(#_gm0) body *:not(svg):not(path):not(circle):not(rect):not(line) {
-      font-family: "SUIT Variable", SUIT, "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif !important;
+      font-family: "SUIT Variable", SUIT, "Noto Sans TC", "PingFang TC", -apple-system, BlinkMacSystemFont, "Microsoft JhengHei", sans-serif !important;
     }
     html:not(#_gm0) body .leidu-header a, html:not(#_gm0) body .leidu-header summary, html:not(#_gm0) body .leidu-header button {
       font-size: 12px !important;
@@ -291,7 +257,7 @@ html:not(#_gm0) body #leidu-messenger .leidu-messenger-compose > button,html:not
       border-bottom: 1px solid #EBEBEB !important;
       background: transparent !important;
       text-align: left !important;
-      font-family: "SUIT Variable", SUIT, "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif !important;
+      font-family: "SUIT Variable", SUIT, "Noto Sans TC", "PingFang TC", -apple-system, BlinkMacSystemFont, "Microsoft JhengHei", sans-serif !important;
       box-sizing: border-box !important;
     }
     html:not(#_gm0) body #contents :is(section.leidu-mounted-with-item, [data-leidu-with-item]) > p:first-of-type {
@@ -389,28 +355,5 @@ html:not(#_gm0) body #leidu-messenger .leidu-messenger-compose > button,html:not
       color: #111111 !important;
     }
 
-#leidu-gm-share-toast{position:fixed;left:50%;bottom:32px;transform:translateX(-50%) translateY(8px);z-index:10020;padding:10px 18px;background:#111111;color:#FFFFFF;font-family:"SUIT Variable", SUIT, "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;font-size:12px;font-weight:400;letter-spacing:0.01em;border-radius:0;opacity:0;pointer-events:none;transition:opacity .18s ease,transform .18s ease;white-space:nowrap}
+#leidu-gm-share-toast{position:fixed;left:50%;bottom:32px;transform:translateX(-50%) translateY(8px);z-index:10020;padding:10px 18px;background:#111111;color:#FFFFFF;font-family:"SUIT Variable", SUIT, "Noto Sans TC", "PingFang TC", -apple-system, BlinkMacSystemFont, "Microsoft JhengHei", sans-serif;font-size:12px;font-weight:400;letter-spacing:0.01em;border-radius:0;opacity:0;pointer-events:none;transition:opacity .18s ease,transform .18s ease;white-space:nowrap}
 #leidu-gm-share-toast.is-visible{opacity:1;transform:translateX(-50%) translateY(0)}
-
-html:not(#_gm0) body #contents .prdList > li .leidu-card-today-badge,
-html:not(#_gm0) body #contents .prdList > li .leidu-today-badge {
-  background: #111111 !important;
-  border: 1px solid #111111 !important;
-  color: #FFFFFF !important;
-  border-radius: 0 !important;
-  font-size: 10px !important;
-  font-weight: 400 !important;
-  height: 18px !important;
-  padding: 0 6px !important;
-}
-html:not(#_gm0) body #contents .prdList > li .leidu-free-shipping-badge,
-html:not(#_gm0) body #contents .prdList > li .leidu-card-fs-badge {
-  background: #F5F5F5 !important;
-  border: 1px solid #DFDFDF !important;
-  color: #444444 !important;
-  border-radius: 0 !important;
-  font-size: 10px !important;
-  font-weight: 400 !important;
-  height: 18px !important;
-  padding: 0 6px !important;
-}
