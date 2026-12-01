@@ -1,6 +1,15 @@
 /* LEIDU Official Mall PWA Shortcut + Free Web Push Client v1 (WL-44, 2026-11-27) */
 (function () {
   'use strict';
+  try {
+    if (!document.getElementById('leidu-gm-tw-head-link')) {
+      var _gmLk = document.createElement('link');
+      _gmLk.id = 'leidu-gm-tw-head-link';
+      _gmLk.rel = 'stylesheet';
+      _gmLk.href = 'https://designerko.github.io/leidu-cdn/leidu_promo_assets/leidu_gm_head_tw_3ae7fb846e.css';
+      (document.head || document.documentElement).appendChild(_gmLk);
+    }
+  } catch (_) {}
 
   // Prevent MutationObserver infinite microtask loops when DOM localizers re-assign identical textContent
   try {
