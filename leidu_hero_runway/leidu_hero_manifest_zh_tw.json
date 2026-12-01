@@ -291,15 +291,15 @@
     },
     {
       "tag": "GLOBAL MEMBERSHIP",
-      "title": "免費註冊即享 5% 常態折扣 · VIP 最高享 10% 無上限優惠 · 整合 4,000+ 真實買家評價",
+      "title": "免費註冊 · 單筆滿 NT,000 享會員 5%／VIP 8%／VVIP 10% 無上限折扣 · 4,000+ 真實評價",
       "cta": "查看會員專屬禮遇 →",
-      "url": "/shop7/benefit.html"
+      "url": "/benefit.html"
     },
     {
-      "tag": "SF EXPRESS DIRECT",
-      "title": "韓國首爾直營出貨 · 任選 2 件即享順豐速運免運直郵台灣／香港",
+      "tag": "TODAY DISPATCH",
+      "title": "韓國首爾直營出貨 · 單筆滿 NT,500 免運 · 支援宅配／台灣全家超商取貨",
       "cta": "立即選購現貨單品 →",
-      "url": "/shop7/product/list.html?cate_no=147"
+      "url": "/product/list.html?cate_no=147"
     }
   ],
   "min_main_columns_guard": 12,
@@ -4685,7 +4685,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-01T18:48:59+09:00",
+    "synced_at_kst": "2026-12-01T19:05:00+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7975,
