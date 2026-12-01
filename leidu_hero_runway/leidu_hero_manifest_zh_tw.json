@@ -1162,6 +1162,44 @@
         7951,
         7983
       ]
+    },
+    {
+      "product_no": 8005,
+      "model_id": "M31",
+      "brand": "BASKET",
+      "name": "BASKET 摺褶保暖褲 (2色)",
+      "price": "NT$988",
+      "url": "/product/detail.html?product_no=8005",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8005_M31_dark_runway.mp4?v=1796165231",
+      "raw_price": 988,
+      "coordi_partner_nos": []
+    },
+    {
+      "product_no": 8007,
+      "model_id": "M31",
+      "brand": "BASKET",
+      "name": "BASKET Pepper 高領T恤 (2色)",
+      "price": "NT$790",
+      "url": "/product/detail.html?product_no=8007",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8007_M31_dark_runway.mp4?v=1796165231",
+      "raw_price": 790,
+      "coordi_partner_nos": [
+        8008,
+        8001
+      ]
+    },
+    {
+      "product_no": 7936,
+      "model_id": "M25",
+      "brand": "LAKE",
+      "name": "LAKE Saint 親膚柔暖質感針織毛衣 (6色)",
+      "price": "NT$1,655",
+      "url": "/product/detail.html?product_no=7936",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7936_M25_dark_runway.mp4?v=1796165231",
+      "raw_price": 1655,
+      "coordi_partner_nos": [
+        7931
+      ]
     }
   ],
   "pdp_videos": {
@@ -4682,10 +4720,157 @@
           "url": "/product/detail.html?product_no=7982"
         }
       ]
+    },
+    "8005": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8005_M31_dark_runway.mp4?v=1796165231",
+      "primary_product_no": 8005,
+      "primary_name": "BASKET 摺褶保暖褲 (2色)",
+      "is_with_item_shared": false,
+      "brand": "BASKET",
+      "model_id": "M31",
+      "coordi_partners": []
+    },
+    "8007": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8007_M31_dark_runway.mp4?v=1796165231",
+      "primary_product_no": 8007,
+      "primary_name": "BASKET Pepper 高領T恤 (2色)",
+      "is_with_item_shared": false,
+      "brand": "BASKET",
+      "model_id": "M31",
+      "coordi_partners": [
+        {
+          "product_no": 8008,
+          "name": "BASKET Bay 羊羔絨背心 (1色)",
+          "role_label": "OUTER",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261130/a2b20bb168724dbd58b08c47de60c51f.jpg",
+          "raw_price": 2716,
+          "member_price": 2581,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=8008"
+        },
+        {
+          "product_no": 8001,
+          "name": "BASKET Pony 絲絨褲 (3色)",
+          "role_label": "BOTTOM",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261130/afd9e4628749b8e6e8fde5714f7ad48a.jpg",
+          "raw_price": 1531,
+          "member_price": 1455,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=8001"
+        }
+      ]
+    },
+    "8008": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8007_M31_dark_runway.mp4?v=1796165231",
+      "primary_product_no": 8007,
+      "primary_name": "BASKET Pepper 高領T恤 (2色)",
+      "is_with_item_shared": true,
+      "brand": "BASKET",
+      "model_id": "M31",
+      "coordi_partners": [
+        {
+          "product_no": 8007,
+          "name": "BASKET Pepper 高領T恤 (2色)",
+          "role_label": "INNER · TOP",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261130/a39371a3a4dd04eb946edc0e5ea87d2f.jpg",
+          "raw_price": 790,
+          "member_price": 751,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=8007"
+        },
+        {
+          "product_no": 8001,
+          "name": "BASKET Pony 絲絨褲 (3色)",
+          "role_label": "BOTTOM",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261130/afd9e4628749b8e6e8fde5714f7ad48a.jpg",
+          "raw_price": 1531,
+          "member_price": 1455,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=8001"
+        }
+      ]
+    },
+    "8001": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8007_M31_dark_runway.mp4?v=1796165231",
+      "primary_product_no": 8007,
+      "primary_name": "BASKET Pepper 高領T恤 (2色)",
+      "is_with_item_shared": true,
+      "brand": "BASKET",
+      "model_id": "M31",
+      "coordi_partners": [
+        {
+          "product_no": 8008,
+          "name": "BASKET Bay 羊羔絨背心 (1色)",
+          "role_label": "OUTER",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261130/a2b20bb168724dbd58b08c47de60c51f.jpg",
+          "raw_price": 2716,
+          "member_price": 2581,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=8008"
+        },
+        {
+          "product_no": 8007,
+          "name": "BASKET Pepper 高領T恤 (2色)",
+          "role_label": "INNER · TOP",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261130/a39371a3a4dd04eb946edc0e5ea87d2f.jpg",
+          "raw_price": 790,
+          "member_price": 751,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=8007"
+        }
+      ]
+    },
+    "7936": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7936_M25_dark_runway.mp4?v=1796165231",
+      "primary_product_no": 7936,
+      "primary_name": "LAKE Saint 親膚柔暖質感針織毛衣 (6色)",
+      "is_with_item_shared": false,
+      "brand": "LAKE",
+      "model_id": "M25",
+      "coordi_partners": [
+        {
+          "product_no": 7931,
+          "name": "LAKE 戈林褲款 (3色)",
+          "role_label": "BOTTOM",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261116/b52c0728be6b8ee0b7c7a209e84f3eff.jpg",
+          "raw_price": 2050,
+          "member_price": 1948,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7931"
+        }
+      ]
+    },
+    "7931": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7936_M25_dark_runway.mp4?v=1796165231",
+      "primary_product_no": 7936,
+      "primary_name": "LAKE Saint 親膚柔暖質感針織毛衣 (6色)",
+      "is_with_item_shared": true,
+      "brand": "LAKE",
+      "model_id": "M25",
+      "coordi_partners": [
+        {
+          "product_no": 7936,
+          "name": "LAKE Saint 親膚柔暖質感針織毛衣 (6色)",
+          "role_label": "INNER · TOP",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261116/5e8a465aff5cc8d87c4e2e911e7519a1.jpg",
+          "raw_price": 1655,
+          "member_price": 1573,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7936"
+        }
+      ]
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-02T07:37:57+09:00",
+    "synced_at_kst": "2026-12-02T07:47:19+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7975,
@@ -4753,8 +4938,8 @@
     "best30_matched_video_count": 25,
     "guard_padded_count": 0,
     "main_items_count": 25,
-    "archive_items_count": 66,
-    "pdp_videos_total_count": 132,
+    "archive_items_count": 69,
+    "pdp_videos_total_count": 138,
     "pdp_primary_nos": [
       7036,
       7335,
@@ -4799,6 +4984,7 @@
       7924,
       7928,
       7930,
+      7936,
       7937,
       7941,
       7942,
@@ -4821,7 +5007,9 @@
       7977,
       7978,
       7982,
-      7987
+      7987,
+      8005,
+      8007
     ],
     "pdp_with_item_shared_nos": [
       7115,
@@ -4877,6 +5065,7 @@
       7913,
       7914,
       7925,
+      7931,
       7943,
       7944,
       7945,
@@ -4889,7 +5078,9 @@
       7973,
       7980,
       7983,
-      7999
+      7999,
+      8001,
+      8008
     ]
   },
   "clip_timeline_ms": 8800,
