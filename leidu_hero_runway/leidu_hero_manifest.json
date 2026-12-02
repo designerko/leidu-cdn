@@ -173,12 +173,12 @@
     },
     {
       "product_no": 7726,
-      "model_id": "",
+      "model_id": "M57",
       "brand": "LONDONFLAT",
       "name": "런던플랏 브이넥 싱글 티셔츠",
       "price": "56,000원",
       "url": "/product/detail.html?product_no=7726",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7726__dark_runway.mp4?v=1796078849",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7726_M57_dark_runway.mp4?v=1796184214",
       "raw_price": 56000,
       "best30_rank": 29
     },
@@ -977,12 +977,12 @@
     },
     {
       "product_no": 7978,
-      "model_id": "",
+      "model_id": "M57",
       "brand": "LONDONFLAT",
       "name": "런던플랏 스노우 플리스 집업",
       "price": "137,000원",
       "url": "/product/detail.html?product_no=7978",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7978__dark_runway.mp4?v=1795819686",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7978_M57_dark_runway.mp4?v=1796184214",
       "raw_price": 137000,
       "coordi_partner_nos": [
         7980
@@ -1069,12 +1069,12 @@
     },
     {
       "product_no": 7726,
-      "model_id": "",
+      "model_id": "M57",
       "brand": "LONDONFLAT",
       "name": "런던플랏 브이넥 싱글 티셔츠",
       "price": "56,000원",
       "url": "/product/detail.html?product_no=7726",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7726__dark_runway.mp4?v=1796078849",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7726_M57_dark_runway.mp4?v=1796184214",
       "raw_price": 56000,
       "coordi_partner_nos": [
         7740,
@@ -4079,12 +4079,12 @@
       "coordi_partners": []
     },
     "7978": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7978__dark_runway.mp4?v=1795819686",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7978_M57_dark_runway.mp4?v=1796184214",
       "primary_product_no": 7978,
       "primary_name": "런던플랏 스노우 플리스 집업",
       "is_with_item_shared": false,
       "brand": "LONDONFLAT",
-      "model_id": "",
+      "model_id": "M57",
       "coordi_partners": [
         {
           "product_no": 7980,
@@ -4100,12 +4100,12 @@
       ]
     },
     "7980": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7978__dark_runway.mp4?v=1795819686",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7978_M57_dark_runway.mp4?v=1796184214",
       "primary_product_no": 7978,
       "primary_name": "런던플랏 스노우 플리스 집업",
       "is_with_item_shared": true,
       "brand": "LONDONFLAT",
-      "model_id": "",
+      "model_id": "M57",
       "coordi_partners": [
         {
           "product_no": 7978,
@@ -4364,12 +4364,12 @@
       ]
     },
     "7726": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7726__dark_runway.mp4?v=1796078849",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7726_M57_dark_runway.mp4?v=1796184214",
       "primary_product_no": 7726,
       "primary_name": "런던플랏 브이넥 싱글 티셔츠",
       "is_with_item_shared": false,
       "brand": "LONDONFLAT",
-      "model_id": "",
+      "model_id": "M57",
       "coordi_partners": [
         {
           "product_no": 7729,
@@ -4396,12 +4396,12 @@
       ]
     },
     "7740": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7726__dark_runway.mp4?v=1796078849",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7726_M57_dark_runway.mp4?v=1796184214",
       "primary_product_no": 7726,
       "primary_name": "런던플랏 브이넥 싱글 티셔츠",
       "is_with_item_shared": true,
       "brand": "LONDONFLAT",
-      "model_id": "",
+      "model_id": "M57",
       "coordi_partners": [
         {
           "product_no": 7726,
@@ -4428,12 +4428,12 @@
       ]
     },
     "7729": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7726__dark_runway.mp4?v=1796078849",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7726_M57_dark_runway.mp4?v=1796184214",
       "primary_product_no": 7726,
       "primary_name": "런던플랏 브이넥 싱글 티셔츠",
       "is_with_item_shared": true,
       "brand": "LONDONFLAT",
-      "model_id": "",
+      "model_id": "M57",
       "coordi_partners": [
         {
           "product_no": 7726,
@@ -4704,7 +4704,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-02T12:47:41+09:00",
+    "synced_at_kst": "2026-12-02T13:03:48+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       8005,
