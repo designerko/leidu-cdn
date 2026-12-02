@@ -249,15 +249,37 @@
       "best30_rank": 16
     },
     {
-      "product_no": 7760,
-      "model_id": "M68",
-      "brand": "SOAP & WATER",
-      "name": "솝앤워터 오차드 코트",
-      "price": "352,000원",
-      "url": "/product/솝앤워터-오차드코트-2colors/7760/category/54/display/1/",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7760_M68_dark_runway.mp4",
-      "raw_price": 352000,
-      "best30_rank": 28
+      "product_no": 7788,
+      "model_id": "M29",
+      "brand": "NUESE",
+      "name": "누즈 베어드 퍼점퍼",
+      "price": "270,000원",
+      "url": "/product/detail.html?product_no=7788",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7788_M29_dark_runway.mp4?v=1796252199",
+      "raw_price": 270000,
+      "best30_rank": 26
+    },
+    {
+      "product_no": 7778,
+      "model_id": "M72",
+      "brand": "UNDERSON",
+      "name": "언더슨 스티치 벨트",
+      "price": "41,000원",
+      "url": "/product/detail.html?product_no=7778",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7778_M72_dark_runway.mp4?v=1796252199",
+      "raw_price": 41000,
+      "best30_rank": 27
+    },
+    {
+      "product_no": 7907,
+      "model_id": "M31",
+      "brand": "BASKET",
+      "name": "바스켓 쿠키 (기모) 맨투맨",
+      "price": "67,000원",
+      "url": "/product/detail.html?product_no=7907",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7907_M31_dark_runway.mp4?v=1795657380",
+      "raw_price": 67000,
+      "best30_rank": 21
     },
     {
       "product_no": 7975,
@@ -271,15 +293,26 @@
       "best30_rank": 16
     },
     {
-      "product_no": 7907,
-      "model_id": "M31",
-      "brand": "BASKET",
-      "name": "바스켓 쿠키 (기모) 맨투맨",
-      "price": "67,000원",
-      "url": "/product/detail.html?product_no=7907",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7907_M31_dark_runway.mp4?v=1795657380",
-      "raw_price": 67000,
-      "best30_rank": 21
+      "product_no": 7760,
+      "model_id": "M68",
+      "brand": "SOAP & WATER",
+      "name": "솝앤워터 오차드 코트",
+      "price": "352,000원",
+      "url": "/product/솝앤워터-오차드코트-2colors/7760/category/54/display/1/",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7760_M68_dark_runway.mp4",
+      "raw_price": 352000,
+      "best30_rank": 28
+    },
+    {
+      "product_no": 7411,
+      "model_id": "M29",
+      "brand": "NUESE",
+      "name": "누즈 카리브 스웨이드 팬츠",
+      "price": "83,000원",
+      "url": "/product/detail.html?product_no=7411",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7411_M29_dark_runway.mp4?v=1796252199",
+      "raw_price": 83000,
+      "best30_rank": 30
     },
     {
       "product_no": 7865,
@@ -1273,6 +1306,45 @@
       "coordi_partner_nos": [
         7804,
         7806
+      ]
+    },
+    {
+      "product_no": 7788,
+      "model_id": "M29",
+      "brand": "NUESE",
+      "name": "누즈 베어드 퍼점퍼",
+      "price": "270,000원",
+      "url": "/product/detail.html?product_no=7788",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7788_M29_dark_runway.mp4?v=1796252199",
+      "raw_price": 270000,
+      "coordi_partner_nos": [
+        7782
+      ]
+    },
+    {
+      "product_no": 7778,
+      "model_id": "M72",
+      "brand": "UNDERSON",
+      "name": "언더슨 스티치 벨트",
+      "price": "41,000원",
+      "url": "/product/detail.html?product_no=7778",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7778_M72_dark_runway.mp4?v=1796252199",
+      "raw_price": 41000,
+      "coordi_partner_nos": [
+        7773
+      ]
+    },
+    {
+      "product_no": 7411,
+      "model_id": "M29",
+      "brand": "NUESE",
+      "name": "누즈 카리브 스웨이드 팬츠",
+      "price": "83,000원",
+      "url": "/product/detail.html?product_no=7411",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7411_M29_dark_runway.mp4?v=1796252199",
+      "raw_price": 83000,
+      "coordi_partner_nos": [
+        7414
       ]
     }
   ],
@@ -5054,10 +5126,136 @@
           "url": "/product/detail.html?product_no=7803"
         }
       ]
+    },
+    "7788": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7788_M29_dark_runway.mp4?v=1796252199",
+      "primary_product_no": 7788,
+      "primary_name": "누즈 베어드 퍼점퍼",
+      "is_with_item_shared": false,
+      "brand": "NUESE",
+      "model_id": "M29",
+      "coordi_partners": [
+        {
+          "product_no": 7782,
+          "name": "누즈 몬테쭈리팬츠(기모)",
+          "role_label": "BOTTOM",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261024/2cf028fb7f928891e5afded39b3c7776.jpg",
+          "raw_price": 72000,
+          "member_price": 63360,
+          "member_group_dc": "T",
+          "discount_rate": 12,
+          "url": "/product/detail.html?product_no=7782"
+        }
+      ]
+    },
+    "7782": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7788_M29_dark_runway.mp4?v=1796252199",
+      "primary_product_no": 7788,
+      "primary_name": "누즈 베어드 퍼점퍼",
+      "is_with_item_shared": true,
+      "brand": "NUESE",
+      "model_id": "M29",
+      "coordi_partners": [
+        {
+          "product_no": 7788,
+          "name": "누즈 베어드 퍼점퍼",
+          "role_label": "OUTER",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261130/c50d244be33286262c4d756e1ffcef55.jpg",
+          "raw_price": 270000,
+          "member_price": 237600,
+          "member_group_dc": "T",
+          "discount_rate": 12,
+          "url": "/product/detail.html?product_no=7788"
+        }
+      ]
+    },
+    "7778": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7778_M72_dark_runway.mp4?v=1796252199",
+      "primary_product_no": 7778,
+      "primary_name": "언더슨 스티치 벨트",
+      "is_with_item_shared": false,
+      "brand": "UNDERSON",
+      "model_id": "M72",
+      "coordi_partners": [
+        {
+          "product_no": 7773,
+          "name": "언더슨 잔레이스 원피스",
+          "role_label": "DRESS",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261024/3c6714f5d5b66573d81589266f3f4dc9.jpg",
+          "raw_price": 35000,
+          "member_price": 30800,
+          "member_group_dc": "T",
+          "discount_rate": 12,
+          "url": "/product/detail.html?product_no=7773"
+        }
+      ]
+    },
+    "7773": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7778_M72_dark_runway.mp4?v=1796252199",
+      "primary_product_no": 7778,
+      "primary_name": "언더슨 스티치 벨트",
+      "is_with_item_shared": true,
+      "brand": "UNDERSON",
+      "model_id": "M72",
+      "coordi_partners": [
+        {
+          "product_no": 7778,
+          "name": "언더슨 스티치 벨트",
+          "role_label": "ACC",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261024/d981ef9d26aff34a27e856c4fc42b776.jpg",
+          "raw_price": 41000,
+          "member_price": 36080,
+          "member_group_dc": "T",
+          "discount_rate": 12,
+          "url": "/product/detail.html?product_no=7778"
+        }
+      ]
+    },
+    "7411": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7411_M29_dark_runway.mp4?v=1796252199",
+      "primary_product_no": 7411,
+      "primary_name": "누즈 카리브 스웨이드 팬츠",
+      "is_with_item_shared": false,
+      "brand": "NUESE",
+      "model_id": "M29",
+      "coordi_partners": [
+        {
+          "product_no": 7414,
+          "name": "누즈 크리스 나시",
+          "role_label": "INNER · TOP",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261023/3a72ff80315d583c1feb6d5a254b965c.jpg",
+          "raw_price": 38000,
+          "member_price": 33440,
+          "member_group_dc": "T",
+          "discount_rate": 12,
+          "url": "/product/detail.html?product_no=7414"
+        }
+      ]
+    },
+    "7414": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7411_M29_dark_runway.mp4?v=1796252199",
+      "primary_product_no": 7411,
+      "primary_name": "누즈 카리브 스웨이드 팬츠",
+      "is_with_item_shared": true,
+      "brand": "NUESE",
+      "model_id": "M29",
+      "coordi_partners": [
+        {
+          "product_no": 7411,
+          "name": "누즈 카리브 스웨이드 팬츠",
+          "role_label": "BOTTOM",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261023/39d8cbc338bd633892113628684ebb97.jpg",
+          "raw_price": 83000,
+          "member_price": 73040,
+          "member_group_dc": "T",
+          "discount_rate": 12,
+          "url": "/product/detail.html?product_no=7411"
+        }
+      ]
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-03T07:54:27+09:00",
+    "synced_at_kst": "2026-12-03T07:56:47+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7424,
@@ -5123,15 +5321,16 @@
       8004,
       8002
     ],
-    "best30_matched_video_count": 26,
+    "best30_matched_video_count": 29,
     "guard_padded_count": 0,
-    "main_items_count": 26,
-    "archive_items_count": 74,
-    "pdp_videos_total_count": 145,
+    "main_items_count": 29,
+    "archive_items_count": 77,
+    "pdp_videos_total_count": 151,
     "pdp_primary_nos": [
       7036,
       7335,
       7381,
+      7411,
       7432,
       7519,
       7688,
@@ -5144,6 +5343,8 @@
       7760,
       7772,
       7777,
+      7778,
+      7788,
       7798,
       7799,
       7800,
@@ -5212,6 +5413,7 @@
       7361,
       7367,
       7383,
+      7414,
       7423,
       7424,
       7524,
@@ -5225,6 +5427,8 @@
       7740,
       7756,
       7771,
+      7773,
+      7782,
       7793,
       7796,
       7804,
