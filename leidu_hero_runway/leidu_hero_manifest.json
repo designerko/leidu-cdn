@@ -79,7 +79,7 @@
       "name": "언더슨 올리 레이어드 티셔츠",
       "price": "44,000원",
       "url": "/product/detail.html?product_no=7962",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7962_M72_dark_runway.mp4?v=1795657380",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7962_M72_dark_runway.mp4?v=1796176493",
       "raw_price": 44000,
       "best30_rank": 20
     },
@@ -90,7 +90,7 @@
       "name": "솝앤워터 콜리 팬츠",
       "price": "64,000원",
       "url": "/product/detail.html?product_no=7954",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7954_M68_dark_runway.mp4?v=1795657380",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7954_M68_dark_runway.mp4?v=1796176493",
       "raw_price": 64000,
       "best30_rank": 21
     },
@@ -134,7 +134,7 @@
       "name": "솝앤워터 먼트 퍼 자켓",
       "price": "392,000원",
       "url": "/product/detail.html?product_no=7898",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7898_M68_dark_runway.mp4?v=1795661484",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7898_M68_dark_runway.mp4?v=1796176493",
       "raw_price": 392000,
       "best30_rank": 23
     },
@@ -211,7 +211,7 @@
       "name": "어토프 피타 후리스 점퍼",
       "price": "152,000원",
       "url": "/product/detail.html?product_no=7870",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7870_M27_dark_runway.mp4",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7870_M27_dark_runway.mp4?v=1796176493",
       "raw_price": 152000,
       "best30_rank": 24
     }
@@ -323,12 +323,11 @@
       "name": "어토프 피타 후리스 점퍼",
       "price": "152,000원",
       "url": "/product/detail.html?product_no=7870",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7870_M27_dark_runway.mp4",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7870_M27_dark_runway.mp4?v=1796176493",
       "raw_price": 152000,
       "coordi_partner_nos": [
-        7864,
         7904,
-        7862
+        7864
       ]
     },
     {
@@ -674,11 +673,10 @@
       "name": "언더슨 올리 레이어드 티셔츠",
       "price": "44,000원",
       "url": "/product/detail.html?product_no=7962",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7962_M72_dark_runway.mp4?v=1795657380",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7962_M72_dark_runway.mp4?v=1796176493",
       "raw_price": 44000,
       "coordi_partner_nos": [
-        7961,
-        7880
+        7961
       ]
     },
     {
@@ -738,7 +736,7 @@
       "name": "솝앤워터 콜리 팬츠",
       "price": "64,000원",
       "url": "/product/detail.html?product_no=7954",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7954_M68_dark_runway.mp4?v=1795657380",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7954_M68_dark_runway.mp4?v=1796176493",
       "raw_price": 64000,
       "coordi_partner_nos": []
     },
@@ -845,7 +843,7 @@
       "name": "솝앤워터 먼트 퍼 자켓",
       "price": "392,000원",
       "url": "/product/detail.html?product_no=7898",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7898_M68_dark_runway.mp4?v=1795661484",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7898_M68_dark_runway.mp4?v=1796176493",
       "raw_price": 392000,
       "coordi_partner_nos": []
     },
@@ -1454,7 +1452,7 @@
       ]
     },
     "7870": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7870_M27_dark_runway.mp4",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7870_M27_dark_runway.mp4?v=1796176493",
       "primary_product_no": 7870,
       "primary_name": "어토프 피타 후리스 점퍼",
       "is_with_item_shared": false,
@@ -1473,60 +1471,6 @@
           "url": "/product/detail.html?product_no=7864"
         },
         {
-          "product_no": 7862,
-          "name": "어토프 시나몬 팬츠",
-          "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261102/94f83319204174a14b4ad68e77b01ec9.jpg",
-          "raw_price": 59000,
-          "member_price": 51920,
-          "member_group_dc": "T",
-          "discount_rate": 12,
-          "url": "/product/detail.html?product_no=7862"
-        },
-        {
-          "product_no": 7904,
-          "name": "어토프 이브 스커트",
-          "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261111/bbe5f0725fa843e71b02b3d6b03edd30.jpg",
-          "raw_price": 54000,
-          "member_price": 47520,
-          "member_group_dc": "T",
-          "discount_rate": 12,
-          "url": "/product/detail.html?product_no=7904"
-        }
-      ]
-    },
-    "7864": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7870_M27_dark_runway.mp4",
-      "primary_product_no": 7870,
-      "primary_name": "어토프 피타 후리스 점퍼",
-      "is_with_item_shared": true,
-      "brand": "ATOFF",
-      "model_id": "M27",
-      "coordi_partners": [
-        {
-          "product_no": 7870,
-          "name": "어토프 피타 후리스 점퍼",
-          "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261102/46bda34df8d0c27b804cbb5ed6a1c9ca.jpg",
-          "raw_price": 152000,
-          "member_price": 133760,
-          "member_group_dc": "T",
-          "discount_rate": 12,
-          "url": "/product/detail.html?product_no=7870"
-        },
-        {
-          "product_no": 7862,
-          "name": "어토프 시나몬 팬츠",
-          "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261102/94f83319204174a14b4ad68e77b01ec9.jpg",
-          "raw_price": 59000,
-          "member_price": 51920,
-          "member_group_dc": "T",
-          "discount_rate": 12,
-          "url": "/product/detail.html?product_no=7862"
-        },
-        {
           "product_no": 7904,
           "name": "어토프 이브 스커트",
           "role_label": "BOTTOM",
@@ -1540,7 +1484,7 @@
       ]
     },
     "7904": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7870_M27_dark_runway.mp4",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7870_M27_dark_runway.mp4?v=1796176493",
       "primary_product_no": 7870,
       "primary_name": "어토프 피타 후리스 점퍼",
       "is_with_item_shared": true,
@@ -1568,22 +1512,11 @@
           "member_group_dc": "T",
           "discount_rate": 12,
           "url": "/product/detail.html?product_no=7864"
-        },
-        {
-          "product_no": 7862,
-          "name": "어토프 시나몬 팬츠",
-          "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261102/94f83319204174a14b4ad68e77b01ec9.jpg",
-          "raw_price": 59000,
-          "member_price": 51920,
-          "member_group_dc": "T",
-          "discount_rate": 12,
-          "url": "/product/detail.html?product_no=7862"
         }
       ]
     },
-    "7862": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7870_M27_dark_runway.mp4",
+    "7864": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7870_M27_dark_runway.mp4?v=1796176493",
       "primary_product_no": 7870,
       "primary_name": "어토프 피타 후리스 점퍼",
       "is_with_item_shared": true,
@@ -1600,17 +1533,6 @@
           "member_group_dc": "T",
           "discount_rate": 12,
           "url": "/product/detail.html?product_no=7870"
-        },
-        {
-          "product_no": 7864,
-          "name": "어토프 볼더 스트라이프 티셔츠",
-          "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261102/dd32d668b537c0d5d6629ecd2d1ae79c.jpg",
-          "raw_price": 56000,
-          "member_price": 49280,
-          "member_group_dc": "T",
-          "discount_rate": 12,
-          "url": "/product/detail.html?product_no=7864"
         },
         {
           "product_no": 7904,
@@ -3326,24 +3248,13 @@
       ]
     },
     "7962": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7962_M72_dark_runway.mp4?v=1795657380",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7962_M72_dark_runway.mp4?v=1796176493",
       "primary_product_no": 7962,
       "primary_name": "언더슨 올리 레이어드 티셔츠",
       "is_with_item_shared": false,
       "brand": "UNDERSON",
       "model_id": "M72",
       "coordi_partners": [
-        {
-          "product_no": 7880,
-          "name": "언더슨 페블 스커트",
-          "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261106/1c4f3dd1d119ae8146a91741888f1032.jpg",
-          "raw_price": 107000,
-          "member_price": 94160,
-          "member_group_dc": "T",
-          "discount_rate": 12,
-          "url": "/product/detail.html?product_no=7880"
-        },
         {
           "product_no": 7961,
           "name": "언더슨 앙고라 롤 비니",
@@ -3358,7 +3269,7 @@
       ]
     },
     "7961": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7962_M72_dark_runway.mp4?v=1795657380",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7962_M72_dark_runway.mp4?v=1796176493",
       "primary_product_no": 7962,
       "primary_name": "언더슨 올리 레이어드 티셔츠",
       "is_with_item_shared": true,
@@ -3375,17 +3286,6 @@
           "member_group_dc": "T",
           "discount_rate": 12,
           "url": "/product/detail.html?product_no=7962"
-        },
-        {
-          "product_no": 7880,
-          "name": "언더슨 페블 스커트",
-          "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261106/1c4f3dd1d119ae8146a91741888f1032.jpg",
-          "raw_price": 107000,
-          "member_price": 94160,
-          "member_group_dc": "T",
-          "discount_rate": 12,
-          "url": "/product/detail.html?product_no=7880"
         }
       ]
     },
@@ -3525,7 +3425,7 @@
       ]
     },
     "7954": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7954_M68_dark_runway.mp4?v=1795657380",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7954_M68_dark_runway.mp4?v=1796176493",
       "primary_product_no": 7954,
       "primary_name": "솝앤워터 콜리 팬츠",
       "is_with_item_shared": false,
@@ -3696,7 +3596,7 @@
       "coordi_partners": []
     },
     "7898": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7898_M68_dark_runway.mp4?v=1795661484",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7898_M68_dark_runway.mp4?v=1796176493",
       "primary_product_no": 7898,
       "primary_name": "솝앤워터 먼트 퍼 자켓",
       "is_with_item_shared": false,
@@ -4804,7 +4704,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-02T10:54:03+09:00",
+    "synced_at_kst": "2026-12-02T10:54:57+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       8005,
@@ -4874,7 +4774,7 @@
     "guard_padded_count": 0,
     "main_items_count": 19,
     "archive_items_count": 69,
-    "pdp_videos_total_count": 138,
+    "pdp_videos_total_count": 137,
     "pdp_primary_nos": [
       7036,
       7335,
@@ -4984,7 +4884,6 @@
       7850,
       7851,
       7855,
-      7862,
       7864,
       7871,
       7876,
