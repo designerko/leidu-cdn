@@ -73,6 +73,17 @@
       "best30_rank": 2
     },
     {
+      "product_no": 8000,
+      "model_id": "M27",
+      "brand": "ATOFF",
+      "name": "ATOFF Ever 連帽T恤 (2色)",
+      "price": "NT$1,383",
+      "url": "/product/detail.html?product_no=8000",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8000_M27_dark_runway.mp4?v=1796251764",
+      "raw_price": 1383,
+      "best30_rank": 3
+    },
+    {
       "product_no": 7952,
       "model_id": "M46",
       "brand": "BRUNCH",
@@ -82,17 +93,6 @@
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7952_M46_dark_runway.mp4?v=1795783261",
       "raw_price": 1408,
       "best30_rank": 9
-    },
-    {
-      "product_no": 7977,
-      "model_id": "M27",
-      "brand": "ATOFF",
-      "name": "ATOFF Olsen 質感剪裁環保皮草外套 (2色)",
-      "price": "NT$4,692",
-      "url": "/product/detail.html?product_no=7977",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7977_M27_dark_runway.mp4?v=1795784077",
-      "raw_price": 4692,
-      "best30_rank": 15
     },
     {
       "product_no": 8007,
@@ -117,6 +117,17 @@
       "best30_rank": 6
     },
     {
+      "product_no": 7688,
+      "model_id": "M29",
+      "brand": "NUESE",
+      "name": "NUESE 電影雙色T恤 (4色)",
+      "price": "NT$1,383",
+      "url": "/product/detail.html?product_no=7688",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7688_M29_dark_runway.mp4?v=1796251764",
+      "raw_price": 1383,
+      "best30_rank": 11
+    },
+    {
       "product_no": 7982,
       "model_id": "M46",
       "brand": "BRUNCH",
@@ -128,14 +139,25 @@
       "best30_rank": 14
     },
     {
-      "product_no": 7976,
+      "product_no": 8002,
+      "model_id": "M31",
+      "brand": "BASKET",
+      "name": "BASKET Clay 半身裙 (2色)",
+      "price": "NT$1,531",
+      "url": "/product/detail.html?product_no=8002",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8002_M31_dark_runway.mp4?v=1796251764",
+      "raw_price": 1531,
+      "best30_rank": 12
+    },
+    {
+      "product_no": 7977,
       "model_id": "M27",
       "brand": "ATOFF",
-      "name": "ATOFF Abel 慵懶插肩羊毛長版大衣 (2色)",
-      "price": "NT$5,087",
-      "url": "/product/detail.html?product_no=7976",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7976_M27_dark_runway.mp4?v=1795819686",
-      "raw_price": 5087,
+      "name": "ATOFF Olsen 質感剪裁環保皮草外套 (2色)",
+      "price": "NT$4,692",
+      "url": "/product/detail.html?product_no=7977",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7977_M27_dark_runway.mp4?v=1795784077",
+      "raw_price": 4692,
       "best30_rank": 15
     },
     {
@@ -172,15 +194,15 @@
       "best30_rank": 19
     },
     {
-      "product_no": 7974,
+      "product_no": 7976,
       "model_id": "M27",
       "brand": "ATOFF",
-      "name": "ATOFF 復古絲絨百搭窄版領巾 (單色)",
-      "price": "NT$988",
-      "url": "/product/detail.html?product_no=7974",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7974_M27_dark_runway.mp4?v=1795657380",
-      "raw_price": 988,
-      "best30_rank": 16
+      "name": "ATOFF Abel 慵懶插肩羊毛長版大衣 (2色)",
+      "price": "NT$5,087",
+      "url": "/product/detail.html?product_no=7976",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7976_M27_dark_runway.mp4?v=1795819686",
+      "raw_price": 5087,
+      "best30_rank": 15
     },
     {
       "product_no": 7936,
@@ -194,15 +216,15 @@
       "best30_rank": 20
     },
     {
-      "product_no": 7760,
-      "model_id": "M68",
-      "brand": "SOAP & WATER",
-      "name": "SOAP & WATER Orchard 手工羊毛長版大衣 (2色)",
-      "price": "NT$8,692",
-      "url": "/product/솝앤워터-오차드코트-2colors/7760/category/54/display/1/",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7760_M68_dark_runway.mp4",
-      "raw_price": 8692,
-      "best30_rank": 28
+      "product_no": 7803,
+      "model_id": "M72",
+      "brand": "UNDERSON",
+      "name": "UNDERSON 工坊T恤 (2色)",
+      "price": "NT$1,062",
+      "url": "/product/detail.html?product_no=7803",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7803_M72_dark_runway.mp4?v=1796251764",
+      "raw_price": 1062,
+      "best30_rank": 24
     },
     {
       "product_no": 7941,
@@ -214,6 +236,28 @@
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7941_M31_dark_runway.mp4",
       "raw_price": 6667,
       "best30_rank": 19
+    },
+    {
+      "product_no": 7974,
+      "model_id": "M27",
+      "brand": "ATOFF",
+      "name": "ATOFF 復古絲絨百搭窄版領巾 (單色)",
+      "price": "NT$988",
+      "url": "/product/detail.html?product_no=7974",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7974_M27_dark_runway.mp4?v=1795657380",
+      "raw_price": 988,
+      "best30_rank": 16
+    },
+    {
+      "product_no": 7760,
+      "model_id": "M68",
+      "brand": "SOAP & WATER",
+      "name": "SOAP & WATER Orchard 手工羊毛長版大衣 (2色)",
+      "price": "NT$8,692",
+      "url": "/product/솝앤워터-오차드코트-2colors/7760/category/54/display/1/",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7760_M68_dark_runway.mp4",
+      "raw_price": 8692,
+      "best30_rank": 28
     },
     {
       "product_no": 7975,
@@ -1164,6 +1208,71 @@
       "raw_price": 1655,
       "coordi_partner_nos": [
         7931
+      ]
+    },
+    {
+      "product_no": 8000,
+      "model_id": "M27",
+      "brand": "ATOFF",
+      "name": "ATOFF Ever 連帽T恤 (2色)",
+      "price": "NT$1,383",
+      "url": "/product/detail.html?product_no=8000",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8000_M27_dark_runway.mp4?v=1796251764",
+      "raw_price": 1383,
+      "coordi_partner_nos": [
+        7999,
+        7976
+      ]
+    },
+    {
+      "product_no": 8003,
+      "model_id": "M31",
+      "brand": "BASKET",
+      "name": "BASKET 努瓦牛角釦大衣 (2色)",
+      "price": "NT$5,606",
+      "url": "/product/detail.html?product_no=8003",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8003_M31_dark_runway.mp4?v=1796251764",
+      "raw_price": 5606,
+      "coordi_partner_nos": [
+        8004
+      ]
+    },
+    {
+      "product_no": 8002,
+      "model_id": "M31",
+      "brand": "BASKET",
+      "name": "BASKET Clay 半身裙 (2色)",
+      "price": "NT$1,531",
+      "url": "/product/detail.html?product_no=8002",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8002_M31_dark_runway.mp4?v=1796251764",
+      "raw_price": 1531,
+      "coordi_partner_nos": [
+        8004
+      ]
+    },
+    {
+      "product_no": 7688,
+      "model_id": "M29",
+      "brand": "NUESE",
+      "name": "NUESE 電影雙色T恤 (4色)",
+      "price": "NT$1,383",
+      "url": "/product/detail.html?product_no=7688",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7688_M29_dark_runway.mp4?v=1796251764",
+      "raw_price": 1383,
+      "coordi_partner_nos": []
+    },
+    {
+      "product_no": 7803,
+      "model_id": "M72",
+      "brand": "UNDERSON",
+      "name": "UNDERSON 工坊T恤 (2色)",
+      "price": "NT$1,062",
+      "url": "/product/detail.html?product_no=7803",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7803_M72_dark_runway.mp4?v=1796251764",
+      "raw_price": 1062,
+      "coordi_partner_nos": [
+        7804,
+        7806
       ]
     }
   ],
@@ -3017,23 +3126,34 @@
       ]
     },
     "7999": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7972_M27_dark_runway.mp4?v=1796176044",
-      "primary_product_no": 7972,
-      "primary_name": "ATOFF Bell 親膚柔暖高領打底上衣 (2色)",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8000_M27_dark_runway.mp4?v=1796251764",
+      "primary_product_no": 8000,
+      "primary_name": "ATOFF Ever 連帽T恤 (2色)",
       "is_with_item_shared": true,
       "brand": "ATOFF",
       "model_id": "M27",
       "coordi_partners": [
         {
-          "product_no": 7972,
-          "name": "ATOFF Bell 親膚柔暖高領打底上衣 (2色)",
-          "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261202/2b9c3a673922f4d0ef30588258807013.jpg",
-          "raw_price": 988,
-          "member_price": 939,
+          "product_no": 7976,
+          "name": "ATOFF Abel 慵懶插肩羊毛長版大衣 (2色)",
+          "role_label": "OUTER",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261124/aef4ff74aebd4c4be45c7af3be43d81e.jpg",
+          "raw_price": 5087,
+          "member_price": 4833,
           "member_group_dc": "T",
           "discount_rate": 5,
-          "url": "/product/detail.html?product_no=7972"
+          "url": "/product/detail.html?product_no=7976"
+        },
+        {
+          "product_no": 8000,
+          "name": "ATOFF Ever 連帽T恤 (2色)",
+          "role_label": "INNER · TOP",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261130/1ce0349b2b6efe0bea0c6dfedbfa7ed2.jpg",
+          "raw_price": 1383,
+          "member_price": 1314,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=8000"
         }
       ]
     },
@@ -4734,10 +4854,210 @@
           "url": "/product/detail.html?product_no=7936"
         }
       ]
+    },
+    "8000": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8000_M27_dark_runway.mp4?v=1796251764",
+      "primary_product_no": 8000,
+      "primary_name": "ATOFF Ever 連帽T恤 (2色)",
+      "is_with_item_shared": false,
+      "brand": "ATOFF",
+      "model_id": "M27",
+      "coordi_partners": [
+        {
+          "product_no": 7976,
+          "name": "ATOFF Abel 慵懶插肩羊毛長版大衣 (2色)",
+          "role_label": "OUTER",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261124/aef4ff74aebd4c4be45c7af3be43d81e.jpg",
+          "raw_price": 5087,
+          "member_price": 4833,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7976"
+        },
+        {
+          "product_no": 7999,
+          "name": "ATOFF Bills 半身裙 (1色)",
+          "role_label": "BOTTOM",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261130/57afa4c67e373dce802b3743823d0375.jpg",
+          "raw_price": 1457,
+          "member_price": 1385,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7999"
+        }
+      ]
+    },
+    "8003": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8003_M31_dark_runway.mp4?v=1796251764",
+      "primary_product_no": 8003,
+      "primary_name": "BASKET 努瓦牛角釦大衣 (2色)",
+      "is_with_item_shared": false,
+      "brand": "BASKET",
+      "model_id": "M31",
+      "coordi_partners": [
+        {
+          "product_no": 8004,
+          "name": "BASKET 水貂毛圍巾 (2色)",
+          "role_label": "ACC",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261130/e49035794303fb0d4c3a40d01123e443.jpg",
+          "raw_price": 1457,
+          "member_price": 1385,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=8004"
+        }
+      ]
+    },
+    "8004": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8002_M31_dark_runway.mp4?v=1796251764",
+      "primary_product_no": 8002,
+      "primary_name": "BASKET Clay 半身裙 (2色)",
+      "is_with_item_shared": true,
+      "brand": "BASKET",
+      "model_id": "M31",
+      "coordi_partners": [
+        {
+          "product_no": 8002,
+          "name": "BASKET Clay 半身裙 (2色)",
+          "role_label": "BOTTOM",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261130/fcebebd2602d8b2743f33340415242e6.jpg",
+          "raw_price": 1531,
+          "member_price": 1455,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=8002"
+        }
+      ]
+    },
+    "8002": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8002_M31_dark_runway.mp4?v=1796251764",
+      "primary_product_no": 8002,
+      "primary_name": "BASKET Clay 半身裙 (2色)",
+      "is_with_item_shared": false,
+      "brand": "BASKET",
+      "model_id": "M31",
+      "coordi_partners": [
+        {
+          "product_no": 8004,
+          "name": "BASKET 水貂毛圍巾 (2色)",
+          "role_label": "ACC",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261130/e49035794303fb0d4c3a40d01123e443.jpg",
+          "raw_price": 1457,
+          "member_price": 1385,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=8004"
+        }
+      ]
+    },
+    "7688": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7688_M29_dark_runway.mp4?v=1796251764",
+      "primary_product_no": 7688,
+      "primary_name": "NUESE 電影雙色T恤 (4色)",
+      "is_with_item_shared": false,
+      "brand": "NUESE",
+      "model_id": "M29",
+      "coordi_partners": []
+    },
+    "7803": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7803_M72_dark_runway.mp4?v=1796251764",
+      "primary_product_no": 7803,
+      "primary_name": "UNDERSON 工坊T恤 (2色)",
+      "is_with_item_shared": false,
+      "brand": "UNDERSON",
+      "model_id": "M72",
+      "coordi_partners": [
+        {
+          "product_no": 7804,
+          "name": "UNDERSON 立體彎刀羽絨外套 (4色)",
+          "role_label": "OUTER",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261024/d278fb8edc666873a42a208b8019c52d.jpg",
+          "raw_price": 5087,
+          "member_price": 4833,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7804"
+        },
+        {
+          "product_no": 7806,
+          "name": "UNDERSON 撞色拼接搖粒絨休閒長褲 (2色)",
+          "role_label": "BOTTOM",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261024/db183777d54e4ebf04d195471e1abbbf.jpg",
+          "raw_price": 1852,
+          "member_price": 1760,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7806"
+        }
+      ]
+    },
+    "7804": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7803_M72_dark_runway.mp4?v=1796251764",
+      "primary_product_no": 7803,
+      "primary_name": "UNDERSON 工坊T恤 (2色)",
+      "is_with_item_shared": true,
+      "brand": "UNDERSON",
+      "model_id": "M72",
+      "coordi_partners": [
+        {
+          "product_no": 7803,
+          "name": "UNDERSON 工坊T恤 (2色)",
+          "role_label": "INNER · TOP",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261024/43f84c1995882d55082e330b77cddd01.jpg",
+          "raw_price": 1062,
+          "member_price": 1009,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7803"
+        },
+        {
+          "product_no": 7806,
+          "name": "UNDERSON 撞色拼接搖粒絨休閒長褲 (2色)",
+          "role_label": "BOTTOM",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261024/db183777d54e4ebf04d195471e1abbbf.jpg",
+          "raw_price": 1852,
+          "member_price": 1760,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7806"
+        }
+      ]
+    },
+    "7806": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7803_M72_dark_runway.mp4?v=1796251764",
+      "primary_product_no": 7803,
+      "primary_name": "UNDERSON 工坊T恤 (2色)",
+      "is_with_item_shared": true,
+      "brand": "UNDERSON",
+      "model_id": "M72",
+      "coordi_partners": [
+        {
+          "product_no": 7804,
+          "name": "UNDERSON 立體彎刀羽絨外套 (4色)",
+          "role_label": "OUTER",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261024/d278fb8edc666873a42a208b8019c52d.jpg",
+          "raw_price": 5087,
+          "member_price": 4833,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7804"
+        },
+        {
+          "product_no": 7803,
+          "name": "UNDERSON 工坊T恤 (2色)",
+          "role_label": "INNER · TOP",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261024/43f84c1995882d55082e330b77cddd01.jpg",
+          "raw_price": 1062,
+          "member_price": 1009,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7803"
+        }
+      ]
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-03T07:38:11+09:00",
+    "synced_at_kst": "2026-12-03T07:49:32+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7424,
@@ -4803,17 +5123,18 @@
       8004,
       8002
     ],
-    "best30_matched_video_count": 22,
+    "best30_matched_video_count": 26,
     "guard_padded_count": 0,
-    "main_items_count": 22,
-    "archive_items_count": 69,
-    "pdp_videos_total_count": 137,
+    "main_items_count": 26,
+    "archive_items_count": 74,
+    "pdp_videos_total_count": 145,
     "pdp_primary_nos": [
       7036,
       7335,
       7381,
       7432,
       7519,
+      7688,
       7697,
       7706,
       7714,
@@ -4827,6 +5148,7 @@
       7799,
       7800,
       7802,
+      7803,
       7814,
       7823,
       7846,
@@ -4876,6 +5198,9 @@
       7978,
       7982,
       7987,
+      8000,
+      8002,
+      8003,
       8005,
       8007
     ],
@@ -4902,6 +5227,8 @@
       7771,
       7793,
       7796,
+      7804,
+      7806,
       7808,
       7813,
       7816,
@@ -4947,6 +5274,7 @@
       7983,
       7999,
       8001,
+      8004,
       8008
     ]
   },
