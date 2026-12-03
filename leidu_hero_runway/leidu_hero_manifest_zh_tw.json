@@ -238,15 +238,15 @@
       "best30_rank": 20
     },
     {
-      "product_no": 7726,
-      "model_id": "M57",
-      "brand": "LONDONFLAT",
-      "name": "LONDONFLAT V領單面針織T恤 (3色)",
-      "price": "NT$1,383",
-      "url": "/product/detail.html?product_no=7726",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7726_M57_dark_runway.mp4?v=1796184214",
-      "raw_price": 1383,
-      "best30_rank": 25
+      "product_no": 7835,
+      "model_id": "M31",
+      "brand": "BASKET",
+      "name": "BASKET Grow 條紋T恤 (3色)",
+      "price": "NT$1,655",
+      "url": "/product/detail.html?product_no=7835",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7835_M31_dark_runway.mp4?v=1796338565",
+      "raw_price": 1655,
+      "best30_rank": 23
     },
     {
       "product_no": 7976,
@@ -258,6 +258,39 @@
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7976_M27_dark_runway.mp4?v=1795819686",
       "raw_price": 5087,
       "best30_rank": 18
+    },
+    {
+      "product_no": 7832,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 賽恩 T恤 (6色)",
+      "price": "NT$1,259",
+      "url": "/product/detail.html?product_no=7832",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7832_M46_dark_runway.mp4?v=1796338565",
+      "raw_price": 1259,
+      "best30_rank": 24
+    },
+    {
+      "product_no": 7886,
+      "model_id": "M72",
+      "brand": "UNDERSON",
+      "name": "UNDERSON Coa 抽繩T恤 (2色)",
+      "price": "NT$1,482",
+      "url": "/product/detail.html?product_no=7886",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7886_M72_dark_runway.mp4?v=1796338565",
+      "raw_price": 1482,
+      "best30_rank": 22
+    },
+    {
+      "product_no": 7726,
+      "model_id": "M57",
+      "brand": "LONDONFLAT",
+      "name": "LONDONFLAT V領單面針織T恤 (3色)",
+      "price": "NT$1,383",
+      "url": "/product/detail.html?product_no=7726",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7726_M57_dark_runway.mp4?v=1796184214",
+      "raw_price": 1383,
+      "best30_rank": 25
     },
     {
       "product_no": 7714,
@@ -1381,6 +1414,41 @@
       "coordi_partner_nos": [
         7940
       ]
+    },
+    {
+      "product_no": 7886,
+      "model_id": "M72",
+      "brand": "UNDERSON",
+      "name": "UNDERSON Coa 抽繩T恤 (2色)",
+      "price": "NT$1,482",
+      "url": "/product/detail.html?product_no=7886",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7886_M72_dark_runway.mp4?v=1796338565",
+      "raw_price": 1482,
+      "coordi_partner_nos": []
+    },
+    {
+      "product_no": 7835,
+      "model_id": "M31",
+      "brand": "BASKET",
+      "name": "BASKET Grow 條紋T恤 (3色)",
+      "price": "NT$1,655",
+      "url": "/product/detail.html?product_no=7835",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7835_M31_dark_runway.mp4?v=1796338565",
+      "raw_price": 1655,
+      "coordi_partner_nos": [
+        7836
+      ]
+    },
+    {
+      "product_no": 7832,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 賽恩 T恤 (6色)",
+      "price": "NT$1,259",
+      "url": "/product/detail.html?product_no=7832",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7832_M46_dark_runway.mp4?v=1796338565",
+      "raw_price": 1259,
+      "coordi_partner_nos": []
     }
   ],
   "pdp_videos": {
@@ -5365,10 +5433,70 @@
           "url": "/product/detail.html?product_no=7935"
         }
       ]
+    },
+    "7886": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7886_M72_dark_runway.mp4?v=1796338565",
+      "primary_product_no": 7886,
+      "primary_name": "UNDERSON Coa 抽繩T恤 (2色)",
+      "is_with_item_shared": false,
+      "brand": "UNDERSON",
+      "model_id": "M72",
+      "coordi_partners": []
+    },
+    "7835": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7835_M31_dark_runway.mp4?v=1796338565",
+      "primary_product_no": 7835,
+      "primary_name": "BASKET Grow 條紋T恤 (3色)",
+      "is_with_item_shared": false,
+      "brand": "BASKET",
+      "model_id": "M31",
+      "coordi_partners": [
+        {
+          "product_no": 7836,
+          "name": "BASKET Crease 絲絨光澤半身裙 (3色)",
+          "role_label": "BOTTOM",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261026/1119af1e73467a292083c7f1cdac6580.jpg",
+          "raw_price": 1259,
+          "member_price": 1197,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7836"
+        }
+      ]
+    },
+    "7836": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7835_M31_dark_runway.mp4?v=1796338565",
+      "primary_product_no": 7835,
+      "primary_name": "BASKET Grow 條紋T恤 (3色)",
+      "is_with_item_shared": true,
+      "brand": "BASKET",
+      "model_id": "M31",
+      "coordi_partners": [
+        {
+          "product_no": 7835,
+          "name": "BASKET Grow 條紋T恤 (3色)",
+          "role_label": "INNER · TOP",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261026/9f42c64643991af78f131e81eb9f303c.jpg",
+          "raw_price": 1655,
+          "member_price": 1573,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7835"
+        }
+      ]
+    },
+    "7832": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7832_M46_dark_runway.mp4?v=1796338565",
+      "primary_product_no": 7832,
+      "primary_name": "BRUNCH 賽恩 T恤 (6色)",
+      "is_with_item_shared": false,
+      "brand": "BRUNCH",
+      "model_id": "M46",
+      "coordi_partners": []
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-04T07:49:53+09:00",
+    "synced_at_kst": "2026-12-04T07:56:13+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7424,
@@ -5434,11 +5562,11 @@
       7882,
       7858
     ],
-    "best30_matched_video_count": 27,
+    "best30_matched_video_count": 30,
     "guard_padded_count": 0,
-    "main_items_count": 27,
-    "archive_items_count": 82,
-    "pdp_videos_total_count": 157,
+    "main_items_count": 30,
+    "archive_items_count": 85,
+    "pdp_videos_total_count": 161,
     "pdp_primary_nos": [
       7036,
       7335,
@@ -5465,6 +5593,8 @@
       7803,
       7814,
       7823,
+      7832,
+      7835,
       7846,
       7852,
       7853,
@@ -5473,6 +5603,7 @@
       7870,
       7872,
       7882,
+      7886,
       7891,
       7893,
       7896,
@@ -5561,6 +5692,7 @@
       7830,
       7831,
       7834,
+      7836,
       7841,
       7848,
       7850,
