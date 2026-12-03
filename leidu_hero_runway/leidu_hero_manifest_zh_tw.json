@@ -27,16 +27,6 @@
       "raw_price": 864
     },
     {
-      "product_no": 7823,
-      "model_id": "M25",
-      "brand": "LAKE",
-      "name": "LAKE Meta 垂墜感修飾神褲 (5色)",
-      "price": "NT$1,333",
-      "url": "/product/detail.html?product_no=7823",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7823_M25_dark_runway.mp4",
-      "raw_price": 1333
-    },
-    {
       "product_no": 7972,
       "model_id": "M27",
       "brand": "ATOFF",
@@ -45,6 +35,16 @@
       "url": "/product/detail.html?product_no=7972",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7972_M27_dark_runway.mp4?v=1796176044",
       "raw_price": 988
+    },
+    {
+      "product_no": 7823,
+      "model_id": "M25",
+      "brand": "LAKE",
+      "name": "LAKE Meta 垂墜感修飾神褲 (5色)",
+      "price": "NT$1,333",
+      "url": "/product/detail.html?product_no=7823",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7823_M25_dark_runway.mp4",
+      "raw_price": 1333
     },
     {
       "product_no": 7912,
@@ -5176,13 +5176,13 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-03T19:00:14+09:00",
+    "synced_at_kst": "2026-12-03T19:15:12+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
       7975,
-      7823,
       7972,
+      7823,
       7912,
       7715,
       7714,
