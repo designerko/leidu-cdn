@@ -67,16 +67,6 @@
       "raw_price": 1926
     },
     {
-      "product_no": 7930,
-      "model_id": "M72",
-      "brand": "UNDERSON",
-      "name": "UNDERSON 烏爾斯撞色插肩上衣 (3色)",
-      "price": "NT$1,136",
-      "url": "/product/detail.html?product_no=7930",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7930_M72_dark_runway.mp4?v=1796176044",
-      "raw_price": 1136
-    },
-    {
       "product_no": 7714,
       "model_id": "M25",
       "brand": "LAKE",
@@ -84,6 +74,16 @@
       "price": "NT$1,136",
       "url": "/product/detail.html?product_no=7714",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7714_M25_dark_runway.mp4?v=1795657380",
+      "raw_price": 1136
+    },
+    {
+      "product_no": 7930,
+      "model_id": "M72",
+      "brand": "UNDERSON",
+      "name": "UNDERSON 烏爾斯撞色插肩上衣 (3色)",
+      "price": "NT$1,136",
+      "url": "/product/detail.html?product_no=7930",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7930_M72_dark_runway.mp4?v=1796176044",
       "raw_price": 1136
     },
     {
@@ -5176,7 +5176,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-03T15:33:53+09:00",
+    "synced_at_kst": "2026-12-03T15:45:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -5185,8 +5185,8 @@
       7972,
       7912,
       7715,
-      7930,
       7714,
+      7930,
       7519,
       7852,
       7969,
