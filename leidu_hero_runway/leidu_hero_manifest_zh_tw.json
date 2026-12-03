@@ -127,6 +127,16 @@
       "raw_price": 1852
     },
     {
+      "product_no": 7918,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 卡夫高領T恤 (3色)",
+      "price": "NT$1,087",
+      "url": "/product/detail.html?product_no=7918",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7918_M46_dark_runway.mp4?v=1795657380",
+      "raw_price": 1087
+    },
+    {
       "product_no": 7952,
       "model_id": "M46",
       "brand": "BRUNCH",
@@ -145,16 +155,6 @@
       "url": "/product/detail.html?product_no=7954",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7954_M68_dark_runway.mp4?v=1796176493",
       "raw_price": 1580
-    },
-    {
-      "product_no": 7918,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 卡夫高領T恤 (3色)",
-      "price": "NT$1,087",
-      "url": "/product/detail.html?product_no=7918",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7918_M46_dark_runway.mp4?v=1795657380",
-      "raw_price": 1087
     },
     {
       "product_no": 7950,
@@ -5176,7 +5176,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-03T21:30:11+09:00",
+    "synced_at_kst": "2026-12-03T21:45:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -5191,10 +5191,10 @@
       7969,
       8005,
       7519,
+      7918,
       7973,
       7952,
       7954,
-      7918,
       7908,
       7950,
       7424,
