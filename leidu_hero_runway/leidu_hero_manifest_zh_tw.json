@@ -157,6 +157,16 @@
       "raw_price": 1580
     },
     {
+      "product_no": 7918,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 卡夫高領T恤 (3色)",
+      "price": "NT$1,087",
+      "url": "/product/detail.html?product_no=7918",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7918_M46_dark_runway.mp4?v=1795657380",
+      "raw_price": 1087
+    },
+    {
       "product_no": 7335,
       "model_id": "M27",
       "brand": "ATOFF",
@@ -197,16 +207,6 @@
       "raw_price": 790
     },
     {
-      "product_no": 7918,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 卡夫高領T恤 (3色)",
-      "price": "NT$1,087",
-      "url": "/product/detail.html?product_no=7918",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7918_M46_dark_runway.mp4?v=1795657380",
-      "raw_price": 1087
-    },
-    {
       "product_no": 7891,
       "model_id": "M72",
       "brand": "UNDERSON",
@@ -227,6 +227,16 @@
       "raw_price": 1259
     },
     {
+      "product_no": 7858,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 個性條紋T恤 (3色)",
+      "price": "NT$1,333",
+      "url": "/product/detail.html?product_no=7858",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7858_M46_dark_runway.mp4?v=1796078849",
+      "raw_price": 1333
+    },
+    {
       "product_no": 7942,
       "model_id": "M31",
       "brand": "BASKET",
@@ -235,16 +245,6 @@
       "url": "/product/detail.html?product_no=7942",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7942_M31_dark_runway.mp4",
       "raw_price": 1185
-    },
-    {
-      "product_no": 7963,
-      "model_id": "M72",
-      "brand": "UNDERSON",
-      "name": "UNDERSON Lua 舒適垂墜棉質寬褲 (2色)",
-      "price": "NT$1,926",
-      "url": "/product/detail.html?product_no=7963",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7963_M72_dark_runway.mp4?v=1795657380",
-      "raw_price": 1926
     }
   ],
   "banners": [
@@ -5176,7 +5176,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-03T15:45:09+09:00",
+    "synced_at_kst": "2026-12-03T16:00:13+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -5194,9 +5194,9 @@
       7950,
       7952,
       7954,
+      7918,
       7973,
       7899,
-      7908,
       7424,
       7335,
       7341,
