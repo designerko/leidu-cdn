@@ -87,16 +87,6 @@
       "raw_price": 1136
     },
     {
-      "product_no": 7519,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 親膚內刷毛立體抽繩束口棉褲 (3色)",
-      "price": "NT$1,852",
-      "url": "/product/detail.html?product_no=7519",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7519_M46_dark_runway.mp4",
-      "raw_price": 1852
-    },
-    {
       "product_no": 7852,
       "model_id": "M46",
       "brand": "BRUNCH",
@@ -125,6 +115,16 @@
       "url": "/product/detail.html?product_no=8005",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8005_M31_dark_runway.mp4?v=1796165231",
       "raw_price": 988
+    },
+    {
+      "product_no": 7519,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 親膚內刷毛立體抽繩束口棉褲 (3色)",
+      "price": "NT$1,852",
+      "url": "/product/detail.html?product_no=7519",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7519_M46_dark_runway.mp4",
+      "raw_price": 1852
     },
     {
       "product_no": 7950,
@@ -207,16 +207,6 @@
       "raw_price": 790
     },
     {
-      "product_no": 7891,
-      "model_id": "M72",
-      "brand": "UNDERSON",
-      "name": "UNDERSON 26 披肩圍巾 (3色)",
-      "price": "NT$988",
-      "url": "/product/detail.html?product_no=7891",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7891_M72_dark_runway.mp4",
-      "raw_price": 988
-    },
-    {
       "product_no": 7937,
       "model_id": "M27",
       "brand": "ATOFF",
@@ -237,14 +227,24 @@
       "raw_price": 1333
     },
     {
-      "product_no": 7942,
-      "model_id": "M31",
-      "brand": "BASKET",
-      "name": "BASKET Prep 長裙 (2色)",
-      "price": "NT$1,185",
-      "url": "/product/detail.html?product_no=7942",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7942_M31_dark_runway.mp4",
-      "raw_price": 1185
+      "product_no": 7891,
+      "model_id": "M72",
+      "brand": "UNDERSON",
+      "name": "UNDERSON 26 披肩圍巾 (3色)",
+      "price": "NT$988",
+      "url": "/product/detail.html?product_no=7891",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7891_M72_dark_runway.mp4",
+      "raw_price": 988
+    },
+    {
+      "product_no": 7963,
+      "model_id": "M72",
+      "brand": "UNDERSON",
+      "name": "UNDERSON Lua 舒適垂墜棉質寬褲 (2色)",
+      "price": "NT$1,926",
+      "url": "/product/detail.html?product_no=7963",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7963_M72_dark_runway.mp4?v=1795657380",
+      "raw_price": 1926
     }
   ],
   "banners": [
@@ -5176,7 +5176,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-03T16:15:09+09:00",
+    "synced_at_kst": "2026-12-03T17:00:15+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -5187,16 +5187,16 @@
       7715,
       7714,
       7930,
-      7519,
       7852,
       7969,
       8005,
+      7519,
       7973,
       7950,
       7952,
       7954,
       7918,
-      7899,
+      7908,
       7424,
       7335,
       7341,
