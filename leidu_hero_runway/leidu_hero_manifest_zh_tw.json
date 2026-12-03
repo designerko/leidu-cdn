@@ -87,6 +87,16 @@
       "raw_price": 1136
     },
     {
+      "product_no": 7519,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 親膚內刷毛立體抽繩束口棉褲 (3色)",
+      "price": "NT$1,852",
+      "url": "/product/detail.html?product_no=7519",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7519_M46_dark_runway.mp4",
+      "raw_price": 1852
+    },
+    {
       "product_no": 7852,
       "model_id": "M46",
       "brand": "BRUNCH",
@@ -105,16 +115,6 @@
       "url": "/product/detail.html?product_no=7969",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7969_M25_dark_runway.mp4?v=1795661484",
       "raw_price": 1284
-    },
-    {
-      "product_no": 7519,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 親膚內刷毛立體抽繩束口棉褲 (3色)",
-      "price": "NT$1,852",
-      "url": "/product/detail.html?product_no=7519",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7519_M46_dark_runway.mp4",
-      "raw_price": 1852
     },
     {
       "product_no": 8005,
@@ -5176,7 +5176,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-03T15:27:55+09:00",
+    "synced_at_kst": "2026-12-03T15:33:53+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -5187,9 +5187,9 @@
       7715,
       7930,
       7714,
+      7519,
       7852,
       7969,
-      7519,
       8005,
       7950,
       7952,
