@@ -97,16 +97,6 @@
       "raw_price": 1087
     },
     {
-      "product_no": 7930,
-      "model_id": "M72",
-      "brand": "UNDERSON",
-      "name": "UNDERSON 烏爾斯撞色插肩上衣 (3色)",
-      "price": "NT$1,136",
-      "url": "/product/detail.html?product_no=7930",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7930_M72_dark_runway.mp4?v=1796176044",
-      "raw_price": 1136
-    },
-    {
       "product_no": 8005,
       "model_id": "M31",
       "brand": "BASKET",
@@ -147,6 +137,16 @@
       "raw_price": 1408
     },
     {
+      "product_no": 7950,
+      "model_id": "M68",
+      "brand": "SOAP & WATER",
+      "name": "SOAP & WATER Mob T恤 (1色)",
+      "price": "NT$1,531",
+      "url": "/product/detail.html?product_no=7950",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7950_M68_dark_runway.mp4?v=1795657380",
+      "raw_price": 1531
+    },
+    {
       "product_no": 8007,
       "model_id": "M31",
       "brand": "BASKET",
@@ -157,14 +157,14 @@
       "raw_price": 790
     },
     {
-      "product_no": 7950,
-      "model_id": "M68",
-      "brand": "SOAP & WATER",
-      "name": "SOAP & WATER Mob T恤 (1色)",
-      "price": "NT$1,531",
-      "url": "/product/detail.html?product_no=7950",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7950_M68_dark_runway.mp4?v=1795657380",
-      "raw_price": 1531
+      "product_no": 7930,
+      "model_id": "M72",
+      "brand": "UNDERSON",
+      "name": "UNDERSON 烏爾斯撞色插肩上衣 (3色)",
+      "price": "NT$1,136",
+      "url": "/product/detail.html?product_no=7930",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7930_M72_dark_runway.mp4?v=1796176044",
+      "raw_price": 1136
     },
     {
       "product_no": 7335,
@@ -5406,7 +5406,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-04T13:30:10+09:00",
+    "synced_at_kst": "2026-12-04T13:45:11+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -5419,14 +5419,14 @@
       7852,
       7973,
       7918,
-      7930,
       8005,
       7969,
       7519,
       7952,
+      7950,
       8007,
       7908,
-      7950,
+      7930,
       7424,
       7335,
       7341,
