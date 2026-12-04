@@ -237,14 +237,14 @@
       "raw_price": 988
     },
     {
-      "product_no": 7882,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 莫斯牛仔褲 (1色)",
-      "price": "NT$2,000",
-      "url": "/product/detail.html?product_no=7882",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7882_M46_dark_runway.mp4?v=1796078849",
-      "raw_price": 2000
+      "product_no": 8000,
+      "model_id": "M27",
+      "brand": "ATOFF",
+      "name": "ATOFF Ever 連帽T恤 (2色)",
+      "price": "NT$1,383",
+      "url": "/product/detail.html?product_no=8000",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8000_M27_dark_runway.mp4?v=1796251764",
+      "raw_price": 1383
     }
   ],
   "banners": [
@@ -5406,7 +5406,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-04T08:45:09+09:00",
+    "synced_at_kst": "2026-12-04T09:15:05+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
