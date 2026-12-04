@@ -167,6 +167,16 @@
       "raw_price": 1580
     },
     {
+      "product_no": 7950,
+      "model_id": "M68",
+      "brand": "SOAP & WATER",
+      "name": "SOAP & WATER Mob T恤 (1色)",
+      "price": "NT$1,531",
+      "url": "/product/detail.html?product_no=7950",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7950_M68_dark_runway.mp4?v=1795657380",
+      "raw_price": 1531
+    },
+    {
       "product_no": 7335,
       "model_id": "M27",
       "brand": "ATOFF",
@@ -197,14 +207,14 @@
       "raw_price": 988
     },
     {
-      "product_no": 7950,
-      "model_id": "M68",
-      "brand": "SOAP & WATER",
-      "name": "SOAP & WATER Mob T恤 (1色)",
-      "price": "NT$1,531",
-      "url": "/product/detail.html?product_no=7950",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7950_M68_dark_runway.mp4?v=1795657380",
-      "raw_price": 1531
+      "product_no": 8000,
+      "model_id": "M27",
+      "brand": "ATOFF",
+      "name": "ATOFF Ever 連帽T恤 (2色)",
+      "price": "NT$1,383",
+      "url": "/product/detail.html?product_no=8000",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8000_M27_dark_runway.mp4?v=1796251764",
+      "raw_price": 1383
     },
     {
       "product_no": 7937,
@@ -235,16 +245,6 @@
       "url": "/product/detail.html?product_no=7891",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7891_M72_dark_runway.mp4",
       "raw_price": 988
-    },
-    {
-      "product_no": 8000,
-      "model_id": "M27",
-      "brand": "ATOFF",
-      "name": "ATOFF Ever 連帽T恤 (2色)",
-      "price": "NT$1,383",
-      "url": "/product/detail.html?product_no=8000",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8000_M27_dark_runway.mp4?v=1796251764",
-      "raw_price": 1383
     }
   ],
   "banners": [
@@ -5406,7 +5406,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-04T11:15:10+09:00",
+    "synced_at_kst": "2026-12-04T11:30:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -5426,7 +5426,7 @@
       8007,
       7519,
       7954,
-      7908,
+      7950,
       7424,
       7335,
       7341,
