@@ -87,6 +87,16 @@
       "raw_price": 1803
     },
     {
+      "product_no": 7969,
+      "model_id": "M25",
+      "brand": "LAKE",
+      "name": "LAKE 艾蕾褲款 (4色)",
+      "price": "NT$1,284",
+      "url": "/product/detail.html?product_no=7969",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7969_M25_dark_runway.mp4?v=1795661484",
+      "raw_price": 1284
+    },
+    {
       "product_no": 7918,
       "model_id": "M46",
       "brand": "BRUNCH",
@@ -105,16 +115,6 @@
       "url": "/product/detail.html?product_no=8005",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8005_M31_dark_runway.mp4?v=1796165231",
       "raw_price": 988
-    },
-    {
-      "product_no": 7969,
-      "model_id": "M25",
-      "brand": "LAKE",
-      "name": "LAKE 艾蕾褲款 (4色)",
-      "price": "NT$1,284",
-      "url": "/product/detail.html?product_no=7969",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7969_M25_dark_runway.mp4?v=1795661484",
-      "raw_price": 1284
     },
     {
       "product_no": 7952,
@@ -5406,7 +5406,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-04T14:00:08+09:00",
+    "synced_at_kst": "2026-12-04T14:30:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -5418,9 +5418,9 @@
       7714,
       7852,
       7973,
+      7969,
       7918,
       8005,
-      7969,
       7952,
       7519,
       7950,
@@ -5429,7 +5429,6 @@
       7930,
       7424,
       7335,
-      7341,
       7324,
       7379,
       7381,
@@ -5438,7 +5437,8 @@
       7633,
       7710,
       7842,
-      7288
+      7288,
+      7862
     ],
     "weekly_best30_product_nos": [
       7424,
