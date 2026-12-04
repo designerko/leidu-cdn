@@ -35,7 +35,7 @@
       "name": "어토프 벨 폴라 티셔츠",
       "price": "40,000원",
       "url": "/product/detail.html?product_no=7972",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7972_M27_dark_runway.mp4?v=1796176044",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7972_M27_dark_runway.mp4?v=1796345684473",
       "raw_price": 40000,
       "best30_rank": 3
     },
@@ -321,7 +321,7 @@
       "name": "누즈 제트 벨벳 스커트",
       "price": "60,000원",
       "url": "/product/detail.html?product_no=7997",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7997_M29_dark_runway.mp4?v=1796338185",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7997_M29_dark_runway.mp4?v=1796345684473",
       "raw_price": 60000,
       "best30_rank": 30
     },
@@ -715,7 +715,7 @@
       "name": "어토프 벨 폴라 티셔츠",
       "price": "40,000원",
       "url": "/product/detail.html?product_no=7972",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7972_M27_dark_runway.mp4?v=1796176044",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7972_M27_dark_runway.mp4?v=1796345684473",
       "raw_price": 40000,
       "coordi_partner_nos": [
         7999
@@ -1376,7 +1376,7 @@
       "name": "누즈 제트 벨벳 스커트",
       "price": "60,000원",
       "url": "/product/detail.html?product_no=7997",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7997_M29_dark_runway.mp4?v=1796338185",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7997_M29_dark_runway.mp4?v=1796345684473",
       "raw_price": 60000,
       "coordi_partner_nos": []
     },
@@ -3280,7 +3280,7 @@
       ]
     },
     "7972": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7972_M27_dark_runway.mp4?v=1796176044",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7972_M27_dark_runway.mp4?v=1796345684473",
       "primary_product_no": 7972,
       "primary_name": "어토프 벨 폴라 티셔츠",
       "is_with_item_shared": false,
@@ -5366,7 +5366,7 @@
       "coordi_partners": []
     },
     "7997": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7997_M29_dark_runway.mp4?v=1796338185",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7997_M29_dark_runway.mp4?v=1796345684473",
       "primary_product_no": 7997,
       "primary_name": "누즈 제트 벨벳 스커트",
       "is_with_item_shared": false,
@@ -5496,7 +5496,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-04T07:56:13+09:00",
+    "synced_at_kst": "2026-12-04T09:55:53+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7424,
