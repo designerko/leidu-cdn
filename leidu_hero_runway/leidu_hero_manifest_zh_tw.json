@@ -57,16 +57,6 @@
       "raw_price": 1383
     },
     {
-      "product_no": 7714,
-      "model_id": "M25",
-      "brand": "LAKE",
-      "name": "LAKE Ciao T恤 (10色)",
-      "price": "NT$1,136",
-      "url": "/product/detail.html?product_no=7714",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7714_M25_dark_runway.mp4?v=1795657380",
-      "raw_price": 1136
-    },
-    {
       "product_no": 7715,
       "model_id": "M25",
       "brand": "LAKE",
@@ -75,6 +65,16 @@
       "url": "/product/detail.html?product_no=7715",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7715_M25_dark_runway_v2.mp4",
       "raw_price": 1926
+    },
+    {
+      "product_no": 7714,
+      "model_id": "M25",
+      "brand": "LAKE",
+      "name": "LAKE Ciao T恤 (10色)",
+      "price": "NT$1,136",
+      "url": "/product/detail.html?product_no=7714",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7714_M25_dark_runway.mp4?v=1795657380",
+      "raw_price": 1136
     },
     {
       "product_no": 7852,
@@ -107,6 +107,16 @@
       "raw_price": 1284
     },
     {
+      "product_no": 7918,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 卡夫高領T恤 (3色)",
+      "price": "NT$1,087",
+      "url": "/product/detail.html?product_no=7918",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7918_M46_dark_runway.mp4?v=1795657380",
+      "raw_price": 1087
+    },
+    {
       "product_no": 7952,
       "model_id": "M46",
       "brand": "BRUNCH",
@@ -127,16 +137,6 @@
       "raw_price": 988
     },
     {
-      "product_no": 7918,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 卡夫高領T恤 (3色)",
-      "price": "NT$1,087",
-      "url": "/product/detail.html?product_no=7918",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7918_M46_dark_runway.mp4?v=1795657380",
-      "raw_price": 1087
-    },
-    {
       "product_no": 8007,
       "model_id": "M31",
       "brand": "BASKET",
@@ -155,16 +155,6 @@
       "url": "/product/detail.html?product_no=7519",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7519_M46_dark_runway.mp4",
       "raw_price": 1852
-    },
-    {
-      "product_no": 7954,
-      "model_id": "M68",
-      "brand": "SOAP & WATER",
-      "name": "SOAP & WATER 柯莉褲 (3色)",
-      "price": "NT$1,580",
-      "url": "/product/detail.html?product_no=7954",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7954_M68_dark_runway.mp4?v=1796176493",
-      "raw_price": 1580
     },
     {
       "product_no": 7950,
@@ -215,6 +205,16 @@
       "url": "/product/detail.html?product_no=8000",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8000_M27_dark_runway.mp4?v=1796251764",
       "raw_price": 1383
+    },
+    {
+      "product_no": 7954,
+      "model_id": "M68",
+      "brand": "SOAP & WATER",
+      "name": "SOAP & WATER 柯莉褲 (3色)",
+      "price": "NT$1,580",
+      "url": "/product/detail.html?product_no=7954",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7954_M68_dark_runway.mp4?v=1796176493",
+      "raw_price": 1580
     },
     {
       "product_no": 7937,
@@ -5406,7 +5406,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-04T11:30:09+09:00",
+    "synced_at_kst": "2026-12-04T12:00:08+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -5414,19 +5414,19 @@
       7972,
       7823,
       7912,
-      7714,
       7715,
+      7714,
       7852,
       7930,
       7969,
       7973,
+      7918,
       7952,
       8005,
-      7918,
       8007,
       7519,
-      7954,
       7950,
+      7908,
       7424,
       7335,
       7341,
