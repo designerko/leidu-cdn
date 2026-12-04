@@ -227,16 +227,6 @@
       "raw_price": 1259
     },
     {
-      "product_no": 7891,
-      "model_id": "M72",
-      "brand": "UNDERSON",
-      "name": "UNDERSON 26 披肩圍巾 (3色)",
-      "price": "NT$988",
-      "url": "/product/detail.html?product_no=7891",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7891_M72_dark_runway.mp4",
-      "raw_price": 988
-    },
-    {
       "product_no": 7954,
       "model_id": "M68",
       "brand": "SOAP & WATER",
@@ -245,6 +235,16 @@
       "url": "/product/detail.html?product_no=7954",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7954_M68_dark_runway.mp4?v=1796176493",
       "raw_price": 1580
+    },
+    {
+      "product_no": 7982,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 刷毛半身裙 (3色)",
+      "price": "NT$1,136",
+      "url": "/product/detail.html?product_no=7982",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7982_M46_dark_runway.mp4?v=1796078849",
+      "raw_price": 1136
     }
   ],
   "banners": [
@@ -5406,7 +5406,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-04T16:15:09+09:00",
+    "synced_at_kst": "2026-12-04T17:00:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
