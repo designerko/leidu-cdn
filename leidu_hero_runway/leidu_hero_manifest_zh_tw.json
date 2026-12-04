@@ -107,6 +107,16 @@
       "raw_price": 1087
     },
     {
+      "product_no": 7950,
+      "model_id": "M68",
+      "brand": "SOAP & WATER",
+      "name": "SOAP & WATER Mob T恤 (1色)",
+      "price": "NT$1,531",
+      "url": "/product/detail.html?product_no=7950",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7950_M68_dark_runway.mp4?v=1795657380",
+      "raw_price": 1531
+    },
+    {
       "product_no": 8007,
       "model_id": "M31",
       "brand": "BASKET",
@@ -145,16 +155,6 @@
       "url": "/product/detail.html?product_no=7519",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7519_M46_dark_runway.mp4",
       "raw_price": 1852
-    },
-    {
-      "product_no": 7950,
-      "model_id": "M68",
-      "brand": "SOAP & WATER",
-      "name": "SOAP & WATER Mob T恤 (1色)",
-      "price": "NT$1,531",
-      "url": "/product/detail.html?product_no=7950",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7950_M68_dark_runway.mp4?v=1795657380",
-      "raw_price": 1531
     },
     {
       "product_no": 7930,
@@ -5406,7 +5406,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-04T16:00:09+09:00",
+    "synced_at_kst": "2026-12-04T16:15:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -5420,11 +5420,11 @@
       7973,
       7969,
       7918,
+      7950,
       8007,
       7952,
       8005,
       7519,
-      7950,
       7908,
       7930,
       7424,
