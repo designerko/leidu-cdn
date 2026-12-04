@@ -33,7 +33,7 @@
       "name": "ATOFF Bell 親膚柔暖高領打底上衣 (2色)",
       "price": "NT$988",
       "url": "/product/detail.html?product_no=7972",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7972_M27_dark_runway.mp4?v=1796176044",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7972_M27_dark_runway.mp4?v=1796345684473",
       "raw_price": 988
     },
     {
@@ -625,7 +625,7 @@
       "name": "ATOFF Bell 親膚柔暖高領打底上衣 (2色)",
       "price": "NT$988",
       "url": "/product/detail.html?product_no=7972",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7972_M27_dark_runway.mp4?v=1796176044",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7972_M27_dark_runway.mp4?v=1796345684473",
       "raw_price": 988,
       "coordi_partner_nos": [
         7999
@@ -1286,7 +1286,7 @@
       "name": "NUESE 傑特絲絨裙 (1色)",
       "price": "NT$1,482",
       "url": "/product/detail.html?product_no=7997",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7997_M29_dark_runway.mp4?v=1796338185",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7997_M29_dark_runway.mp4?v=1796345684473",
       "raw_price": 1482,
       "coordi_partner_nos": []
     },
@@ -4884,7 +4884,7 @@
       ]
     },
     "7972": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7972_M27_dark_runway.mp4?v=1796176044",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7972_M27_dark_runway.mp4?v=1796345684473",
       "primary_product_no": 7972,
       "primary_name": "ATOFF Bell 親膚柔暖高領打底上衣 (2色)",
       "is_with_item_shared": false,
@@ -5155,7 +5155,7 @@
       "coordi_partners": []
     },
     "7997": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7997_M29_dark_runway.mp4?v=1796338185",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7997_M29_dark_runway.mp4?v=1796345684473",
       "primary_product_no": 7997,
       "primary_name": "NUESE 傑特絲絨裙 (1色)",
       "is_with_item_shared": false,
@@ -5406,7 +5406,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-04T09:15:05+09:00",
+    "synced_at_kst": "2026-12-04T09:55:53+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
