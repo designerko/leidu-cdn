@@ -187,6 +187,16 @@
       "raw_price": 1778
     },
     {
+      "product_no": 7432,
+      "model_id": "M68",
+      "brand": "SOAP & WATER",
+      "name": "SOAP & WATER Cherry 立體剪裁休閒長褲 (單色)",
+      "price": "NT$2,173",
+      "url": "/product/detail.html?product_no=7432",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7432_M68_dark_runway.mp4",
+      "raw_price": 2173
+    },
+    {
       "product_no": 7974,
       "model_id": "M27",
       "brand": "ATOFF",
@@ -215,16 +225,6 @@
       "url": "/product/detail.html?product_no=8000",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8000_M27_dark_runway.mp4?v=1796251764",
       "raw_price": 1383
-    },
-    {
-      "product_no": 7954,
-      "model_id": "M68",
-      "brand": "SOAP & WATER",
-      "name": "SOAP & WATER 柯莉褲 (3色)",
-      "price": "NT$1,580",
-      "url": "/product/detail.html?product_no=7954",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7954_M68_dark_runway.mp4?v=1796176493",
-      "raw_price": 1580
     },
     {
       "product_no": 7519,
@@ -5406,7 +5406,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-05T15:30:09+09:00",
+    "synced_at_kst": "2026-12-05T16:30:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -5436,9 +5436,9 @@
       7660,
       7633,
       7710,
-      7842,
       7288,
-      7862
+      7862,
+      7432
     ],
     "weekly_best30_product_nos": [
       7424,
