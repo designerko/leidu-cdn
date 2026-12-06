@@ -18,6 +18,17 @@
       "best30_rank": 1
     },
     {
+      "product_no": 7795,
+      "model_id": "M25",
+      "brand": "LAKE",
+      "name": "레이크 보틀 팬츠",
+      "price": "76,000원",
+      "url": "/product/detail.html?product_no=7795",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7795_M25_dark_runway.mp4?v=1796596800107",
+      "raw_price": 76000,
+      "best30_rank": 2
+    },
+    {
       "product_no": 7918,
       "model_id": "M46",
       "brand": "BRUNCH",
@@ -27,17 +38,6 @@
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7918_M46_dark_runway.mp4?v=1795657380",
       "raw_price": 44000,
       "best30_rank": 3
-    },
-    {
-      "product_no": 7823,
-      "model_id": "M25",
-      "brand": "LAKE",
-      "name": "레이크 메타 팬츠",
-      "price": "54,000원",
-      "url": "/product/detail.html?product_no=7823",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7823_M25_dark_runway.mp4",
-      "raw_price": 54000,
-      "best30_rank": 4
     },
     {
       "product_no": 8000,
@@ -51,6 +51,39 @@
       "best30_rank": 6
     },
     {
+      "product_no": 8015,
+      "model_id": "M72",
+      "brand": "UNDERSON",
+      "name": "언더슨 포그 딥 브이넥",
+      "price": "41,000원",
+      "url": "/product/detail.html?product_no=8015",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8015_M72_dark_runway.mp4?v=1796596800107",
+      "raw_price": 41000,
+      "best30_rank": 5
+    },
+    {
+      "product_no": 7823,
+      "model_id": "M25",
+      "brand": "LAKE",
+      "name": "레이크 메타 팬츠",
+      "price": "54,000원",
+      "url": "/product/detail.html?product_no=7823",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7823_M25_dark_runway.mp4",
+      "raw_price": 54000,
+      "best30_rank": 4
+    },
+    {
+      "product_no": 7994,
+      "model_id": "M29",
+      "brand": "NUESE",
+      "name": "누즈 시리 후리스 팬츠",
+      "price": "142,000원",
+      "url": "/product/detail.html?product_no=7994",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7994_M29_dark_runway.mp4?v=1796596800107",
+      "raw_price": 142000,
+      "best30_rank": 7
+    },
+    {
       "product_no": 7912,
       "model_id": "M31",
       "brand": "BASKET",
@@ -62,6 +95,17 @@
       "best30_rank": 8
     },
     {
+      "product_no": 8019,
+      "model_id": "M68",
+      "brand": "SOAP & WATER",
+      "name": "솝앤워터 9부 팬츠",
+      "price": "94,000원",
+      "url": "/product/detail.html?product_no=8019",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8019_M68_dark_runway.mp4?v=1796596800107",
+      "raw_price": 94000,
+      "best30_rank": 9
+    },
+    {
       "product_no": 7982,
       "model_id": "M46",
       "brand": "BRUNCH",
@@ -71,17 +115,6 @@
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7982_M46_dark_runway.mp4?v=1796078849",
       "raw_price": 46000,
       "best30_rank": 14
-    },
-    {
-      "product_no": 7969,
-      "model_id": "M25",
-      "brand": "LAKE",
-      "name": "레이크 알레 팬츠",
-      "price": "52,000원",
-      "url": "/product/detail.html?product_no=7969",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7969_M25_dark_runway.mp4?v=1795661484",
-      "raw_price": 52000,
-      "best30_rank": 16
     },
     {
       "product_no": 7972,
@@ -106,37 +139,37 @@
       "best30_rank": 10
     },
     {
-      "product_no": 7958,
+      "product_no": 7992,
+      "model_id": "M68",
+      "brand": "SOAP & WATER",
+      "name": "솝앤워터 플리스 스커트",
+      "price": "112,000원",
+      "url": "/product/detail.html?product_no=7992",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7992_M68_dark_runway.mp4?v=1796596800107",
+      "raw_price": 112000,
+      "best30_rank": 12
+    },
+    {
+      "product_no": 7969,
+      "model_id": "M25",
+      "brand": "LAKE",
+      "name": "레이크 알레 팬츠",
+      "price": "52,000원",
+      "url": "/product/detail.html?product_no=7969",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7969_M25_dark_runway.mp4?v=1795661484",
+      "raw_price": 52000,
+      "best30_rank": 16
+    },
+    {
+      "product_no": 7959,
       "model_id": "M72",
       "brand": "UNDERSON",
-      "name": "언더슨 로프트 앙고라 니트",
-      "price": "78,000원",
-      "url": "/product/detail.html?product_no=7958",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7958_M72_dark_runway.mp4?v=1795787376",
-      "raw_price": 78000,
-      "best30_rank": 18
-    },
-    {
-      "product_no": 7920,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "브런치 시엔 울 집업",
-      "price": "126,000원",
-      "url": "/product/브런치-시엔-울-집업-3colors/7920/category/52/display/1/",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7920_M46_dark_runway.mp4",
-      "raw_price": 126000,
-      "best30_rank": 21
-    },
-    {
-      "product_no": 7937,
-      "model_id": "M27",
-      "brand": "ATOFF",
-      "name": "어토프 코티지 티셔츠",
-      "price": "51,000원",
-      "url": "/product/detail.html?product_no=7937",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7937_M27_dark_runway.mp4",
-      "raw_price": 51000,
-      "best30_rank": 20
+      "name": "언더슨 에어메리 폴라",
+      "price": "40,000원",
+      "url": "/product/detail.html?product_no=7959",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7959_M72_dark_runway.mp4?v=1796596800107",
+      "raw_price": 40000,
+      "best30_rank": 17
     },
     {
       "product_no": 8007,
@@ -150,26 +183,48 @@
       "best30_rank": 11
     },
     {
-      "product_no": 7928,
-      "model_id": "M72",
-      "brand": "UNDERSON",
-      "name": "언더슨 방울 후드 니트",
-      "price": "156,000원",
-      "url": "/product/언더슨-방울-후드-니트-2colors/7928/category/45/display/1/",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7928_M72_dark_runway.mp4",
-      "raw_price": 156000,
-      "best30_rank": 25
+      "product_no": 7937,
+      "model_id": "M27",
+      "brand": "ATOFF",
+      "name": "어토프 코티지 티셔츠",
+      "price": "51,000원",
+      "url": "/product/detail.html?product_no=7937",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7937_M27_dark_runway.mp4",
+      "raw_price": 51000,
+      "best30_rank": 20
     },
     {
-      "product_no": 7881,
+      "product_no": 7920,
       "model_id": "M46",
       "brand": "BRUNCH",
-      "name": "브런치 시몬 팬츠",
-      "price": "67,000원",
-      "url": "/product/detail.html?product_no=7881",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7881_M46_dark_runway.mp4?v=1796532000136",
-      "raw_price": 67000,
-      "best30_rank": 26
+      "name": "브런치 시엔 울 집업",
+      "price": "126,000원",
+      "url": "/product/브런치-시엔-울-집업-3colors/7920/category/52/display/1/",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7920_M46_dark_runway.mp4",
+      "raw_price": 126000,
+      "best30_rank": 21
+    },
+    {
+      "product_no": 7958,
+      "model_id": "M72",
+      "brand": "UNDERSON",
+      "name": "언더슨 로프트 앙고라 니트",
+      "price": "78,000원",
+      "url": "/product/detail.html?product_no=7958",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7958_M72_dark_runway.mp4?v=1795787376",
+      "raw_price": 78000,
+      "best30_rank": 18
+    },
+    {
+      "product_no": 7942,
+      "model_id": "M31",
+      "brand": "BASKET",
+      "name": "바스켓 프랩 롱 스커트",
+      "price": "48,000원",
+      "url": "/product/detail.html?product_no=7942",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7942_M31_dark_runway.mp4",
+      "raw_price": 48000,
+      "best30_rank": 19
     },
     {
       "product_no": 7870,
@@ -183,14 +238,36 @@
       "best30_rank": 22
     },
     {
-      "product_no": 7942,
+      "product_no": 7881,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "브런치 시몬 팬츠",
+      "price": "67,000원",
+      "url": "/product/detail.html?product_no=7881",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7881_M46_dark_runway.mp4?v=1796532000136",
+      "raw_price": 67000,
+      "best30_rank": 26
+    },
+    {
+      "product_no": 7887,
+      "model_id": "M72",
+      "brand": "UNDERSON",
+      "name": "언더슨 로프 모크넥",
+      "price": "43,000원",
+      "url": "/product/detail.html?product_no=7887",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7887_M72_dark_runway.mp4?v=1796596800107",
+      "raw_price": 43000,
+      "best30_rank": 24
+    },
+    {
+      "product_no": 7941,
       "model_id": "M31",
       "brand": "BASKET",
-      "name": "바스켓 프랩 롱 스커트",
-      "price": "48,000원",
-      "url": "/product/detail.html?product_no=7942",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7942_M31_dark_runway.mp4",
-      "raw_price": 48000,
+      "name": "바스켓 올데이 퍼 자켓",
+      "price": "270,000원",
+      "url": "/product/detail.html?product_no=7941",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7941_M31_dark_runway.mp4",
+      "raw_price": 270000,
       "best30_rank": 19
     },
     {
@@ -216,26 +293,26 @@
       "best30_rank": 28
     },
     {
-      "product_no": 7941,
-      "model_id": "M31",
-      "brand": "BASKET",
-      "name": "바스켓 올데이 퍼 자켓",
-      "price": "270,000원",
-      "url": "/product/detail.html?product_no=7941",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7941_M31_dark_runway.mp4",
-      "raw_price": 270000,
-      "best30_rank": 19
+      "product_no": 7928,
+      "model_id": "M72",
+      "brand": "UNDERSON",
+      "name": "언더슨 방울 후드 니트",
+      "price": "156,000원",
+      "url": "/product/언더슨-방울-후드-니트-2colors/7928/category/45/display/1/",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7928_M72_dark_runway.mp4",
+      "raw_price": 156000,
+      "best30_rank": 25
     },
     {
-      "product_no": 7852,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "브런치 로우 골덴 팬츠",
-      "price": "73,000원",
-      "url": "/product/detail.html?product_no=7852",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7852_M46_dark_runway.mp4?v=1795783261",
-      "raw_price": 73000,
-      "best30_rank": 29
+      "product_no": 7872,
+      "model_id": "M31",
+      "brand": "BASKET",
+      "name": "바스켓 모모 비니",
+      "price": "22,000원",
+      "url": "/product/detail.html?product_no=7872",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7872_M31_dark_runway.mp4?v=1796176044",
+      "raw_price": 22000,
+      "best30_rank": 27
     },
     {
       "product_no": 7842,
@@ -249,15 +326,15 @@
       "best30_rank": 30
     },
     {
-      "product_no": 7872,
-      "model_id": "M31",
-      "brand": "BASKET",
-      "name": "바스켓 모모 비니",
-      "price": "22,000원",
-      "url": "/product/detail.html?product_no=7872",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7872_M31_dark_runway.mp4?v=1796176044",
-      "raw_price": 22000,
-      "best30_rank": 27
+      "product_no": 7852,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "브런치 로우 골덴 팬츠",
+      "price": "73,000원",
+      "url": "/product/detail.html?product_no=7852",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7852_M46_dark_runway.mp4?v=1795783261",
+      "raw_price": 73000,
+      "best30_rank": 29
     }
   ],
   "banners": [
@@ -1487,6 +1564,92 @@
       "raw_price": 59000,
       "coordi_partner_nos": [
         7797
+      ]
+    },
+    {
+      "product_no": 7795,
+      "model_id": "M25",
+      "brand": "LAKE",
+      "name": "레이크 보틀 팬츠",
+      "price": "76,000원",
+      "url": "/product/detail.html?product_no=7795",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7795_M25_dark_runway.mp4?v=1796596800107",
+      "raw_price": 76000,
+      "coordi_partner_nos": []
+    },
+    {
+      "product_no": 8015,
+      "model_id": "M72",
+      "brand": "UNDERSON",
+      "name": "언더슨 포그 딥 브이넥",
+      "price": "41,000원",
+      "url": "/product/detail.html?product_no=8015",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8015_M72_dark_runway.mp4?v=1796596800107",
+      "raw_price": 41000,
+      "coordi_partner_nos": []
+    },
+    {
+      "product_no": 7994,
+      "model_id": "M29",
+      "brand": "NUESE",
+      "name": "누즈 시리 후리스 팬츠",
+      "price": "142,000원",
+      "url": "/product/detail.html?product_no=7994",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7994_M29_dark_runway.mp4?v=1796596800107",
+      "raw_price": 142000,
+      "coordi_partner_nos": [
+        7995,
+        7998
+      ]
+    },
+    {
+      "product_no": 8019,
+      "model_id": "M68",
+      "brand": "SOAP & WATER",
+      "name": "솝앤워터 9부 팬츠",
+      "price": "94,000원",
+      "url": "/product/detail.html?product_no=8019",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8019_M68_dark_runway.mp4?v=1796596800107",
+      "raw_price": 94000,
+      "coordi_partner_nos": [
+        8018
+      ]
+    },
+    {
+      "product_no": 7992,
+      "model_id": "M68",
+      "brand": "SOAP & WATER",
+      "name": "솝앤워터 플리스 스커트",
+      "price": "112,000원",
+      "url": "/product/detail.html?product_no=7992",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7992_M68_dark_runway.mp4?v=1796596800107",
+      "raw_price": 112000,
+      "coordi_partner_nos": [
+        7990
+      ]
+    },
+    {
+      "product_no": 7959,
+      "model_id": "M72",
+      "brand": "UNDERSON",
+      "name": "언더슨 에어메리 폴라",
+      "price": "40,000원",
+      "url": "/product/detail.html?product_no=7959",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7959_M72_dark_runway.mp4?v=1796596800107",
+      "raw_price": 40000,
+      "coordi_partner_nos": []
+    },
+    {
+      "product_no": 7887,
+      "model_id": "M72",
+      "brand": "UNDERSON",
+      "name": "언더슨 로프 모크넥",
+      "price": "43,000원",
+      "url": "/product/detail.html?product_no=7887",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7887_M72_dark_runway.mp4?v=1796596800107",
+      "raw_price": 43000,
+      "coordi_partner_nos": [
+        7926
       ]
     }
   ],
@@ -5689,10 +5852,227 @@
           "url": "/product/detail.html?product_no=7696"
         }
       ]
+    },
+    "7795": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7795_M25_dark_runway.mp4?v=1796596800107",
+      "primary_product_no": 7795,
+      "primary_name": "레이크 보틀 팬츠",
+      "is_with_item_shared": false,
+      "brand": "LAKE",
+      "model_id": "M25",
+      "coordi_partners": []
+    },
+    "8015": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8015_M72_dark_runway.mp4?v=1796596800107",
+      "primary_product_no": 8015,
+      "primary_name": "언더슨 포그 딥 브이넥",
+      "is_with_item_shared": false,
+      "brand": "UNDERSON",
+      "model_id": "M72",
+      "coordi_partners": []
+    },
+    "7994": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7994_M29_dark_runway.mp4?v=1796596800107",
+      "primary_product_no": 7994,
+      "primary_name": "누즈 시리 후리스 팬츠",
+      "is_with_item_shared": false,
+      "brand": "NUESE",
+      "model_id": "M29",
+      "coordi_partners": [
+        {
+          "product_no": 7995,
+          "name": "누즈 아델라 세트",
+          "role_label": "OUTER",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261130/8f453e9faccb54c7beab6993c3bcf0ce.jpg",
+          "raw_price": 64000,
+          "member_price": 56320,
+          "member_group_dc": "T",
+          "discount_rate": 12,
+          "url": "/product/detail.html?product_no=7995"
+        },
+        {
+          "product_no": 7998,
+          "name": "누즈 웬즈 티셔츠",
+          "role_label": "INNER · TOP",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261130/c5fea096388cd06861d5397135b748a7.jpg",
+          "raw_price": 60000,
+          "member_price": 52800,
+          "member_group_dc": "T",
+          "discount_rate": 12,
+          "url": "/product/detail.html?product_no=7998"
+        }
+      ]
+    },
+    "7998": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7994_M29_dark_runway.mp4?v=1796596800107",
+      "primary_product_no": 7994,
+      "primary_name": "누즈 시리 후리스 팬츠",
+      "is_with_item_shared": true,
+      "brand": "NUESE",
+      "model_id": "M29",
+      "coordi_partners": [
+        {
+          "product_no": 7995,
+          "name": "누즈 아델라 세트",
+          "role_label": "OUTER",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261130/8f453e9faccb54c7beab6993c3bcf0ce.jpg",
+          "raw_price": 64000,
+          "member_price": 56320,
+          "member_group_dc": "T",
+          "discount_rate": 12,
+          "url": "/product/detail.html?product_no=7995"
+        },
+        {
+          "product_no": 7994,
+          "name": "누즈 시리 후리스 팬츠 (후리스안감)",
+          "role_label": "BOTTOM",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261130/b2c642e7669a450ef98314ba703dc8f2.jpg",
+          "raw_price": 142000,
+          "member_price": 124960,
+          "member_group_dc": "T",
+          "discount_rate": 12,
+          "url": "/product/detail.html?product_no=7994"
+        }
+      ]
+    },
+    "8019": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8019_M68_dark_runway.mp4?v=1796596800107",
+      "primary_product_no": 8019,
+      "primary_name": "솝앤워터 9부 팬츠",
+      "is_with_item_shared": false,
+      "brand": "SOAP & WATER",
+      "model_id": "M68",
+      "coordi_partners": [
+        {
+          "product_no": 8018,
+          "name": "솝앤워터 나타 슬리브리스",
+          "role_label": "INNER · TOP",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261206/b26565d5159c534e90f2785ba0442db9.jpg",
+          "raw_price": 72000,
+          "member_price": 63360,
+          "member_group_dc": "T",
+          "discount_rate": 12,
+          "url": "/product/detail.html?product_no=8018"
+        }
+      ]
+    },
+    "8018": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8019_M68_dark_runway.mp4?v=1796596800107",
+      "primary_product_no": 8019,
+      "primary_name": "솝앤워터 9부 팬츠",
+      "is_with_item_shared": true,
+      "brand": "SOAP & WATER",
+      "model_id": "M68",
+      "coordi_partners": [
+        {
+          "product_no": 8019,
+          "name": "솝앤워터 9부 팬츠",
+          "role_label": "BOTTOM",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261206/fac616b07d1739e5a1c347ef8f6bb1d4.jpg",
+          "raw_price": 94000,
+          "member_price": 82720,
+          "member_group_dc": "T",
+          "discount_rate": 12,
+          "url": "/product/detail.html?product_no=8019"
+        }
+      ]
+    },
+    "7992": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7992_M68_dark_runway.mp4?v=1796596800107",
+      "primary_product_no": 7992,
+      "primary_name": "솝앤워터 플리스 스커트",
+      "is_with_item_shared": false,
+      "brand": "SOAP & WATER",
+      "model_id": "M68",
+      "coordi_partners": [
+        {
+          "product_no": 7990,
+          "name": "솝앤워터 플리스 점퍼",
+          "role_label": "OUTER",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261129/a6fb7deae900666c66c218dc33870d61.jpg",
+          "raw_price": 96000,
+          "member_price": 84480,
+          "member_group_dc": "T",
+          "discount_rate": 12,
+          "url": "/product/detail.html?product_no=7990"
+        }
+      ]
+    },
+    "7990": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7992_M68_dark_runway.mp4?v=1796596800107",
+      "primary_product_no": 7992,
+      "primary_name": "솝앤워터 플리스 스커트",
+      "is_with_item_shared": true,
+      "brand": "SOAP & WATER",
+      "model_id": "M68",
+      "coordi_partners": [
+        {
+          "product_no": 7992,
+          "name": "솝앤워터 플리스 스커트",
+          "role_label": "BOTTOM",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261130/1219488843a8bb7f067cd17d2b1deee0.jpg",
+          "raw_price": 112000,
+          "member_price": 98560,
+          "member_group_dc": "T",
+          "discount_rate": 12,
+          "url": "/product/detail.html?product_no=7992"
+        }
+      ]
+    },
+    "7959": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7959_M72_dark_runway.mp4?v=1796596800107",
+      "primary_product_no": 7959,
+      "primary_name": "언더슨 에어메리 폴라",
+      "is_with_item_shared": false,
+      "brand": "UNDERSON",
+      "model_id": "M72",
+      "coordi_partners": []
+    },
+    "7887": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7887_M72_dark_runway.mp4?v=1796596800107",
+      "primary_product_no": 7887,
+      "primary_name": "언더슨 로프 모크넥",
+      "is_with_item_shared": false,
+      "brand": "UNDERSON",
+      "model_id": "M72",
+      "coordi_partners": [
+        {
+          "product_no": 7926,
+          "name": "언더슨 로프 바라클라바",
+          "role_label": "ACC",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261113/1bfcd22ec29773ba3d450f603c5fc891.jpg",
+          "raw_price": 49000,
+          "member_price": 43120,
+          "member_group_dc": "T",
+          "discount_rate": 12,
+          "url": "/product/detail.html?product_no=7926"
+        }
+      ]
+    },
+    "7926": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7887_M72_dark_runway.mp4?v=1796596800107",
+      "primary_product_no": 7887,
+      "primary_name": "언더슨 로프 모크넥",
+      "is_with_item_shared": true,
+      "brand": "UNDERSON",
+      "model_id": "M72",
+      "coordi_partners": [
+        {
+          "product_no": 7887,
+          "name": "언더슨 로프 모크넥",
+          "role_label": "INNER · TOP",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261106/e3461709e69c699a025bb2b47e30db52.jpg",
+          "raw_price": 43000,
+          "member_price": 37840,
+          "member_group_dc": "T",
+          "discount_rate": 12,
+          "url": "/product/detail.html?product_no=7887"
+        }
+      ]
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-07T06:45:07+09:00",
+    "synced_at_kst": "2026-12-07T07:58:46+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
@@ -5758,11 +6138,11 @@
       7958,
       7936
     ],
-    "best30_matched_video_count": 23,
+    "best30_matched_video_count": 30,
     "guard_padded_count": 0,
-    "main_items_count": 23,
-    "archive_items_count": 95,
-    "pdp_videos_total_count": 173,
+    "main_items_count": 30,
+    "archive_items_count": 102,
+    "pdp_videos_total_count": 184,
     "pdp_primary_nos": [
       7036,
       7335,
@@ -5785,6 +6165,7 @@
       7778,
       7783,
       7788,
+      7795,
       7798,
       7799,
       7800,
@@ -5806,6 +6187,7 @@
       7881,
       7882,
       7886,
+      7887,
       7891,
       7893,
       7896,
@@ -5832,6 +6214,7 @@
       7954,
       7957,
       7958,
+      7959,
       7962,
       7963,
       7964,
@@ -5850,6 +6233,8 @@
       7986,
       7987,
       7989,
+      7992,
+      7994,
       7995,
       7997,
       8000,
@@ -5858,7 +6243,9 @@
       8005,
       8007,
       8009,
-      8014
+      8014,
+      8015,
+      8019
     ],
     "pdp_with_item_shared_nos": [
       7115,
@@ -5921,6 +6308,7 @@
       7913,
       7914,
       7925,
+      7926,
       7931,
       7940,
       7943,
@@ -5935,10 +6323,13 @@
       7973,
       7980,
       7983,
+      7990,
+      7998,
       7999,
       8001,
       8004,
-      8008
+      8008,
+      8018
     ]
   },
   "clip_timeline_ms": 8800,
