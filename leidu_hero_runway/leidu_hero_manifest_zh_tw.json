@@ -1475,6 +1475,92 @@
       "coordi_partner_nos": [
         7797
       ]
+    },
+    {
+      "product_no": 7795,
+      "model_id": "M25",
+      "brand": "LAKE",
+      "name": "LAKE 瓶型褲 (4色)",
+      "price": "NT$1,877",
+      "url": "/product/detail.html?product_no=7795",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7795_M25_dark_runway.mp4?v=1796596800107",
+      "raw_price": 1877,
+      "coordi_partner_nos": []
+    },
+    {
+      "product_no": 8015,
+      "model_id": "M72",
+      "brand": "UNDERSON",
+      "name": "UNDERSON 迷霧深V領上衣 (2色)",
+      "price": "NT$1,012",
+      "url": "/product/detail.html?product_no=8015",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8015_M72_dark_runway.mp4?v=1796596800107",
+      "raw_price": 1012,
+      "coordi_partner_nos": []
+    },
+    {
+      "product_no": 7994,
+      "model_id": "M29",
+      "brand": "NUESE",
+      "name": "NUESE 希莉刷毛褲（刷毛內裡）（2色）",
+      "price": "NT$3,507",
+      "url": "/product/detail.html?product_no=7994",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7994_M29_dark_runway.mp4?v=1796596800107",
+      "raw_price": 3507,
+      "coordi_partner_nos": [
+        7995,
+        7998
+      ]
+    },
+    {
+      "product_no": 8019,
+      "model_id": "M68",
+      "brand": "SOAP & WATER",
+      "name": "SOAP & WATER 九分褲 (1色)",
+      "price": "NT$2,321",
+      "url": "/product/detail.html?product_no=8019",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8019_M68_dark_runway.mp4?v=1796596800107",
+      "raw_price": 2321,
+      "coordi_partner_nos": [
+        8018
+      ]
+    },
+    {
+      "product_no": 7992,
+      "model_id": "M68",
+      "brand": "SOAP & WATER",
+      "name": "SOAP & WATER 刷毛裙 (1色)",
+      "price": "NT$2,766",
+      "url": "/product/detail.html?product_no=7992",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7992_M68_dark_runway.mp4?v=1796596800107",
+      "raw_price": 2766,
+      "coordi_partner_nos": [
+        7990
+      ]
+    },
+    {
+      "product_no": 7959,
+      "model_id": "M72",
+      "brand": "UNDERSON",
+      "name": "UNDERSON Air Mary 親膚柔暖高領針織衫 (5色)",
+      "price": "NT$988",
+      "url": "/product/detail.html?product_no=7959",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7959_M72_dark_runway.mp4?v=1796596800107",
+      "raw_price": 988,
+      "coordi_partner_nos": []
+    },
+    {
+      "product_no": 7887,
+      "model_id": "M72",
+      "brand": "UNDERSON",
+      "name": "UNDERSON Rove 親膚柔暖半高領針織衫 (2色)",
+      "price": "NT$1,062",
+      "url": "/product/detail.html?product_no=7887",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7887_M72_dark_runway.mp4?v=1796596800107",
+      "raw_price": 1062,
+      "coordi_partner_nos": [
+        7926
+      ]
     }
   ],
   "pdp_videos": {
@@ -2671,6 +2757,15 @@
         }
       ]
     },
+    "7795": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7795_M25_dark_runway.mp4?v=1796596800107",
+      "primary_product_no": 7795,
+      "primary_name": "LAKE 瓶型褲 (4色)",
+      "is_with_item_shared": false,
+      "brand": "LAKE",
+      "model_id": "M25",
+      "coordi_partners": []
+    },
     "7796": {
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7798_M27_dark_runway.mp4",
       "primary_product_no": 7798,
@@ -3848,6 +3943,27 @@
       "model_id": "M72",
       "coordi_partners": []
     },
+    "7887": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7887_M72_dark_runway.mp4?v=1796596800107",
+      "primary_product_no": 7887,
+      "primary_name": "UNDERSON Rove 親膚柔暖半高領針織衫 (2色)",
+      "is_with_item_shared": false,
+      "brand": "UNDERSON",
+      "model_id": "M72",
+      "coordi_partners": [
+        {
+          "product_no": 7926,
+          "name": "UNDERSON Rove 親膚柔暖保暖針織連帽圍脖 (3色)",
+          "role_label": "ACC",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261113/1bfcd22ec29773ba3d450f603c5fc891.jpg",
+          "raw_price": 1210,
+          "member_price": 1150,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7926"
+        }
+      ]
+    },
     "7889": {
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7852_M46_dark_runway.mp4?v=1795783261",
       "primary_product_no": 7852,
@@ -4406,6 +4522,27 @@
         }
       ]
     },
+    "7926": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7887_M72_dark_runway.mp4?v=1796596800107",
+      "primary_product_no": 7887,
+      "primary_name": "UNDERSON Rove 親膚柔暖半高領針織衫 (2色)",
+      "is_with_item_shared": true,
+      "brand": "UNDERSON",
+      "model_id": "M72",
+      "coordi_partners": [
+        {
+          "product_no": 7887,
+          "name": "UNDERSON Rove 親膚柔暖半高領針織衫 (2色)",
+          "role_label": "INNER · TOP",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261106/e3461709e69c699a025bb2b47e30db52.jpg",
+          "raw_price": 1062,
+          "member_price": 1009,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7887"
+        }
+      ]
+    },
     "7928": {
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7928_M72_dark_runway.mp4",
       "primary_product_no": 7928,
@@ -4943,6 +5080,15 @@
         }
       ]
     },
+    "7959": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7959_M72_dark_runway.mp4?v=1796596800107",
+      "primary_product_no": 7959,
+      "primary_name": "UNDERSON Air Mary 親膚柔暖高領針織衫 (5色)",
+      "is_with_item_shared": false,
+      "brand": "UNDERSON",
+      "model_id": "M72",
+      "coordi_partners": []
+    },
     "7960": {
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7963_M72_dark_runway.mp4?v=1795657380",
       "primary_product_no": 7963,
@@ -5409,6 +5555,80 @@
       "model_id": "M25",
       "coordi_partners": []
     },
+    "7990": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7992_M68_dark_runway.mp4?v=1796596800107",
+      "primary_product_no": 7992,
+      "primary_name": "SOAP & WATER 刷毛裙 (1色)",
+      "is_with_item_shared": true,
+      "brand": "SOAP & WATER",
+      "model_id": "M68",
+      "coordi_partners": [
+        {
+          "product_no": 7992,
+          "name": "SOAP & WATER 刷毛裙 (1色)",
+          "role_label": "BOTTOM",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261130/1219488843a8bb7f067cd17d2b1deee0.jpg",
+          "raw_price": 2766,
+          "member_price": 2628,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7992"
+        }
+      ]
+    },
+    "7992": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7992_M68_dark_runway.mp4?v=1796596800107",
+      "primary_product_no": 7992,
+      "primary_name": "SOAP & WATER 刷毛裙 (1色)",
+      "is_with_item_shared": false,
+      "brand": "SOAP & WATER",
+      "model_id": "M68",
+      "coordi_partners": [
+        {
+          "product_no": 7990,
+          "name": "SOAP & WATER 刷毛外套 (1色)",
+          "role_label": "OUTER",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261129/a6fb7deae900666c66c218dc33870d61.jpg",
+          "raw_price": 2371,
+          "member_price": 2253,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7990"
+        }
+      ]
+    },
+    "7994": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7994_M29_dark_runway.mp4?v=1796596800107",
+      "primary_product_no": 7994,
+      "primary_name": "NUESE 希莉刷毛褲（刷毛內裡）（2色）",
+      "is_with_item_shared": false,
+      "brand": "NUESE",
+      "model_id": "M29",
+      "coordi_partners": [
+        {
+          "product_no": 7995,
+          "name": "NUESE 阿黛拉套裝 (4色)",
+          "role_label": "OUTER",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261130/8f453e9faccb54c7beab6993c3bcf0ce.jpg",
+          "raw_price": 1580,
+          "member_price": 1501,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7995"
+        },
+        {
+          "product_no": 7998,
+          "name": "NUESE 溫茲 T恤 (2色)",
+          "role_label": "INNER · TOP",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261130/c5fea096388cd06861d5397135b748a7.jpg",
+          "raw_price": 1482,
+          "member_price": 1408,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7998"
+        }
+      ]
+    },
     "7995": {
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7995_M29_dark_runway.mp4?v=1796338185",
       "primary_product_no": 7995,
@@ -5426,6 +5646,38 @@
       "brand": "NUESE",
       "model_id": "M29",
       "coordi_partners": []
+    },
+    "7998": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7994_M29_dark_runway.mp4?v=1796596800107",
+      "primary_product_no": 7994,
+      "primary_name": "NUESE 希莉刷毛褲（刷毛內裡）（2色）",
+      "is_with_item_shared": true,
+      "brand": "NUESE",
+      "model_id": "M29",
+      "coordi_partners": [
+        {
+          "product_no": 7995,
+          "name": "NUESE 阿黛拉套裝 (4色)",
+          "role_label": "OUTER",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261130/8f453e9faccb54c7beab6993c3bcf0ce.jpg",
+          "raw_price": 1580,
+          "member_price": 1501,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7995"
+        },
+        {
+          "product_no": 7994,
+          "name": "NUESE 希莉刷毛褲（刷毛內裡）（2色）",
+          "role_label": "BOTTOM",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261130/b2c642e7669a450ef98314ba703dc8f2.jpg",
+          "raw_price": 3507,
+          "member_price": 3332,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7994"
+        }
+      ]
     },
     "7999": {
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8000_M27_dark_runway.mp4?v=1796251764",
@@ -5676,10 +5928,61 @@
       "brand": "UNDERSON",
       "model_id": "M72",
       "coordi_partners": []
+    },
+    "8015": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8015_M72_dark_runway.mp4?v=1796596800107",
+      "primary_product_no": 8015,
+      "primary_name": "UNDERSON 迷霧深V領上衣 (2色)",
+      "is_with_item_shared": false,
+      "brand": "UNDERSON",
+      "model_id": "M72",
+      "coordi_partners": []
+    },
+    "8018": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8019_M68_dark_runway.mp4?v=1796596800107",
+      "primary_product_no": 8019,
+      "primary_name": "SOAP & WATER 九分褲 (1色)",
+      "is_with_item_shared": true,
+      "brand": "SOAP & WATER",
+      "model_id": "M68",
+      "coordi_partners": [
+        {
+          "product_no": 8019,
+          "name": "SOAP & WATER 九分褲 (1色)",
+          "role_label": "BOTTOM",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261206/fac616b07d1739e5a1c347ef8f6bb1d4.jpg",
+          "raw_price": 2321,
+          "member_price": 2205,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=8019"
+        }
+      ]
+    },
+    "8019": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8019_M68_dark_runway.mp4?v=1796596800107",
+      "primary_product_no": 8019,
+      "primary_name": "SOAP & WATER 九分褲 (1色)",
+      "is_with_item_shared": false,
+      "brand": "SOAP & WATER",
+      "model_id": "M68",
+      "coordi_partners": [
+        {
+          "product_no": 8018,
+          "name": "SOAP & WATER 娜塔無袖上衣 (2色)",
+          "role_label": "INNER · TOP",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261206/b26565d5159c534e90f2785ba0442db9.jpg",
+          "raw_price": 1778,
+          "member_price": 1690,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=8018"
+        }
+      ]
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-07T07:30:08+09:00",
+    "synced_at_kst": "2026-12-07T07:58:46+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -5745,11 +6048,11 @@
       7958,
       7936
     ],
-    "best30_matched_video_count": 23,
+    "best30_matched_video_count": 30,
     "guard_padded_count": 0,
     "main_items_count": 24,
-    "archive_items_count": 95,
-    "pdp_videos_total_count": 173,
+    "archive_items_count": 102,
+    "pdp_videos_total_count": 184,
     "pdp_primary_nos": [
       7036,
       7335,
@@ -5772,6 +6075,7 @@
       7778,
       7783,
       7788,
+      7795,
       7798,
       7799,
       7800,
@@ -5793,6 +6097,7 @@
       7881,
       7882,
       7886,
+      7887,
       7891,
       7893,
       7896,
@@ -5819,6 +6124,7 @@
       7954,
       7957,
       7958,
+      7959,
       7962,
       7963,
       7964,
@@ -5837,6 +6143,8 @@
       7986,
       7987,
       7989,
+      7992,
+      7994,
       7995,
       7997,
       8000,
@@ -5845,7 +6153,9 @@
       8005,
       8007,
       8009,
-      8014
+      8014,
+      8015,
+      8019
     ],
     "pdp_with_item_shared_nos": [
       7115,
@@ -5908,6 +6218,7 @@
       7913,
       7914,
       7925,
+      7926,
       7931,
       7940,
       7943,
@@ -5922,10 +6233,13 @@
       7973,
       7980,
       7983,
+      7990,
+      7998,
       7999,
       8001,
       8004,
-      8008
+      8008,
+      8018
     ]
   },
   "clip_timeline_ms": 8800,
