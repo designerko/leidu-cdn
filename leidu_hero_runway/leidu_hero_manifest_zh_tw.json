@@ -237,14 +237,14 @@
       "raw_price": 1926
     },
     {
-      "product_no": 8000,
-      "model_id": "M27",
-      "brand": "ATOFF",
-      "name": "ATOFF Ever 連帽T恤 (2色)",
-      "price": "NT$1,383",
-      "url": "/product/detail.html?product_no=8000",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8000_M27_dark_runway.mp4?v=1796251764",
-      "raw_price": 1383
+      "product_no": 7982,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 刷毛半身裙 (3色)",
+      "price": "NT$1,136",
+      "url": "/product/detail.html?product_no=7982",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7982_M46_dark_runway.mp4?v=1796078849",
+      "raw_price": 1136
     }
   ],
   "banners": [
@@ -5679,7 +5679,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-06T18:30:09+09:00",
+    "synced_at_kst": "2026-12-06T19:30:08+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
