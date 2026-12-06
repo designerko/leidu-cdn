@@ -1359,6 +1359,122 @@
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7832_M46_dark_runway.mp4?v=1796338565",
       "raw_price": 1259,
       "coordi_partner_nos": []
+    },
+    {
+      "product_no": 8014,
+      "model_id": "M72",
+      "brand": "UNDERSON",
+      "name": "UNDERSON Loft 針織衫 (2色)",
+      "price": "NT$1,457",
+      "url": "/product/detail.html?product_no=8014",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8014_M72_dark_runway.mp4?v=1796532000136",
+      "raw_price": 1457,
+      "coordi_partner_nos": []
+    },
+    {
+      "product_no": 7986,
+      "model_id": "M72",
+      "brand": "UNDERSON",
+      "name": "UNDERSON Hush 抽繩上衣 (2色)",
+      "price": "NT$988",
+      "url": "/product/detail.html?product_no=7986",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7986_M72_dark_runway.mp4?v=1796532000136",
+      "raw_price": 988,
+      "coordi_partner_nos": []
+    },
+    {
+      "product_no": 7984,
+      "model_id": "M72",
+      "brand": "UNDERSON",
+      "name": "UNDERSON Harry 羊毛條紋上衣 (2色)",
+      "price": "NT$2,050",
+      "url": "/product/detail.html?product_no=7984",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7984_M72_dark_runway.mp4?v=1796532000136",
+      "raw_price": 2050,
+      "coordi_partner_nos": []
+    },
+    {
+      "product_no": 7965,
+      "model_id": "M29",
+      "brand": "NUESE",
+      "name": "NUESE Grace 極簡親膚羅紋無袖背心 (5色)",
+      "price": "NT$889",
+      "url": "/product/detail.html?product_no=7965",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7965_M29_dark_runway.mp4?v=1796532000136",
+      "raw_price": 889,
+      "coordi_partner_nos": []
+    },
+    {
+      "product_no": 7881,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 西蒙褲 (2色)",
+      "price": "NT$1,655",
+      "url": "/product/detail.html?product_no=7881",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7881_M46_dark_runway.mp4?v=1796532000136",
+      "raw_price": 1655,
+      "coordi_partner_nos": []
+    },
+    {
+      "product_no": 7849,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 愛麗絲T恤 (3色)",
+      "price": "NT$1,087",
+      "url": "/product/detail.html?product_no=7849",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7849_M46_dark_runway.mp4?v=1796532000136",
+      "raw_price": 1087,
+      "coordi_partner_nos": []
+    },
+    {
+      "product_no": 7842,
+      "model_id": "M27",
+      "brand": "ATOFF",
+      "name": "ATOFF Flip 質感剪裁保暖刷毛外套 (2色)",
+      "price": "NT$1,778",
+      "url": "/product/detail.html?product_no=7842",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7842_M27_dark_runway.mp4?v=1796532000136",
+      "raw_price": 1778,
+      "coordi_partner_nos": [
+        7841
+      ]
+    },
+    {
+      "product_no": 7783,
+      "model_id": "M29",
+      "brand": "NUESE",
+      "name": "NUESE 燈芯絨短褲（內刷毛）（2色）",
+      "price": "NT$1,729",
+      "url": "/product/detail.html?product_no=7783",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7783_M29_dark_runway.mp4?v=1796532000136",
+      "raw_price": 1729,
+      "coordi_partner_nos": [
+        7785
+      ]
+    },
+    {
+      "product_no": 7700,
+      "model_id": "M31",
+      "brand": "BASKET",
+      "name": "BASKET Feb 優雅荷葉邊半身裙 (2色)",
+      "price": "NT$1,531",
+      "url": "/product/detail.html?product_no=7700",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7700_M31_dark_runway.mp4?v=1796532000136",
+      "raw_price": 1531,
+      "coordi_partner_nos": []
+    },
+    {
+      "product_no": 7696,
+      "model_id": "M27",
+      "brand": "ATOFF",
+      "name": "ATOFF Polar 氣質優雅半身裙 (2色)",
+      "price": "NT$1,457",
+      "url": "/product/detail.html?product_no=7696",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7696_M27_dark_runway.mp4?v=1796532000136",
+      "raw_price": 1457,
+      "coordi_partner_nos": [
+        7797
+      ]
     }
   ],
   "pdp_videos": {
@@ -1510,7 +1626,7 @@
       "coordi_partners": [
         {
           "product_no": 7699,
-          "name": "ATOFF Fox 奢華環保狐狸毛背心 (2色)",
+          "name": "ATOFF Fox 奢華環保狐狸毛背心 (2���)",
           "role_label": "OUTER",
           "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261024/a5018b8b279df603efd2251508d72c78.jpg",
           "raw_price": 2716,
@@ -1955,7 +2071,7 @@
       "coordi_partners": [
         {
           "product_no": 7699,
-          "name": "ATOFF Fox 奢華環保狐狸毛背心 (2色)",
+          "name": "ATOFF Fox 奢華環保狐狸毛背心 (2���)",
           "role_label": "OUTER",
           "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261024/a5018b8b279df603efd2251508d72c78.jpg",
           "raw_price": 2716,
@@ -1988,6 +2104,27 @@
         }
       ]
     },
+    "7696": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7696_M27_dark_runway.mp4?v=1796532000136",
+      "primary_product_no": 7696,
+      "primary_name": "ATOFF Polar 氣質優雅半身裙 (2色)",
+      "is_with_item_shared": false,
+      "brand": "ATOFF",
+      "model_id": "M27",
+      "coordi_partners": [
+        {
+          "product_no": 7797,
+          "name": "ATOFF Fuzz 質感剪裁復古工裝夾克 (2色)",
+          "role_label": "OUTER",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261024/690aead9a5c180ac39fe2bcfd018cb49.jpg",
+          "raw_price": 3902,
+          "member_price": 3707,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7797"
+        }
+      ]
+    },
     "7697": {
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7697_M27_dark_runway.mp4?v=1795783714",
       "primary_product_no": 7697,
@@ -1998,7 +2135,7 @@
       "coordi_partners": [
         {
           "product_no": 7699,
-          "name": "ATOFF Fox 奢華環保狐狸毛背心 (2色)",
+          "name": "ATOFF Fox 奢華環保狐狸毛背心 (2���)",
           "role_label": "OUTER",
           "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261024/a5018b8b279df603efd2251508d72c78.jpg",
           "raw_price": 2716,
@@ -2073,6 +2210,15 @@
           "url": "/product/detail.html?product_no=7695"
         }
       ]
+    },
+    "7700": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7700_M31_dark_runway.mp4?v=1796532000136",
+      "primary_product_no": 7700,
+      "primary_name": "BASKET Feb 優雅荷葉邊半身裙 (2色)",
+      "is_with_item_shared": false,
+      "brand": "BASKET",
+      "model_id": "M31",
+      "coordi_partners": []
     },
     "7704": {
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7706_M31_dark_runway.mp4",
@@ -2441,6 +2587,48 @@
         }
       ]
     },
+    "7783": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7783_M29_dark_runway.mp4?v=1796532000136",
+      "primary_product_no": 7783,
+      "primary_name": "NUESE 燈芯絨短褲（內刷毛）（2色）",
+      "is_with_item_shared": false,
+      "brand": "NUESE",
+      "model_id": "M29",
+      "coordi_partners": [
+        {
+          "product_no": 7785,
+          "name": "NUESE Melt 安哥拉毛T恤 (5色)",
+          "role_label": "INNER · TOP",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261024/9dbdace0762a5c033b2448daaa796137.jpg",
+          "raw_price": 1136,
+          "member_price": 1080,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7785"
+        }
+      ]
+    },
+    "7785": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7783_M29_dark_runway.mp4?v=1796532000136",
+      "primary_product_no": 7783,
+      "primary_name": "NUESE 燈芯絨短褲（內刷毛）（2色）",
+      "is_with_item_shared": true,
+      "brand": "NUESE",
+      "model_id": "M29",
+      "coordi_partners": [
+        {
+          "product_no": 7783,
+          "name": "NUESE 燈芯絨短褲（內刷毛）（2色）",
+          "role_label": "BOTTOM",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261024/37dfc522a61507cb002da06255714722.jpg",
+          "raw_price": 1729,
+          "member_price": 1643,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7783"
+        }
+      ]
+    },
     "7788": {
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7788_M29_dark_runway.mp4?v=1796252199",
       "primary_product_no": 7788,
@@ -2493,7 +2681,7 @@
       "coordi_partners": [
         {
           "product_no": 7699,
-          "name": "ATOFF Fox 奢華環保狐狸毛背心 (2色)",
+          "name": "ATOFF Fox 奢華環保狐狸毛背心 (2���)",
           "role_label": "OUTER",
           "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261024/a5018b8b279df603efd2251508d72c78.jpg",
           "raw_price": 2716,
@@ -2515,6 +2703,27 @@
         }
       ]
     },
+    "7797": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7696_M27_dark_runway.mp4?v=1796532000136",
+      "primary_product_no": 7696,
+      "primary_name": "ATOFF Polar 氣質優雅半身裙 (2色)",
+      "is_with_item_shared": true,
+      "brand": "ATOFF",
+      "model_id": "M27",
+      "coordi_partners": [
+        {
+          "product_no": 7696,
+          "name": "ATOFF Polar 氣質優雅半身裙 (2色)",
+          "role_label": "BOTTOM",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261024/f1ae84e71add4048d30cd398774ea817.jpg",
+          "raw_price": 1457,
+          "member_price": 1385,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7696"
+        }
+      ]
+    },
     "7798": {
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7798_M27_dark_runway.mp4",
       "primary_product_no": 7798,
@@ -2525,7 +2734,7 @@
       "coordi_partners": [
         {
           "product_no": 7699,
-          "name": "ATOFF Fox 奢華環保狐狸毛背心 (2色)",
+          "name": "ATOFF Fox 奢華環保狐狸毛背心 (2���)",
           "role_label": "OUTER",
           "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261024/a5018b8b279df603efd2251508d72c78.jpg",
           "raw_price": 2716,
@@ -3051,34 +3260,44 @@
       ]
     },
     "7841": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7917_M27_dark_runway.mp4",
-      "primary_product_no": 7917,
-      "primary_name": "ATOFF Mark 經典羊毛中長版大衣 (2色)",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7842_M27_dark_runway.mp4?v=1796532000136",
+      "primary_product_no": 7842,
+      "primary_name": "ATOFF Flip 質感剪裁保暖刷毛外套 (2色)",
       "is_with_item_shared": true,
       "brand": "ATOFF",
       "model_id": "M27",
       "coordi_partners": [
         {
-          "product_no": 7917,
-          "name": "ATOFF Mark 經典羊毛中長版大衣 (2色)",
+          "product_no": 7842,
+          "name": "ATOFF Flip 質感剪裁保暖刷毛外套 (2色)",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261111/8241fc1b13bd97f4ef3274c2bce0c13c.jpg",
-          "raw_price": 4149,
-          "member_price": 3942,
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261026/fc1294681c1811d9f911b7a30d840882.jpg",
+          "raw_price": 1778,
+          "member_price": 1690,
           "member_group_dc": "T",
           "discount_rate": 5,
-          "url": "/product/detail.html?product_no=7917"
-        },
+          "url": "/product/detail.html?product_no=7842"
+        }
+      ]
+    },
+    "7842": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7842_M27_dark_runway.mp4?v=1796532000136",
+      "primary_product_no": 7842,
+      "primary_name": "ATOFF Flip 質感剪裁保暖刷毛外套 (2色)",
+      "is_with_item_shared": false,
+      "brand": "ATOFF",
+      "model_id": "M27",
+      "coordi_partners": [
         {
-          "product_no": 7899,
-          "name": "ATOFF Liz 貼身顯瘦高領打底衫 (5色)",
-          "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261111/4d39e8a248902ef077a6da2e4c044563.jpg",
-          "raw_price": 864,
-          "member_price": 821,
+          "product_no": 7841,
+          "name": "ATOFF Norma 保暖燈芯絨直筒長褲 (3色)",
+          "role_label": "BOTTOM",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261026/5a2bd2c7bdc9375d52afc2cf334bb12f.jpg",
+          "raw_price": 1926,
+          "member_price": 1830,
           "member_group_dc": "T",
           "discount_rate": 5,
-          "url": "/product/detail.html?product_no=7899"
+          "url": "/product/detail.html?product_no=7841"
         }
       ]
     },
@@ -3122,6 +3341,15 @@
           "url": "/product/detail.html?product_no=7877"
         }
       ]
+    },
+    "7849": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7849_M46_dark_runway.mp4?v=1796532000136",
+      "primary_product_no": 7849,
+      "primary_name": "BRUNCH 愛麗絲T恤 (3色)",
+      "is_with_item_shared": false,
+      "brand": "BRUNCH",
+      "model_id": "M46",
+      "coordi_partners": []
     },
     "7850": {
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7852_M46_dark_runway.mp4?v=1795783261",
@@ -3548,6 +3776,15 @@
           "url": "/product/detail.html?product_no=7958"
         }
       ]
+    },
+    "7881": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7881_M46_dark_runway.mp4?v=1796532000136",
+      "primary_product_no": 7881,
+      "primary_name": "BRUNCH 西蒙褲 (2色)",
+      "is_with_item_shared": false,
+      "brand": "BRUNCH",
+      "model_id": "M46",
+      "coordi_partners": []
     },
     "7882": {
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7882_M46_dark_runway.mp4?v=1796078849",
@@ -4811,6 +5048,15 @@
         }
       ]
     },
+    "7965": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7965_M29_dark_runway.mp4?v=1796532000136",
+      "primary_product_no": 7965,
+      "primary_name": "NUESE Grace 極簡親膚羅紋無袖背心 (5色)",
+      "is_with_item_shared": false,
+      "brand": "NUESE",
+      "model_id": "M29",
+      "coordi_partners": []
+    },
     "7966": {
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7966_M29_dark_runway.mp4?v=1795819686",
       "primary_product_no": 7966,
@@ -5115,6 +5361,24 @@
         }
       ]
     },
+    "7984": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7984_M72_dark_runway.mp4?v=1796532000136",
+      "primary_product_no": 7984,
+      "primary_name": "UNDERSON Harry 羊毛條紋上衣 (2色)",
+      "is_with_item_shared": false,
+      "brand": "UNDERSON",
+      "model_id": "M72",
+      "coordi_partners": []
+    },
+    "7986": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7986_M72_dark_runway.mp4?v=1796532000136",
+      "primary_product_no": 7986,
+      "primary_name": "UNDERSON Hush 抽繩上衣 (2色)",
+      "is_with_item_shared": false,
+      "brand": "UNDERSON",
+      "model_id": "M72",
+      "coordi_partners": []
+    },
     "7987": {
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7987_M46_dark_runway.mp4?v=1795992307",
       "primary_product_no": 7987,
@@ -5403,10 +5667,19 @@
       "brand": "BRUNCH",
       "model_id": "M46",
       "coordi_partners": []
+    },
+    "8014": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8014_M72_dark_runway.mp4?v=1796532000136",
+      "primary_product_no": 8014,
+      "primary_name": "UNDERSON Loft 針織衫 (2色)",
+      "is_with_item_shared": false,
+      "brand": "UNDERSON",
+      "model_id": "M72",
+      "coordi_partners": []
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-06T12:45:08+09:00",
+    "synced_at_kst": "2026-12-06T14:06:30+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -5472,11 +5745,11 @@
       7974,
       7958
     ],
-    "best30_matched_video_count": 16,
+    "best30_matched_video_count": 26,
     "guard_padded_count": 0,
     "main_items_count": 24,
-    "archive_items_count": 85,
-    "pdp_videos_total_count": 161,
+    "archive_items_count": 95,
+    "pdp_videos_total_count": 173,
     "pdp_primary_nos": [
       7036,
       7335,
@@ -5485,7 +5758,9 @@
       7432,
       7519,
       7688,
+      7696,
       7697,
+      7700,
       7706,
       7714,
       7715,
@@ -5495,6 +5770,7 @@
       7772,
       7777,
       7778,
+      7783,
       7788,
       7798,
       7799,
@@ -5505,13 +5781,16 @@
       7823,
       7832,
       7835,
+      7842,
       7846,
+      7849,
       7852,
       7853,
       7858,
       7865,
       7870,
       7872,
+      7881,
       7882,
       7886,
       7891,
@@ -5543,6 +5822,7 @@
       7962,
       7963,
       7964,
+      7965,
       7966,
       7969,
       7971,
@@ -5553,6 +5833,8 @@
       7977,
       7978,
       7982,
+      7984,
+      7986,
       7987,
       7989,
       7995,
@@ -5562,7 +5844,8 @@
       8003,
       8005,
       8007,
-      8009
+      8009,
+      8014
     ],
     "pdp_with_item_shared_nos": [
       7115,
@@ -5588,8 +5871,10 @@
       7771,
       7773,
       7782,
+      7785,
       7793,
       7796,
+      7797,
       7804,
       7806,
       7808,
