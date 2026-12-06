@@ -57,16 +57,6 @@
       "raw_price": 1383
     },
     {
-      "product_no": 7715,
-      "model_id": "M25",
-      "brand": "LAKE",
-      "name": "LAKE Nicole 保暖內刷毛休閒長褲 (5色)",
-      "price": "NT$1,926",
-      "url": "/product/detail.html?product_no=7715",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7715_M25_dark_runway_v2.mp4",
-      "raw_price": 1926
-    },
-    {
       "product_no": 7714,
       "model_id": "M25",
       "brand": "LAKE",
@@ -75,6 +65,16 @@
       "url": "/product/detail.html?product_no=7714",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7714_M25_dark_runway.mp4?v=1795657380",
       "raw_price": 1136
+    },
+    {
+      "product_no": 7715,
+      "model_id": "M25",
+      "brand": "LAKE",
+      "name": "LAKE Nicole 保暖內刷毛休閒長褲 (5色)",
+      "price": "NT$1,926",
+      "url": "/product/detail.html?product_no=7715",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7715_M25_dark_runway_v2.mp4",
+      "raw_price": 1926
     },
     {
       "product_no": 7969,
@@ -5679,7 +5679,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-06T18:15:08+09:00",
+    "synced_at_kst": "2026-12-06T18:30:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -5687,8 +5687,8 @@
       7972,
       7823,
       7912,
-      7715,
       7714,
+      7715,
       7973,
       7969,
       8005,
