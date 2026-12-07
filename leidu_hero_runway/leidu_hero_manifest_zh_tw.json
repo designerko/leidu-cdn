@@ -97,6 +97,16 @@
       "raw_price": 1087
     },
     {
+      "product_no": 7852,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH Low 燈芯絨褲 (3色)",
+      "price": "NT$1,803",
+      "url": "/product/detail.html?product_no=7852",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7852_M46_dark_runway.mp4?v=1795783261",
+      "raw_price": 1803
+    },
+    {
       "product_no": 8007,
       "model_id": "M31",
       "brand": "BASKET",
@@ -117,16 +127,6 @@
       "raw_price": 1284
     },
     {
-      "product_no": 7852,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH Low 燈芯絨褲 (3色)",
-      "price": "NT$1,803",
-      "url": "/product/detail.html?product_no=7852",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7852_M46_dark_runway.mp4?v=1795783261",
-      "raw_price": 1803
-    },
-    {
       "product_no": 7858,
       "model_id": "M46",
       "brand": "BRUNCH",
@@ -137,16 +137,6 @@
       "raw_price": 1333
     },
     {
-      "product_no": 8000,
-      "model_id": "M27",
-      "brand": "ATOFF",
-      "name": "ATOFF Ever 連帽T恤 (2色)",
-      "price": "NT$1,383",
-      "url": "/product/detail.html?product_no=8000",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8000_M27_dark_runway.mp4?v=1796251764",
-      "raw_price": 1383
-    },
-    {
       "product_no": 7937,
       "model_id": "M27",
       "brand": "ATOFF",
@@ -155,6 +145,16 @@
       "url": "/product/detail.html?product_no=7937",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7937_M27_dark_runway.mp4",
       "raw_price": 1259
+    },
+    {
+      "product_no": 8000,
+      "model_id": "M27",
+      "brand": "ATOFF",
+      "name": "ATOFF Ever 連帽T恤 (2色)",
+      "price": "NT$1,383",
+      "url": "/product/detail.html?product_no=8000",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8000_M27_dark_runway.mp4?v=1796251764",
+      "raw_price": 1383
     },
     {
       "product_no": 7950,
@@ -5982,7 +5982,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-07T13:30:09+09:00",
+    "synced_at_kst": "2026-12-07T14:00:10+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -5995,12 +5995,12 @@
       7715,
       7918,
       7973,
+      7852,
       8007,
       7969,
-      7852,
       7858,
-      8000,
       7937,
+      8000,
       7950,
       7982,
       7424,
