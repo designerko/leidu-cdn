@@ -127,6 +127,16 @@
       "raw_price": 1333
     },
     {
+      "product_no": 7937,
+      "model_id": "M27",
+      "brand": "ATOFF",
+      "name": "ATOFF 鄉村小屋T恤 (3色)",
+      "price": "NT$1,259",
+      "url": "/product/detail.html?product_no=7937",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7937_M27_dark_runway.mp4",
+      "raw_price": 1259
+    },
+    {
       "product_no": 8000,
       "model_id": "M27",
       "brand": "ATOFF",
@@ -147,16 +157,6 @@
       "raw_price": 1284
     },
     {
-      "product_no": 7937,
-      "model_id": "M27",
-      "brand": "ATOFF",
-      "name": "ATOFF 鄉村小屋T恤 (3色)",
-      "price": "NT$1,259",
-      "url": "/product/detail.html?product_no=7937",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7937_M27_dark_runway.mp4",
-      "raw_price": 1259
-    },
-    {
       "product_no": 7950,
       "model_id": "M68",
       "brand": "SOAP & WATER",
@@ -165,16 +165,6 @@
       "url": "/product/detail.html?product_no=7950",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7950_M68_dark_runway.mp4?v=1795657380",
       "raw_price": 1531
-    },
-    {
-      "product_no": 7519,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 親膚內刷毛立體抽繩束口棉褲 (3色)",
-      "price": "NT$1,852",
-      "url": "/product/detail.html?product_no=7519",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7519_M46_dark_runway.mp4",
-      "raw_price": 1852
     },
     {
       "product_no": 7335,
@@ -245,6 +235,16 @@
       "url": "/product/detail.html?product_no=7952",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7952_M46_dark_runway.mp4?v=1795783261",
       "raw_price": 1408
+    },
+    {
+      "product_no": 7519,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 親膚內刷毛立體抽繩束口棉褲 (3色)",
+      "price": "NT$1,852",
+      "url": "/product/detail.html?product_no=7519",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7519_M46_dark_runway.mp4",
+      "raw_price": 1852
     }
   ],
   "banners": [
@@ -5982,7 +5982,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-07T16:30:09+09:00",
+    "synced_at_kst": "2026-12-07T16:45:08+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -5998,11 +5998,11 @@
       7852,
       8007,
       7858,
+      7937,
       8000,
       7969,
-      7937,
       7950,
-      7519,
+      7944,
       7424,
       7335,
       7324,
