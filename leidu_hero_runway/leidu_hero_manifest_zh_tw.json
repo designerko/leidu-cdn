@@ -1561,6 +1561,53 @@
       "coordi_partner_nos": [
         7926
       ]
+    },
+    {
+      "product_no": 7979,
+      "model_id": "M57",
+      "brand": "LONDONFLAT",
+      "name": "LONDONFLAT 燈芯絨內刷毛保暖休閒長褲 (3色)",
+      "price": "NT$1,926",
+      "url": "/product/detail.html?product_no=7979",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7979_M57_dark_runway.mp4?v=1796683200174",
+      "raw_price": 1926,
+      "coordi_partner_nos": []
+    },
+    {
+      "product_no": 7878,
+      "model_id": "M68",
+      "brand": "SOAP & WATER",
+      "name": "SOAP & WATER 卡爾托 T恤 (2色)",
+      "price": "NT$1,136",
+      "url": "/product/detail.html?product_no=7878",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7878_M68_dark_runway.mp4?v=1796683200174",
+      "raw_price": 1136,
+      "coordi_partner_nos": []
+    },
+    {
+      "product_no": 7873,
+      "model_id": "M25",
+      "brand": "LAKE",
+      "name": "LAKE 凱因T恤 (4色)",
+      "price": "NT$1,136",
+      "url": "/product/detail.html?product_no=7873",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7873_M25_dark_runway.mp4?v=1796683200174",
+      "raw_price": 1136,
+      "coordi_partner_nos": []
+    },
+    {
+      "product_no": 7433,
+      "model_id": "M68",
+      "brand": "SOAP & WATER",
+      "name": "SOAP & WATER Mondo 長褲 (3色)",
+      "price": "NT$1,531",
+      "url": "/product/detail.html?product_no=7433",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7433_M68_dark_runway.mp4?v=1796683200174",
+      "raw_price": 1531,
+      "coordi_partner_nos": [
+        7390,
+        7180
+      ]
     }
   ],
   "pdp_videos": {
@@ -1603,6 +1650,38 @@
           "member_group_dc": "T",
           "discount_rate": 5,
           "url": "/product/detail.html?product_no=7717"
+        }
+      ]
+    },
+    "7180": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7433_M68_dark_runway.mp4?v=1796683200174",
+      "primary_product_no": 7433,
+      "primary_name": "SOAP & WATER Mondo 長褲 (3色)",
+      "is_with_item_shared": true,
+      "brand": "SOAP & WATER",
+      "model_id": "M68",
+      "coordi_partners": [
+        {
+          "product_no": 7390,
+          "name": "SOAP & WATER Hearty 質感剪裁俐落外套 (單色)",
+          "role_label": "OUTER",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261204/438a5ed8a07c99be32ae7d4009959dfa.jpg",
+          "raw_price": 3753,
+          "member_price": 3566,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7390"
+        },
+        {
+          "product_no": 7433,
+          "name": "SOAP & WATER Mondo 長褲 (3色)",
+          "role_label": "BOTTOM",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261023/e28a7fa1a0af4d4fff9fcadb77aa4dfc.jpg",
+          "raw_price": 1531,
+          "member_price": 1455,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7433"
         }
       ]
     },
@@ -1884,6 +1963,38 @@
         }
       ]
     },
+    "7390": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7433_M68_dark_runway.mp4?v=1796683200174",
+      "primary_product_no": 7433,
+      "primary_name": "SOAP & WATER Mondo 長褲 (3色)",
+      "is_with_item_shared": true,
+      "brand": "SOAP & WATER",
+      "model_id": "M68",
+      "coordi_partners": [
+        {
+          "product_no": 7180,
+          "name": "SOAP & WATER 瑪斯T恤 (1色)",
+          "role_label": "INNER · TOP",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261023/25b6dd51f4b79defb7732d1cb85f0663.jpg",
+          "raw_price": 938,
+          "member_price": 892,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7180"
+        },
+        {
+          "product_no": 7433,
+          "name": "SOAP & WATER Mondo 長褲 (3色)",
+          "role_label": "BOTTOM",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261023/e28a7fa1a0af4d4fff9fcadb77aa4dfc.jpg",
+          "raw_price": 1531,
+          "member_price": 1455,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7433"
+        }
+      ]
+    },
     "7411": {
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7411_M29_dark_runway.mp4?v=1796252199",
       "primary_product_no": 7411,
@@ -1997,6 +2108,38 @@
           "member_group_dc": "T",
           "discount_rate": 5,
           "url": "/product/detail.html?product_no=7524"
+        }
+      ]
+    },
+    "7433": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7433_M68_dark_runway.mp4?v=1796683200174",
+      "primary_product_no": 7433,
+      "primary_name": "SOAP & WATER Mondo 長褲 (3色)",
+      "is_with_item_shared": false,
+      "brand": "SOAP & WATER",
+      "model_id": "M68",
+      "coordi_partners": [
+        {
+          "product_no": 7390,
+          "name": "SOAP & WATER Hearty 質感剪裁俐落外套 (單色)",
+          "role_label": "OUTER",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261204/438a5ed8a07c99be32ae7d4009959dfa.jpg",
+          "raw_price": 3753,
+          "member_price": 3566,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7390"
+        },
+        {
+          "product_no": 7180,
+          "name": "SOAP & WATER 瑪斯T恤 (1色)",
+          "role_label": "INNER · TOP",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261023/25b6dd51f4b79defb7732d1cb85f0663.jpg",
+          "raw_price": 938,
+          "member_price": 892,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7180"
         }
       ]
     },
@@ -3798,6 +3941,15 @@
         }
       ]
     },
+    "7873": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7873_M25_dark_runway.mp4?v=1796683200174",
+      "primary_product_no": 7873,
+      "primary_name": "LAKE 凱因T恤 (4色)",
+      "is_with_item_shared": false,
+      "brand": "LAKE",
+      "model_id": "M25",
+      "coordi_partners": []
+    },
     "7876": {
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7036_M68_dark_runway.mp4?v=1795783714",
       "primary_product_no": 7036,
@@ -3850,6 +4002,15 @@
           "url": "/product/detail.html?product_no=7800"
         }
       ]
+    },
+    "7878": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7878_M68_dark_runway.mp4?v=1796683200174",
+      "primary_product_no": 7878,
+      "primary_name": "SOAP & WATER 卡爾托 T恤 (2色)",
+      "is_with_item_shared": false,
+      "brand": "SOAP & WATER",
+      "model_id": "M68",
+      "coordi_partners": []
     },
     "7880": {
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7958_M72_dark_runway.mp4?v=1795787376",
@@ -5422,6 +5583,15 @@
         }
       ]
     },
+    "7979": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7979_M57_dark_runway.mp4?v=1796683200174",
+      "primary_product_no": 7979,
+      "primary_name": "LONDONFLAT 燈芯絨內刷毛保暖休閒長褲 (3色)",
+      "is_with_item_shared": false,
+      "brand": "LONDONFLAT",
+      "model_id": "M57",
+      "coordi_partners": []
+    },
     "7980": {
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7978_M57_dark_runway.mp4?v=1796184214",
       "primary_product_no": 7978,
@@ -5982,7 +6152,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-08T07:45:08+09:00",
+    "synced_at_kst": "2026-12-08T07:51:36+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -6048,17 +6218,18 @@
       7760,
       7715
     ],
-    "best30_matched_video_count": 21,
+    "best30_matched_video_count": 25,
     "guard_padded_count": 0,
     "main_items_count": 24,
-    "archive_items_count": 102,
-    "pdp_videos_total_count": 184,
+    "archive_items_count": 106,
+    "pdp_videos_total_count": 190,
     "pdp_primary_nos": [
       7036,
       7335,
       7381,
       7411,
       7432,
+      7433,
       7519,
       7688,
       7696,
@@ -6094,6 +6265,8 @@
       7865,
       7870,
       7872,
+      7873,
+      7878,
       7881,
       7882,
       7886,
@@ -6138,6 +6311,7 @@
       7976,
       7977,
       7978,
+      7979,
       7982,
       7984,
       7986,
@@ -6159,12 +6333,14 @@
     ],
     "pdp_with_item_shared_nos": [
       7115,
+      7180,
       7341,
       7342,
       7343,
       7361,
       7367,
       7383,
+      7390,
       7414,
       7423,
       7424,
