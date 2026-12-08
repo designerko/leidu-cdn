@@ -227,16 +227,6 @@
       "raw_price": 1408
     },
     {
-      "product_no": 7969,
-      "model_id": "M25",
-      "brand": "LAKE",
-      "name": "LAKE 艾蕾褲款 (4色)",
-      "price": "NT$1,284",
-      "url": "/product/detail.html?product_no=7969",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7969_M25_dark_runway.mp4?v=1795661484",
-      "raw_price": 1284
-    },
-    {
       "product_no": 7954,
       "model_id": "M68",
       "brand": "SOAP & WATER",
@@ -245,6 +235,16 @@
       "url": "/product/detail.html?product_no=7954",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7954_M68_dark_runway.mp4?v=1796176493",
       "raw_price": 1580
+    },
+    {
+      "product_no": 7519,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 親膚內刷毛立體抽繩束口棉褲 (3色)",
+      "price": "NT$1,852",
+      "url": "/product/detail.html?product_no=7519",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7519_M46_dark_runway.mp4",
+      "raw_price": 1852
     }
   ],
   "banners": [
@@ -6152,7 +6152,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-08T10:45:09+09:00",
+    "synced_at_kst": "2026-12-08T11:00:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
