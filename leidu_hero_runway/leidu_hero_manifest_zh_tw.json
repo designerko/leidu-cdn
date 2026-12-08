@@ -97,16 +97,6 @@
       "raw_price": 988
     },
     {
-      "product_no": 7918,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 卡夫高領T恤 (3色)",
-      "price": "NT$1,087",
-      "url": "/product/detail.html?product_no=7918",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7918_M46_dark_runway.mp4?v=1795657380",
-      "raw_price": 1087
-    },
-    {
       "product_no": 7852,
       "model_id": "M46",
       "brand": "BRUNCH",
@@ -117,14 +107,14 @@
       "raw_price": 1803
     },
     {
-      "product_no": 8000,
-      "model_id": "M27",
-      "brand": "ATOFF",
-      "name": "ATOFF Ever 連帽T恤 (2色)",
-      "price": "NT$1,383",
-      "url": "/product/detail.html?product_no=8000",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8000_M27_dark_runway.mp4?v=1796251764",
-      "raw_price": 1383
+      "product_no": 7918,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 卡夫高領T恤 (3色)",
+      "price": "NT$1,087",
+      "url": "/product/detail.html?product_no=7918",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7918_M46_dark_runway.mp4?v=1795657380",
+      "raw_price": 1087
     },
     {
       "product_no": 7858,
@@ -137,6 +127,16 @@
       "raw_price": 1333
     },
     {
+      "product_no": 8000,
+      "model_id": "M27",
+      "brand": "ATOFF",
+      "name": "ATOFF Ever 連帽T恤 (2色)",
+      "price": "NT$1,383",
+      "url": "/product/detail.html?product_no=8000",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8000_M27_dark_runway.mp4?v=1796251764",
+      "raw_price": 1383
+    },
+    {
       "product_no": 7930,
       "model_id": "M72",
       "brand": "UNDERSON",
@@ -145,6 +145,16 @@
       "url": "/product/detail.html?product_no=7930",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7930_M72_dark_runway.mp4?v=1796176044",
       "raw_price": 1136
+    },
+    {
+      "product_no": 7519,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 親膚內刷毛立體抽繩束口棉褲 (3色)",
+      "price": "NT$1,852",
+      "url": "/product/detail.html?product_no=7519",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7519_M46_dark_runway.mp4",
+      "raw_price": 1852
     },
     {
       "product_no": 7937,
@@ -157,16 +167,6 @@
       "raw_price": 1259
     },
     {
-      "product_no": 7982,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 刷毛半身裙 (3色)",
-      "price": "NT$1,136",
-      "url": "/product/detail.html?product_no=7982",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7982_M46_dark_runway.mp4?v=1796078849",
-      "raw_price": 1136
-    },
-    {
       "product_no": 7335,
       "model_id": "M27",
       "brand": "ATOFF",
@@ -177,16 +177,6 @@
       "raw_price": 1259
     },
     {
-      "product_no": 7381,
-      "model_id": "M27",
-      "brand": "ATOFF",
-      "name": "ATOFF Archive 經典直筒丹寧牛仔褲 (單色)",
-      "price": "NT$1,778",
-      "url": "/product/detail.html?product_no=7381",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7381_M27_dark_runway.mp4?v=1795657380",
-      "raw_price": 1778
-    },
-    {
       "product_no": 7974,
       "model_id": "M27",
       "brand": "ATOFF",
@@ -195,6 +185,16 @@
       "url": "/product/detail.html?product_no=7974",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7974_M27_dark_runway.mp4?v=1795657380",
       "raw_price": 988
+    },
+    {
+      "product_no": 7982,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 刷毛半身裙 (3色)",
+      "price": "NT$1,136",
+      "url": "/product/detail.html?product_no=7982",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7982_M46_dark_runway.mp4?v=1796078849",
+      "raw_price": 1136
     },
     {
       "product_no": 7950,
@@ -217,16 +217,6 @@
       "raw_price": 1408
     },
     {
-      "product_no": 7519,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 親膚內刷毛立體抽繩束口棉褲 (3色)",
-      "price": "NT$1,852",
-      "url": "/product/detail.html?product_no=7519",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7519_M46_dark_runway.mp4",
-      "raw_price": 1852
-    },
-    {
       "product_no": 7936,
       "model_id": "M25",
       "brand": "LAKE",
@@ -245,6 +235,16 @@
       "url": "/product/detail.html?product_no=7969",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7969_M25_dark_runway.mp4?v=1795661484",
       "raw_price": 1284
+    },
+    {
+      "product_no": 7954,
+      "model_id": "M68",
+      "brand": "SOAP & WATER",
+      "name": "SOAP & WATER 柯莉褲 (3色)",
+      "price": "NT$1,580",
+      "url": "/product/detail.html?product_no=7954",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7954_M68_dark_runway.mp4?v=1796176493",
+      "raw_price": 1580
     }
   ],
   "banners": [
@@ -6152,7 +6152,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-08T15:00:09+09:00",
+    "synced_at_kst": "2026-12-08T16:00:10+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -6164,27 +6164,27 @@
       8007,
       7715,
       8005,
+      7852,
       7918,
       7973,
-      7852,
-      8000,
       7858,
+      8000,
       7930,
+      7519,
       7937,
       7944,
-      7982,
       7424,
       7335,
       7383,
       7324,
       7379,
-      7381,
       7367,
       7660,
       7633,
       7710,
       7718,
-      7288
+      7288,
+      7862
     ],
     "weekly_best30_product_nos": [
       7424,
