@@ -177,16 +177,6 @@
       "raw_price": 1259
     },
     {
-      "product_no": 7706,
-      "model_id": "M31",
-      "brand": "BASKET",
-      "name": "BASKET Burning 柔軟高領內搭上衣 (3色)",
-      "price": "NT$938",
-      "url": "/product/detail.html?product_no=7706",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7706_M31_dark_runway.mp4",
-      "raw_price": 938
-    },
-    {
       "product_no": 7381,
       "model_id": "M27",
       "brand": "ATOFF",
@@ -245,6 +235,16 @@
       "url": "/product/detail.html?product_no=7936",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7936_M25_dark_runway.mp4?v=1796165231",
       "raw_price": 1655
+    },
+    {
+      "product_no": 7969,
+      "model_id": "M25",
+      "brand": "LAKE",
+      "name": "LAKE 艾蕾褲款 (4色)",
+      "price": "NT$1,284",
+      "url": "/product/detail.html?product_no=7969",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7969_M25_dark_runway.mp4?v=1795661484",
+      "raw_price": 1284
     }
   ],
   "banners": [
@@ -6152,7 +6152,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-08T13:30:09+09:00",
+    "synced_at_kst": "2026-12-08T14:15:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -6178,13 +6178,13 @@
       7383,
       7324,
       7379,
-      7706,
       7381,
       7367,
       7660,
       7633,
       7710,
-      7718
+      7718,
+      7288
     ],
     "weekly_best30_product_nos": [
       7424,
