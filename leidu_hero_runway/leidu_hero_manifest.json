@@ -158,7 +158,7 @@
       "url": "/product/detail.html?product_no=7726",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7726_M57_dark_runway.mp4?v=1796184214",
       "raw_price": 56000,
-      "best30_rank": 23
+      "best30_rank": 22
     },
     {
       "product_no": 7975,
@@ -202,7 +202,7 @@
       "url": "/product/detail.html?product_no=7433",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7433_M68_dark_runway.mp4?v=1796683200174",
       "raw_price": 62000,
-      "best30_rank": 27
+      "best30_rank": 26
     },
     {
       "product_no": 7974,
@@ -216,15 +216,15 @@
       "best30_rank": 11
     },
     {
-      "product_no": 7852,
+      "product_no": 7519,
       "model_id": "M46",
       "brand": "BRUNCH",
-      "name": "브런치 로우 골덴 팬츠",
-      "price": "73,000원",
-      "url": "/product/detail.html?product_no=7852",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7852_M46_dark_runway.mp4?v=1795783261",
-      "raw_price": 73000,
-      "best30_rank": 21
+      "name": "브런치 코니 조거 팬츠",
+      "price": "75,000원",
+      "url": "/product/detail.html?product_no=7519",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7519_M46_dark_runway.mp4",
+      "raw_price": 75000,
+      "best30_rank": 25
     },
     {
       "product_no": 7942,
@@ -246,7 +246,7 @@
       "url": "/product/detail.html?product_no=8015",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8015_M72_dark_runway.mp4?v=1796596800107",
       "raw_price": 41000,
-      "best30_rank": 29
+      "best30_rank": 28
     },
     {
       "product_no": 7335,
@@ -258,17 +258,6 @@
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7335_M27_dark_runway.mp4",
       "raw_price": 51000,
       "best30_rank": 14
-    },
-    {
-      "product_no": 7519,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "브런치 코니 조거 팬츠",
-      "price": "75,000원",
-      "url": "/product/detail.html?product_no=7519",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7519_M46_dark_runway.mp4",
-      "raw_price": 75000,
-      "best30_rank": 26
     },
     {
       "product_no": 7937,
@@ -6187,7 +6176,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-09T17:15:09+09:00",
+    "synced_at_kst": "2026-12-09T18:00:09+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7912,
@@ -6210,7 +6199,6 @@
       7946,
       7937,
       7881,
-      7852,
       7749,
       7740,
       7721,
@@ -6219,7 +6207,8 @@
       7180,
       8019,
       8015,
-      8004
+      8004,
+      7974
     ],
     "weekly_best30_product_nos": [
       7424,
@@ -6232,7 +6221,6 @@
       7975,
       7714,
       7918,
-      7852,
       8009,
       7972,
       7519,
@@ -6251,11 +6239,12 @@
       7913,
       7908,
       7760,
-      8018
+      8018,
+      7937
     ],
-    "best30_matched_video_count": 25,
+    "best30_matched_video_count": 24,
     "guard_padded_count": 0,
-    "main_items_count": 25,
+    "main_items_count": 24,
     "archive_items_count": 106,
     "pdp_videos_total_count": 190,
     "pdp_primary_nos": [
