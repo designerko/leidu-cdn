@@ -37,16 +37,6 @@
       "raw_price": 1383
     },
     {
-      "product_no": 7972,
-      "model_id": "M27",
-      "brand": "ATOFF",
-      "name": "ATOFF Bell 親膚柔暖高領打底上衣 (2色)",
-      "price": "NT$988",
-      "url": "/product/detail.html?product_no=7972",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7972_M27_dark_runway.mp4?v=1796345684473",
-      "raw_price": 988
-    },
-    {
       "product_no": 7823,
       "model_id": "M25",
       "brand": "LAKE",
@@ -55,6 +45,16 @@
       "url": "/product/detail.html?product_no=7823",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7823_M25_dark_runway.mp4",
       "raw_price": 1333
+    },
+    {
+      "product_no": 7972,
+      "model_id": "M27",
+      "brand": "ATOFF",
+      "name": "ATOFF Bell 親膚柔暖高領打底上衣 (2色)",
+      "price": "NT$988",
+      "url": "/product/detail.html?product_no=7972",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7972_M27_dark_runway.mp4?v=1796345684473",
+      "raw_price": 988
     },
     {
       "product_no": 8007,
@@ -6152,14 +6152,14 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-09T14:00:09+09:00",
+    "synced_at_kst": "2026-12-09T15:15:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
       7975,
       7912,
-      7972,
       7823,
+      7972,
       8007,
       8005,
       7852,
