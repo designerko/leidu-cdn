@@ -197,6 +197,16 @@
       "raw_price": 1531
     },
     {
+      "product_no": 8015,
+      "model_id": "M72",
+      "brand": "UNDERSON",
+      "name": "UNDERSON 迷霧深V領上衣 (2色)",
+      "price": "NT$1,012",
+      "url": "/product/detail.html?product_no=8015",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8015_M72_dark_runway.mp4?v=1796596800107",
+      "raw_price": 1012
+    },
+    {
       "product_no": 7937,
       "model_id": "M27",
       "brand": "ATOFF",
@@ -215,16 +225,6 @@
       "url": "/product/detail.html?product_no=7036",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7036_M68_dark_runway.mp4?v=1795783714",
       "raw_price": 2568
-    },
-    {
-      "product_no": 8015,
-      "model_id": "M72",
-      "brand": "UNDERSON",
-      "name": "UNDERSON 迷霧深V領上衣 (2色)",
-      "price": "NT$1,012",
-      "url": "/product/detail.html?product_no=8015",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8015_M72_dark_runway.mp4?v=1796596800107",
-      "raw_price": 1012
     },
     {
       "product_no": 7936,
@@ -6152,7 +6152,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-09T22:45:08+09:00",
+    "synced_at_kst": "2026-12-09T23:00:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
