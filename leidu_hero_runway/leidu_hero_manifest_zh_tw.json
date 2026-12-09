@@ -2807,7 +2807,7 @@
           "product_no": 7788,
           "name": "NUESE Baird 質感剪裁環保皮草夾克 (單色)",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261209/df142efbcaae1ec1b4d1d695ecf971ff.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261209/13ee02d61ccbbf6c773b4a893b7f944d.jpg",
           "raw_price": 6667,
           "member_price": 6334,
           "member_group_dc": "T",
@@ -6152,7 +6152,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-09T15:30:10+09:00",
+    "synced_at_kst": "2026-12-09T16:00:11+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -6178,13 +6178,13 @@
       7324,
       7379,
       7367,
+      7660,
       7633,
       7710,
       7718,
       7288,
       7862,
-      7325,
-      7525
+      7325
     ],
     "weekly_best30_product_nos": [
       7424,
