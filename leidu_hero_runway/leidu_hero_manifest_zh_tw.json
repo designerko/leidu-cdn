@@ -67,16 +67,6 @@
       "raw_price": 790
     },
     {
-      "product_no": 7714,
-      "model_id": "M25",
-      "brand": "LAKE",
-      "name": "LAKE Ciao T恤 (10色)",
-      "price": "NT$1,136",
-      "url": "/product/detail.html?product_no=7714",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7714_M25_dark_runway.mp4?v=1795657380",
-      "raw_price": 1136
-    },
-    {
       "product_no": 8005,
       "model_id": "M31",
       "brand": "BASKET",
@@ -105,6 +95,16 @@
       "url": "/product/detail.html?product_no=7918",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7918_M46_dark_runway.mp4?v=1795657380",
       "raw_price": 1087
+    },
+    {
+      "product_no": 7714,
+      "model_id": "M25",
+      "brand": "LAKE",
+      "name": "LAKE Ciao T恤 (10色)",
+      "price": "NT$1,136",
+      "url": "/product/detail.html?product_no=7714",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7714_M25_dark_runway.mp4?v=1795657380",
+      "raw_price": 1136
     },
     {
       "product_no": 7858,
@@ -6152,7 +6152,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-09T13:30:09+09:00",
+    "synced_at_kst": "2026-12-09T14:00:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -6161,10 +6161,10 @@
       7972,
       7823,
       8007,
-      7714,
       8005,
       7852,
       7918,
+      7714,
       7858,
       7973,
       8000,
