@@ -77,16 +77,6 @@
       "raw_price": 988
     },
     {
-      "product_no": 7852,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH Low 燈芯絨褲 (3色)",
-      "price": "NT$1,803",
-      "url": "/product/detail.html?product_no=7852",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7852_M46_dark_runway.mp4?v=1795783261",
-      "raw_price": 1803
-    },
-    {
       "product_no": 7858,
       "model_id": "M46",
       "brand": "BRUNCH",
@@ -167,6 +157,16 @@
       "raw_price": 1531
     },
     {
+      "product_no": 7937,
+      "model_id": "M27",
+      "brand": "ATOFF",
+      "name": "ATOFF 鄉村小屋T恤 (3色)",
+      "price": "NT$1,259",
+      "url": "/product/detail.html?product_no=7937",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7937_M27_dark_runway.mp4",
+      "raw_price": 1259
+    },
+    {
       "product_no": 7335,
       "model_id": "M27",
       "brand": "ATOFF",
@@ -185,16 +185,6 @@
       "url": "/product/detail.html?product_no=7974",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7974_M27_dark_runway.mp4?v=1795657380",
       "raw_price": 988
-    },
-    {
-      "product_no": 7937,
-      "model_id": "M27",
-      "brand": "ATOFF",
-      "name": "ATOFF 鄉村小屋T恤 (3色)",
-      "price": "NT$1,259",
-      "url": "/product/detail.html?product_no=7937",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7937_M27_dark_runway.mp4",
-      "raw_price": 1259
     },
     {
       "product_no": 7952,
@@ -245,6 +235,16 @@
       "url": "/product/detail.html?product_no=7936",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7936_M25_dark_runway.mp4?v=1796165231",
       "raw_price": 1655
+    },
+    {
+      "product_no": 7726,
+      "model_id": "M57",
+      "brand": "LONDONFLAT",
+      "name": "LONDONFLAT V領單面針織T恤 (3色)",
+      "price": "NT$1,383",
+      "url": "/product/detail.html?product_no=7726",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7726_M57_dark_runway.mp4?v=1796184214",
+      "raw_price": 1383
     }
   ],
   "banners": [
@@ -6152,7 +6152,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-09T17:15:09+09:00",
+    "synced_at_kst": "2026-12-09T17:45:08+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -6162,7 +6162,6 @@
       7823,
       8007,
       8005,
-      7852,
       7858,
       7918,
       7973,
@@ -6173,6 +6172,7 @@
       7982,
       7950,
       7999,
+      7937,
       7424,
       7335,
       7324,
