@@ -207,16 +207,6 @@
       "raw_price": 1012
     },
     {
-      "product_no": 7036,
-      "model_id": "M68",
-      "brand": "SOAP & WATER",
-      "name": "SOAP & WATER Albert 長褲 (3色)",
-      "price": "NT$2,568",
-      "url": "/product/detail.html?product_no=7036",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7036_M68_dark_runway.mp4?v=1795783714",
-      "raw_price": 2568
-    },
-    {
       "product_no": 7936,
       "model_id": "M25",
       "brand": "LAKE",
@@ -245,6 +235,16 @@
       "url": "/product/detail.html?product_no=7726",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7726_M57_dark_runway.mp4?v=1796184214",
       "raw_price": 1383
+    },
+    {
+      "product_no": 7930,
+      "model_id": "M72",
+      "brand": "UNDERSON",
+      "name": "UNDERSON 烏爾斯撞色插肩上衣 (3色)",
+      "price": "NT$1,136",
+      "url": "/product/detail.html?product_no=7930",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7930_M72_dark_runway.mp4?v=1796176044",
+      "raw_price": 1136
     }
   ],
   "banners": [
@@ -6152,7 +6152,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-10T01:00:08+09:00",
+    "synced_at_kst": "2026-12-10T02:00:08+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
