@@ -137,6 +137,16 @@
       "raw_price": 1852
     },
     {
+      "product_no": 7952,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 慵懶寬鬆休閒大學T (3色)",
+      "price": "NT$1,408",
+      "url": "/product/detail.html?product_no=7952",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7952_M46_dark_runway.mp4?v=1795783261",
+      "raw_price": 1408
+    },
+    {
       "product_no": 7982,
       "model_id": "M46",
       "brand": "BRUNCH",
@@ -154,16 +164,6 @@
       "price": "NT$1,531",
       "url": "/product/detail.html?product_no=7950",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7950_M68_dark_runway.mp4?v=1795657380",
-      "raw_price": 1531
-    },
-    {
-      "product_no": 8002,
-      "model_id": "M31",
-      "brand": "BASKET",
-      "name": "BASKET Clay 半身裙 (2色)",
-      "price": "NT$1,531",
-      "url": "/product/detail.html?product_no=8002",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8002_M31_dark_runway.mp4?v=1796251764",
       "raw_price": 1531
     },
     {
@@ -187,6 +187,16 @@
       "raw_price": 988
     },
     {
+      "product_no": 8002,
+      "model_id": "M31",
+      "brand": "BASKET",
+      "name": "BASKET Clay 半身裙 (2色)",
+      "price": "NT$1,531",
+      "url": "/product/detail.html?product_no=8002",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8002_M31_dark_runway.mp4?v=1796251764",
+      "raw_price": 1531
+    },
+    {
       "product_no": 7937,
       "model_id": "M27",
       "brand": "ATOFF",
@@ -195,16 +205,6 @@
       "url": "/product/detail.html?product_no=7937",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7937_M27_dark_runway.mp4",
       "raw_price": 1259
-    },
-    {
-      "product_no": 7952,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 慵懶寬鬆休閒大學T (3色)",
-      "price": "NT$1,408",
-      "url": "/product/detail.html?product_no=7952",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7952_M46_dark_runway.mp4?v=1795783261",
-      "raw_price": 1408
     },
     {
       "product_no": 7036,
@@ -6152,7 +6152,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-09T20:45:09+09:00",
+    "synced_at_kst": "2026-12-09T21:30:12+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -6169,10 +6169,10 @@
       7715,
       7714,
       7519,
+      7952,
       7982,
       7950,
       7999,
-      8002,
       7424,
       7335,
       7324,
