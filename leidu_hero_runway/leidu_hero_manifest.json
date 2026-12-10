@@ -147,7 +147,7 @@
       "url": "/product/detail.html?product_no=8015",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8015_M72_dark_runway.mp4?v=1796596800107",
       "raw_price": 41000,
-      "best30_rank": 20
+      "best30_rank": 19
     },
     {
       "product_no": 7519,
@@ -180,7 +180,7 @@
       "url": "/product/detail.html?product_no=8002",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8002_M31_dark_runway.mp4?v=1796251764",
       "raw_price": 62000,
-      "best30_rank": 21
+      "best30_rank": 20
     },
     {
       "product_no": 7995,
@@ -191,7 +191,7 @@
       "url": "/product/detail.html?product_no=7995",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7995_M29_dark_runway.mp4?v=1796338185",
       "raw_price": 64000,
-      "best30_rank": 25
+      "best30_rank": 24
     },
     {
       "product_no": 7984,
@@ -202,7 +202,7 @@
       "url": "/product/detail.html?product_no=7984",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7984_M72_dark_runway.mp4?v=1796532000136",
       "raw_price": 83000,
-      "best30_rank": 27
+      "best30_rank": 26
     },
     {
       "product_no": 7974,
@@ -224,7 +224,7 @@
       "url": "/product/detail.html?product_no=8003",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8003_M31_dark_runway.mp4?v=1796251764",
       "raw_price": 227000,
-      "best30_rank": 21
+      "best30_rank": 20
     },
     {
       "product_no": 7994,
@@ -235,7 +235,7 @@
       "url": "/product/detail.html?product_no=7994",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7994_M29_dark_runway.mp4?v=1796596800107",
       "raw_price": 142000,
-      "best30_rank": 25
+      "best30_rank": 24
     },
     {
       "product_no": 7982,
@@ -246,7 +246,7 @@
       "url": "/product/detail.html?product_no=7982",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7982_M46_dark_runway.mp4?v=1796078849",
       "raw_price": 46000,
-      "best30_rank": 28
+      "best30_rank": 27
     },
     {
       "product_no": 7381,
@@ -268,7 +268,7 @@
       "url": "/product/detail.html?product_no=8007",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8007_M31_dark_runway.mp4?v=1796165231",
       "raw_price": 32000,
-      "best30_rank": 22
+      "best30_rank": 21
     },
     {
       "product_no": 7997,
@@ -279,7 +279,7 @@
       "url": "/product/detail.html?product_no=7997",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7997_M29_dark_runway.mp4?v=1796345684473",
       "raw_price": 60000,
-      "best30_rank": 26
+      "best30_rank": 25
     },
     {
       "product_no": 8000,
@@ -290,7 +290,7 @@
       "url": "/product/detail.html?product_no=8000",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8000_M27_dark_runway.mp4?v=1796251764",
       "raw_price": 56000,
-      "best30_rank": 24
+      "best30_rank": 23
     }
   ],
   "banners": [
@@ -6198,7 +6198,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-10T06:45:08+09:00",
+    "synced_at_kst": "2026-12-10T17:30:09+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
@@ -6218,7 +6218,6 @@
       7519,
       7383,
       7381,
-      7065,
       7193,
       8015,
       8004,
@@ -6230,7 +6229,8 @@
       7984,
       7983,
       7981,
-      7974
+      7974,
+      7065
     ],
     "weekly_best30_product_nos": [
       7424,
