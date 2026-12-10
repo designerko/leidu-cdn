@@ -167,6 +167,16 @@
       "raw_price": 1926
     },
     {
+      "product_no": 7952,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 慵懶寬鬆休閒大學T (3色)",
+      "price": "NT$1,408",
+      "url": "/product/detail.html?product_no=7952",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7952_M46_dark_runway.mp4?v=1795783261",
+      "raw_price": 1408
+    },
+    {
       "product_no": 7335,
       "model_id": "M27",
       "brand": "ATOFF",
@@ -195,16 +205,6 @@
       "url": "/product/detail.html?product_no=7974",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7974_M27_dark_runway.mp4?v=1795657380",
       "raw_price": 988
-    },
-    {
-      "product_no": 7952,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 慵懶寬鬆休閒大學T (3色)",
-      "price": "NT$1,408",
-      "url": "/product/detail.html?product_no=7952",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7952_M46_dark_runway.mp4?v=1795783261",
-      "raw_price": 1408
     },
     {
       "product_no": 8015,
@@ -6152,7 +6152,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-10T15:15:08+09:00",
+    "synced_at_kst": "2026-12-10T15:30:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -6170,9 +6170,9 @@
       7714,
       7982,
       7936,
-      7944,
       8002,
       7715,
+      7952,
       7424,
       7335,
       7324,
