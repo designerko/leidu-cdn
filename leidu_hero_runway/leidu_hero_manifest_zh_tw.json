@@ -217,14 +217,14 @@
       "raw_price": 1408
     },
     {
-      "product_no": 7930,
-      "model_id": "M72",
-      "brand": "UNDERSON",
-      "name": "UNDERSON 烏爾斯撞色插肩上衣 (3色)",
-      "price": "NT$1,136",
-      "url": "/product/detail.html?product_no=7930",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7930_M72_dark_runway.mp4?v=1796176044",
-      "raw_price": 1136
+      "product_no": 7726,
+      "model_id": "M57",
+      "brand": "LONDONFLAT",
+      "name": "LONDONFLAT V領單面針織T恤 (3色)",
+      "price": "NT$1,383",
+      "url": "/product/detail.html?product_no=7726",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7726_M57_dark_runway.mp4?v=1796184214",
+      "raw_price": 1383
     },
     {
       "product_no": 7950,
@@ -237,14 +237,14 @@
       "raw_price": 1531
     },
     {
-      "product_no": 7995,
-      "model_id": "M29",
-      "brand": "NUESE",
-      "name": "NUESE 阿黛拉套裝 (4色)",
-      "price": "NT$1,580",
-      "url": "/product/detail.html?product_no=7995",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7995_M29_dark_runway.mp4?v=1796338185",
-      "raw_price": 1580
+      "product_no": 7979,
+      "model_id": "M57",
+      "brand": "LONDONFLAT",
+      "name": "LONDONFLAT 燈芯絨內刷毛保暖休閒長褲 (3色)",
+      "price": "NT$1,926",
+      "url": "/product/detail.html?product_no=7979",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7979_M57_dark_runway.mp4?v=1796683200174",
+      "raw_price": 1926
     }
   ],
   "banners": [
@@ -6152,7 +6152,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-10T17:00:11+09:00",
+    "synced_at_kst": "2026-12-10T17:15:08+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
