@@ -217,6 +217,16 @@
       "raw_price": 1012
     },
     {
+      "product_no": 7930,
+      "model_id": "M72",
+      "brand": "UNDERSON",
+      "name": "UNDERSON 烏爾斯撞色插肩上衣 (3色)",
+      "price": "NT$1,136",
+      "url": "/product/detail.html?product_no=7930",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7930_M72_dark_runway.mp4?v=1796176044",
+      "raw_price": 1136
+    },
+    {
       "product_no": 7950,
       "model_id": "M68",
       "brand": "SOAP & WATER",
@@ -235,16 +245,6 @@
       "url": "/product/detail.html?product_no=7937",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7937_M27_dark_runway.mp4",
       "raw_price": 1259
-    },
-    {
-      "product_no": 7726,
-      "model_id": "M57",
-      "brand": "LONDONFLAT",
-      "name": "LONDONFLAT V領單面針織T恤 (3色)",
-      "price": "NT$1,383",
-      "url": "/product/detail.html?product_no=7726",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7726_M57_dark_runway.mp4?v=1796184214",
-      "raw_price": 1383
     }
   ],
   "banners": [
@@ -6152,7 +6152,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-10T13:00:08+09:00",
+    "synced_at_kst": "2026-12-10T13:15:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
