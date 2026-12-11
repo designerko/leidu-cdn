@@ -1696,7 +1696,7 @@
           "product_no": 7341,
           "name": "ATOFF Bow 垂墜感百搭長裙 (3色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261023/acdbca117b63c719c0b7684f40e24c1a.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/4a677305583f0691284f2a4e59dea493.jpg",
           "raw_price": 988,
           "member_price": 939,
           "member_group_dc": "T",
@@ -3704,9 +3704,9 @@
       "coordi_partners": [
         {
           "product_no": 7827,
-          "name": "BRUNCH Crew 羊毛混紡半開襟連帽套頭衫 (2色)",
+          "name": "BRUNCH Crew 羊毛套頭外套 (2色)",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261026/c9fb9c0e7af0cd81da4b1c22d5224b3d.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/5e462ee647aac984ae9171a530c648e3.jpg",
           "raw_price": 2988,
           "member_price": 2839,
           "member_group_dc": "T",
@@ -4672,7 +4672,7 @@
           "product_no": 7855,
           "name": "UNDERSON 26 圈圈紗蓬鬆保暖圍巾 (4色)",
           "role_label": "ACC",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261030/057e3f74d763af85c63370ed3caaf08c.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/3c21de3054fcb2d5161e20870fc054b3.jpg",
           "raw_price": 1012,
           "member_price": 962,
           "member_group_dc": "T",
@@ -6097,7 +6097,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-12T02:00:09+09:00",
+    "synced_at_kst": "2026-12-12T02:30:08+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
