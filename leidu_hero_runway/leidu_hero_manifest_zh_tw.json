@@ -217,16 +217,6 @@
       "raw_price": 1136
     },
     {
-      "product_no": 7950,
-      "model_id": "M68",
-      "brand": "SOAP & WATER",
-      "name": "SOAP & WATER Mob T恤 (1色)",
-      "price": "NT$1,531",
-      "url": "/product/detail.html?product_no=7950",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7950_M68_dark_runway.mp4?v=1795657380",
-      "raw_price": 1531
-    },
-    {
       "product_no": 7952,
       "model_id": "M46",
       "brand": "BRUNCH",
@@ -245,6 +235,16 @@
       "url": "/product/detail.html?product_no=7942",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7942_M31_dark_runway.mp4",
       "raw_price": 1185
+    },
+    {
+      "product_no": 7726,
+      "model_id": "M57",
+      "brand": "LONDONFLAT",
+      "name": "LONDONFLAT V領單面針織T恤 (3色)",
+      "price": "NT$1,383",
+      "url": "/product/detail.html?product_no=7726",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7726_M57_dark_runway.mp4?v=1796184214",
+      "raw_price": 1383
     }
   ],
   "banners": [
@@ -6152,7 +6152,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-11T14:15:09+09:00",
+    "synced_at_kst": "2026-12-11T14:45:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -6162,9 +6162,9 @@
       7975,
       7972,
       8005,
+      7973,
       7918,
       7858,
-      7973,
       8000,
       8002,
       7714,
