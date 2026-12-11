@@ -2929,7 +2929,7 @@
           "product_no": 7910,
           "name": "바스켓 메리 체크 머플러",
           "role_label": "ACC",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261111/33f073269661372dd14fe745c2fdeea4.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/7416ca9303e416a543349ddb7e0df336.jpg",
           "raw_price": 17000,
           "member_price": 14960,
           "member_group_dc": "T",
@@ -2993,7 +2993,7 @@
           "product_no": 7910,
           "name": "바스켓 메리 체크 머플러",
           "role_label": "ACC",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261111/33f073269661372dd14fe745c2fdeea4.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/7416ca9303e416a543349ddb7e0df336.jpg",
           "raw_price": 17000,
           "member_price": 14960,
           "member_group_dc": "T",
@@ -6143,7 +6143,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-12T02:30:08+09:00",
+    "synced_at_kst": "2026-12-12T02:45:08+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
