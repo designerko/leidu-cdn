@@ -227,16 +227,6 @@
       "raw_price": 1383
     },
     {
-      "product_no": 7882,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 莫斯牛仔褲 (1色)",
-      "price": "NT$2,000",
-      "url": "/product/detail.html?product_no=7882",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7882_M46_dark_runway.mp4?v=1796078849",
-      "raw_price": 2000
-    },
-    {
       "product_no": 7950,
       "model_id": "M68",
       "brand": "SOAP & WATER",
@@ -245,6 +235,16 @@
       "url": "/product/detail.html?product_no=7950",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7950_M68_dark_runway.mp4?v=1795657380",
       "raw_price": 1531
+    },
+    {
+      "product_no": 7952,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 慵懶寬鬆休閒大學T (3色)",
+      "price": "NT$1,408",
+      "url": "/product/detail.html?product_no=7952",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7952_M46_dark_runway.mp4?v=1795783261",
+      "raw_price": 1408
     }
   ],
   "banners": [
@@ -6152,7 +6152,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-11T13:00:09+09:00",
+    "synced_at_kst": "2026-12-11T13:15:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
