@@ -6143,7 +6143,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-11T17:15:09+09:00",
+    "synced_at_kst": "2026-12-11T18:30:09+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
@@ -6186,6 +6186,7 @@
       7975,
       8009,
       7918,
+      7852,
       8015,
       8000,
       7973,
@@ -6206,8 +6207,7 @@
       7937,
       8021,
       8002,
-      7995,
-      7517
+      7995
     ],
     "best30_matched_video_count": 26,
     "guard_padded_count": 0,
