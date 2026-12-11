@@ -77,16 +77,6 @@
       "raw_price": 988
     },
     {
-      "product_no": 7858,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 個性條紋T恤 (3色)",
-      "price": "NT$1,333",
-      "url": "/product/detail.html?product_no=7858",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7858_M46_dark_runway.mp4?v=1796078849",
-      "raw_price": 1333
-    },
-    {
       "product_no": 7918,
       "model_id": "M46",
       "brand": "BRUNCH",
@@ -97,6 +87,16 @@
       "raw_price": 1087
     },
     {
+      "product_no": 7858,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 個性條紋T恤 (3色)",
+      "price": "NT$1,333",
+      "url": "/product/detail.html?product_no=7858",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7858_M46_dark_runway.mp4?v=1796078849",
+      "raw_price": 1333
+    },
+    {
       "product_no": 8000,
       "model_id": "M27",
       "brand": "ATOFF",
@@ -105,16 +105,6 @@
       "url": "/product/detail.html?product_no=8000",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8000_M27_dark_runway.mp4?v=1796251764",
       "raw_price": 1383
-    },
-    {
-      "product_no": 7519,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 親膚內刷毛立體抽繩束口棉褲 (3色)",
-      "price": "NT$1,852",
-      "url": "/product/detail.html?product_no=7519",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7519_M46_dark_runway.mp4",
-      "raw_price": 1852
     },
     {
       "product_no": 8002,
@@ -135,6 +125,16 @@
       "url": "/product/detail.html?product_no=7714",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7714_M25_dark_runway.mp4?v=1795657380",
       "raw_price": 1136
+    },
+    {
+      "product_no": 7519,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 親膚內刷毛立體抽繩束口棉褲 (3色)",
+      "price": "NT$1,852",
+      "url": "/product/detail.html?product_no=7519",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7519_M46_dark_runway.mp4",
+      "raw_price": 1852
     },
     {
       "product_no": 7936,
@@ -217,16 +217,6 @@
       "raw_price": 1926
     },
     {
-      "product_no": 7726,
-      "model_id": "M57",
-      "brand": "LONDONFLAT",
-      "name": "LONDONFLAT V領單面針織T恤 (3色)",
-      "price": "NT$1,383",
-      "url": "/product/detail.html?product_no=7726",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7726_M57_dark_runway.mp4?v=1796184214",
-      "raw_price": 1383
-    },
-    {
       "product_no": 7950,
       "model_id": "M68",
       "brand": "SOAP & WATER",
@@ -245,6 +235,16 @@
       "url": "/product/detail.html?product_no=7952",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7952_M46_dark_runway.mp4?v=1795783261",
       "raw_price": 1408
+    },
+    {
+      "product_no": 7942,
+      "model_id": "M31",
+      "brand": "BASKET",
+      "name": "BASKET Prep 長裙 (2色)",
+      "price": "NT$1,185",
+      "url": "/product/detail.html?product_no=7942",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7942_M31_dark_runway.mp4",
+      "raw_price": 1185
     }
   ],
   "banners": [
@@ -6152,7 +6152,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-11T13:30:09+09:00",
+    "synced_at_kst": "2026-12-11T14:00:10+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -6162,13 +6162,13 @@
       7975,
       7972,
       8005,
-      7858,
       7918,
+      7858,
       7973,
       8000,
-      7519,
       8002,
       7714,
+      7519,
       7936,
       7944,
       7999,
