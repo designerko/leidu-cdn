@@ -3954,7 +3954,7 @@
           "product_no": 7956,
           "name": "브런치 퓨어 퍼 점퍼",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261120/b96eb4c7be3542ed3b107617ae316fb3.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/a12e47bfced9dc6f56e5e79b8a4e807b.jpg",
           "raw_price": 259000,
           "member_price": 227920,
           "member_group_dc": "T",
@@ -4683,7 +4683,7 @@
           "product_no": 7956,
           "name": "브런치 퓨어 퍼 점퍼",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261120/b96eb4c7be3542ed3b107617ae316fb3.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/a12e47bfced9dc6f56e5e79b8a4e807b.jpg",
           "raw_price": 259000,
           "member_price": 227920,
           "member_group_dc": "T",
@@ -5769,9 +5769,9 @@
       "coordi_partners": [
         {
           "product_no": 7797,
-          "name": "어토프 퍼즈 워크자켓",
+          "name": "어토프 퍼즈워크 자켓",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261024/690aead9a5c180ac39fe2bcfd018cb49.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/42439a66542aea6d3c0499ded2bb623f.jpg",
           "raw_price": 158000,
           "member_price": 139040,
           "member_group_dc": "T",
@@ -6143,7 +6143,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-12T03:00:08+09:00",
+    "synced_at_kst": "2026-12-12T03:15:08+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
