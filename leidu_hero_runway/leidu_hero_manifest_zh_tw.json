@@ -107,26 +107,6 @@
       "raw_price": 1383
     },
     {
-      "product_no": 7936,
-      "model_id": "M25",
-      "brand": "LAKE",
-      "name": "LAKE Saint 親膚柔暖質感針織毛衣 (6色)",
-      "price": "NT$1,655",
-      "url": "/product/detail.html?product_no=7936",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7936_M25_dark_runway.mp4?v=1796165231",
-      "raw_price": 1655
-    },
-    {
-      "product_no": 7714,
-      "model_id": "M25",
-      "brand": "LAKE",
-      "name": "LAKE Ciao T恤 (10色)",
-      "price": "NT$1,136",
-      "url": "/product/detail.html?product_no=7714",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7714_M25_dark_runway.mp4?v=1795657380",
-      "raw_price": 1136
-    },
-    {
       "product_no": 7519,
       "model_id": "M46",
       "brand": "BRUNCH",
@@ -145,6 +125,26 @@
       "url": "/product/detail.html?product_no=8002",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8002_M31_dark_runway.mp4?v=1796251764",
       "raw_price": 1531
+    },
+    {
+      "product_no": 7714,
+      "model_id": "M25",
+      "brand": "LAKE",
+      "name": "LAKE Ciao T恤 (10色)",
+      "price": "NT$1,136",
+      "url": "/product/detail.html?product_no=7714",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7714_M25_dark_runway.mp4?v=1795657380",
+      "raw_price": 1136
+    },
+    {
+      "product_no": 7936,
+      "model_id": "M25",
+      "brand": "LAKE",
+      "name": "LAKE Saint 親膚柔暖質感針織毛衣 (6色)",
+      "price": "NT$1,655",
+      "url": "/product/detail.html?product_no=7936",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7936_M25_dark_runway.mp4?v=1796165231",
+      "raw_price": 1655
     },
     {
       "product_no": 8015,
@@ -6152,7 +6152,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-11T13:15:09+09:00",
+    "synced_at_kst": "2026-12-11T13:30:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -6166,10 +6166,10 @@
       7918,
       7973,
       8000,
-      7936,
-      7714,
       7519,
       8002,
+      7714,
+      7936,
       7944,
       7999,
       8015,
@@ -6182,9 +6182,9 @@
       7710,
       7842,
       7288,
+      7718,
       7715,
-      7862,
-      7325
+      7862
     ],
     "weekly_best30_product_nos": [
       7962,
