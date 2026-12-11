@@ -365,7 +365,7 @@
       "product_no": 7853,
       "model_id": "M72",
       "brand": "UNDERSON",
-      "name": "UNDERSON 26 極簡純色柔軟圍巾 (8色)",
+      "name": "UNDERSON 26素色圍巾 (8色)",
       "price": "NT$617",
       "url": "/product/detail.html?product_no=7853",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7853_M72_dark_runway.mp4",
@@ -3580,16 +3580,16 @@
     "7851": {
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7853_M72_dark_runway.mp4",
       "primary_product_no": 7853,
-      "primary_name": "UNDERSON 26 極簡純色柔軟圍巾 (8色)",
+      "primary_name": "UNDERSON 26素色圍巾 (8色)",
       "is_with_item_shared": true,
       "brand": "UNDERSON",
       "model_id": "M72",
       "coordi_partners": [
         {
           "product_no": 7853,
-          "name": "UNDERSON 26 極簡純色柔軟圍巾 (8色)",
+          "name": "UNDERSON 26素色圍巾 (8色)",
           "role_label": "ACC",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261030/e5ab5a3c680e53293e770fc11fb38c43.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/e99df54eefa8d71018336b568cdd6315.jpg",
           "raw_price": 617,
           "member_price": 587,
           "member_group_dc": "T",
@@ -3644,7 +3644,7 @@
     "7853": {
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7853_M72_dark_runway.mp4",
       "primary_product_no": 7853,
-      "primary_name": "UNDERSON 26 極簡純色柔軟圍巾 (8色)",
+      "primary_name": "UNDERSON 26素色圍巾 (8色)",
       "is_with_item_shared": false,
       "brand": "UNDERSON",
       "model_id": "M72",
@@ -3875,9 +3875,9 @@
       "coordi_partners": [
         {
           "product_no": 7830,
-          "name": "BASKET Toy 泰迪絨保暖夾克外套 (2色)",
+          "name": "BASKET Toy 絨毛外套 (2色)",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261026/79cfed9dd9ef28a90c537333040a318e.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/e623f6b18df1c56c4f44245eb4d43aa4.jpg",
           "raw_price": 2050,
           "member_price": 1948,
           "member_group_dc": "T",
@@ -4155,9 +4155,9 @@
       "coordi_partners": [
         {
           "product_no": 7424,
-          "name": "LEIDU 自訂款 質感羅紋中筒襪 (4色)",
+          "name": "LEIDU 自家製作女款中筒襪 (4色)",
           "role_label": "ACC",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261211/1ea91a9ad8da9fdec7c9325282407a18.png",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/8815726895cf7ab90ed150e169b7bbba.png",
           "raw_price": 62,
           "member_price": 59,
           "member_group_dc": "T",
@@ -4640,7 +4640,7 @@
           "product_no": 7887,
           "name": "UNDERSON Rove 親膚柔暖半高領針織衫 (2色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261106/e3461709e69c699a025bb2b47e30db52.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/d9270c4be8ac818f82245ea42f70dbef.jpg",
           "raw_price": 1062,
           "member_price": 1009,
           "member_group_dc": "T",
@@ -4735,7 +4735,7 @@
           "product_no": 7940,
           "name": "NUESE Canna 內刷毛保暖休閒長褲 (3色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261116/e2a087770a32491fbfe01448dfa9cb0c.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/eefca209a4bae1c6c9f42abc0dfd5344.jpg",
           "raw_price": 2469,
           "member_price": 2346,
           "member_group_dc": "T",
@@ -5735,7 +5735,7 @@
           "product_no": 7998,
           "name": "NUESE 溫茲 T恤 (2色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261130/c5fea096388cd06861d5397135b748a7.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/3a1326826b8f5b0560eb69680ba70cf5.jpg",
           "raw_price": 1482,
           "member_price": 1408,
           "member_group_dc": "T",
@@ -6097,7 +6097,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-12T00:15:08+09:00",
+    "synced_at_kst": "2026-12-12T00:30:08+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
