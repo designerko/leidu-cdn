@@ -2854,7 +2854,7 @@
           "product_no": 7599,
           "name": "언더슨 오벌 후리스",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261024/9e9f109f80220f3730a072169acd782f.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/ae6493be4ca6d7783a136775c1dbf334.jpg",
           "raw_price": 201000,
           "member_price": 176880,
           "member_group_dc": "T",
@@ -6057,7 +6057,7 @@
           "product_no": 7390,
           "name": "솝앤워터 하티 자켓",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261204/438a5ed8a07c99be32ae7d4009959dfa.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/6425df37dc1c47e107d76db676baccd4.jpg",
           "raw_price": 152000,
           "member_price": 133760,
           "member_group_dc": "T",
@@ -6121,7 +6121,7 @@
           "product_no": 7390,
           "name": "솝앤워터 하티 자켓",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261204/438a5ed8a07c99be32ae7d4009959dfa.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/6425df37dc1c47e107d76db676baccd4.jpg",
           "raw_price": 152000,
           "member_price": 133760,
           "member_group_dc": "T",
@@ -6143,7 +6143,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-12T03:45:08+09:00",
+    "synced_at_kst": "2026-12-12T04:00:09+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
