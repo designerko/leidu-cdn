@@ -27,16 +27,6 @@
       "raw_price": 1333
     },
     {
-      "product_no": 7912,
-      "model_id": "M31",
-      "brand": "BASKET",
-      "name": "BASKET 葉子大學T (3色)",
-      "price": "NT$1,383",
-      "url": "/product/detail.html?product_no=7912",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7912_M31_dark_runway.mp4?v=1796176044",
-      "raw_price": 1383
-    },
-    {
       "product_no": 8007,
       "model_id": "M31",
       "brand": "BASKET",
@@ -45,6 +35,16 @@
       "url": "/product/detail.html?product_no=8007",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8007_M31_dark_runway.mp4?v=1796165231",
       "raw_price": 790
+    },
+    {
+      "product_no": 7912,
+      "model_id": "M31",
+      "brand": "BASKET",
+      "name": "BASKET 葉子大學T (3色)",
+      "price": "NT$1,383",
+      "url": "/product/detail.html?product_no=7912",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7912_M31_dark_runway.mp4?v=1796176044",
+      "raw_price": 1383
     },
     {
       "product_no": 7972,
@@ -137,16 +137,6 @@
       "raw_price": 1136
     },
     {
-      "product_no": 7519,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 親膚內刷毛立體抽繩束口棉褲 (3色)",
-      "price": "NT$1,852",
-      "url": "/product/detail.html?product_no=7519",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7519_M46_dark_runway.mp4",
-      "raw_price": 1852
-    },
-    {
       "product_no": 7936,
       "model_id": "M25",
       "brand": "LAKE",
@@ -155,6 +145,16 @@
       "url": "/product/detail.html?product_no=7936",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7936_M25_dark_runway.mp4?v=1796165231",
       "raw_price": 1655
+    },
+    {
+      "product_no": 7519,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 親膚內刷毛立體抽繩束口棉褲 (3色)",
+      "price": "NT$1,852",
+      "url": "/product/detail.html?product_no=7519",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7519_M46_dark_runway.mp4",
+      "raw_price": 1852
     },
     {
       "product_no": 7979,
@@ -1846,7 +1846,7 @@
           "product_no": 7381,
           "name": "ATOFF Archive 經典直筒丹寧牛仔褲 (單色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261023/00be5361357759de88f066243c7412ce.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261211/c1cd10f67a6ae3991e89602849e20d60.jpg",
           "raw_price": 1778,
           "member_price": 1690,
           "member_group_dc": "T",
@@ -2186,7 +2186,7 @@
           "product_no": 7381,
           "name": "ATOFF Archive 經典直筒丹寧牛仔褲 (單色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261023/00be5361357759de88f066243c7412ce.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261211/c1cd10f67a6ae3991e89602849e20d60.jpg",
           "raw_price": 1778,
           "member_price": 1690,
           "member_group_dc": "T",
@@ -2960,7 +2960,7 @@
           "product_no": 7848,
           "name": "SOAP & WATER Caroline 優雅環保皮草外套 (單色)",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261029/1b1ae3f53ad16df956b17b9b7deaca9d.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261211/ad53aa41c8419118f08d8edfa2cc358f.jpg",
           "raw_price": 6272,
           "member_price": 5959,
           "member_group_dc": "T",
@@ -3928,7 +3928,7 @@
           "product_no": 7848,
           "name": "SOAP & WATER Caroline 優雅環保皮草外套 (單色)",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261029/1b1ae3f53ad16df956b17b9b7deaca9d.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261211/ad53aa41c8419118f08d8edfa2cc358f.jpg",
           "raw_price": 6272,
           "member_price": 5959,
           "member_group_dc": "T",
@@ -4830,7 +4830,7 @@
           "product_no": 7834,
           "name": "BASKET French 法式柔膚高領上衣 (5色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261026/7546637f1e677f87b2c32b7ceb7382e5.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261211/b6d0837c4a30dca910dfc6828c05d132.jpg",
           "raw_price": 988,
           "member_price": 939,
           "member_group_dc": "T",
@@ -6097,13 +6097,13 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-11T23:15:09+09:00",
+    "synced_at_kst": "2026-12-11T23:30:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
       7823,
-      7912,
       8007,
+      7912,
       7972,
       7975,
       8005,
@@ -6114,8 +6114,8 @@
       7852,
       8002,
       7714,
-      7519,
       7936,
+      7519,
       7979,
       7952,
       7424,
