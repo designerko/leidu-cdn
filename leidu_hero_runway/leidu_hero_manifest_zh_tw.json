@@ -147,16 +147,6 @@
       "raw_price": 1655
     },
     {
-      "product_no": 8015,
-      "model_id": "M72",
-      "brand": "UNDERSON",
-      "name": "UNDERSON 迷霧深V領上衣 (2色)",
-      "price": "NT$1,012",
-      "url": "/product/detail.html?product_no=8015",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8015_M72_dark_runway.mp4?v=1796596800107",
-      "raw_price": 1012
-    },
-    {
       "product_no": 7979,
       "model_id": "M57",
       "brand": "LONDONFLAT",
@@ -165,6 +155,16 @@
       "url": "/product/detail.html?product_no=7979",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7979_M57_dark_runway.mp4?v=1796683200174",
       "raw_price": 1926
+    },
+    {
+      "product_no": 8015,
+      "model_id": "M72",
+      "brand": "UNDERSON",
+      "name": "UNDERSON 迷霧深V領上衣 (2色)",
+      "price": "NT$1,012",
+      "url": "/product/detail.html?product_no=8015",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8015_M72_dark_runway.mp4?v=1796596800107",
+      "raw_price": 1012
     },
     {
       "product_no": 7335,
@@ -6152,7 +6152,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-11T15:15:09+09:00",
+    "synced_at_kst": "2026-12-11T15:30:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -6170,9 +6170,9 @@
       7714,
       7519,
       7936,
+      7979,
       7999,
       8015,
-      7979,
       7424,
       7335,
       7324,
