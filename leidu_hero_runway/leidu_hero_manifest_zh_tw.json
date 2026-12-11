@@ -227,24 +227,24 @@
       "raw_price": 1408
     },
     {
-      "product_no": 7942,
-      "model_id": "M31",
-      "brand": "BASKET",
-      "name": "BASKET Prep 長裙 (2色)",
-      "price": "NT$1,185",
-      "url": "/product/detail.html?product_no=7942",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7942_M31_dark_runway.mp4",
-      "raw_price": 1185
+      "product_no": 7882,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 莫斯牛仔褲 (1色)",
+      "price": "NT$2,000",
+      "url": "/product/detail.html?product_no=7882",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7882_M46_dark_runway.mp4?v=1796078849",
+      "raw_price": 2000
     },
     {
-      "product_no": 7726,
-      "model_id": "M57",
-      "brand": "LONDONFLAT",
-      "name": "LONDONFLAT V領單面針織T恤 (3色)",
-      "price": "NT$1,383",
-      "url": "/product/detail.html?product_no=7726",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7726_M57_dark_runway.mp4?v=1796184214",
-      "raw_price": 1383
+      "product_no": 7937,
+      "model_id": "M27",
+      "brand": "ATOFF",
+      "name": "ATOFF 鄉村小屋T恤 (3色)",
+      "price": "NT$1,259",
+      "url": "/product/detail.html?product_no=7937",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7937_M27_dark_runway.mp4",
+      "raw_price": 1259
     }
   ],
   "banners": [
@@ -2807,7 +2807,7 @@
           "product_no": 7788,
           "name": "NUESE Baird 質感剪裁環保皮草夾克 (單色)",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261211/9bff71755efc8f6505558e4abfc89c58.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261211/6441995a3d9fb1b9a30a7558b0d56a3f.jpg",
           "raw_price": 6667,
           "member_price": 6334,
           "member_group_dc": "T",
@@ -6152,7 +6152,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-11T15:45:08+09:00",
+    "synced_at_kst": "2026-12-11T16:00:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -6182,9 +6182,9 @@
       7710,
       7842,
       7288,
-      7718,
       7715,
-      7862
+      7862,
+      7325
     ],
     "weekly_best30_product_nos": [
       7962,
