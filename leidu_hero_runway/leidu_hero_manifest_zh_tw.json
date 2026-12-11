@@ -435,8 +435,7 @@
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7706_M31_dark_runway.mp4",
       "raw_price": 938,
       "coordi_partner_nos": [
-        7704,
-        7342
+        7704
       ]
     },
     {
@@ -1749,38 +1748,6 @@
         }
       ]
     },
-    "7342": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7706_M31_dark_runway.mp4",
-      "primary_product_no": 7706,
-      "primary_name": "BASKET Burning 柔軟高領內搭上衣 (3色)",
-      "is_with_item_shared": true,
-      "brand": "BASKET",
-      "model_id": "M31",
-      "coordi_partners": [
-        {
-          "product_no": 7706,
-          "name": "BASKET Burning 柔軟高領內搭上衣 (3色)",
-          "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261024/38b4fffedcee0b56960cddc65a2dd81e.jpg",
-          "raw_price": 938,
-          "member_price": 892,
-          "member_group_dc": "T",
-          "discount_rate": 5,
-          "url": "/product/detail.html?product_no=7706"
-        },
-        {
-          "product_no": 7704,
-          "name": "BASKET Salty 復古燈芯絨寬褲 (3色)",
-          "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261024/46c5938ab0b5fa9e06d5bf1b3407b84e.jpg",
-          "raw_price": 2124,
-          "member_price": 2018,
-          "member_group_dc": "T",
-          "discount_rate": 5,
-          "url": "/product/detail.html?product_no=7704"
-        }
-      ]
-    },
     "7343": {
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7697_M27_dark_runway.mp4?v=1795783714",
       "primary_product_no": 7697,
@@ -2458,17 +2425,6 @@
       "model_id": "M31",
       "coordi_partners": [
         {
-          "product_no": 7342,
-          "name": "BASKET Mento 質感剪裁粗花呢短外套 (3色)",
-          "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261023/c8b44619087c9847b25238530855535c.jpg",
-          "raw_price": 3111,
-          "member_price": 2956,
-          "member_group_dc": "T",
-          "discount_rate": 5,
-          "url": "/product/detail.html?product_no=7342"
-        },
-        {
           "product_no": 7706,
           "name": "BASKET Burning 柔軟高領內搭上衣 (3色)",
           "role_label": "INNER · TOP",
@@ -2489,17 +2445,6 @@
       "brand": "BASKET",
       "model_id": "M31",
       "coordi_partners": [
-        {
-          "product_no": 7342,
-          "name": "BASKET Mento 質感剪裁粗花呢短外套 (3色)",
-          "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261023/c8b44619087c9847b25238530855535c.jpg",
-          "raw_price": 3111,
-          "member_price": 2956,
-          "member_group_dc": "T",
-          "discount_rate": 5,
-          "url": "/product/detail.html?product_no=7342"
-        },
         {
           "product_no": 7704,
           "name": "BASKET Salty 復古燈芯絨寬褲 (3色)",
@@ -6152,7 +6097,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-11T17:00:08+09:00",
+    "synced_at_kst": "2026-12-11T17:15:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -6222,7 +6167,7 @@
     "guard_padded_count": 0,
     "main_items_count": 24,
     "archive_items_count": 106,
-    "pdp_videos_total_count": 190,
+    "pdp_videos_total_count": 189,
     "pdp_primary_nos": [
       7036,
       7335,
@@ -6335,7 +6280,6 @@
       7115,
       7180,
       7341,
-      7342,
       7343,
       7361,
       7367,
