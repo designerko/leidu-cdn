@@ -2122,7 +2122,7 @@
           "product_no": 7423,
           "name": "BRUNCH Winter 輕量保暖鋪棉背心 (4色)",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261023/99a854f0df6e22dd5d97deb87bb5648c.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/0fbb397c4db3f8d58605333f3c60c45a.jpg",
           "raw_price": 2445,
           "member_price": 2323,
           "member_group_dc": "T",
@@ -4155,9 +4155,9 @@
       "coordi_partners": [
         {
           "product_no": 7424,
-          "name": "LEIDU 自家製作女款中筒襪 (4色)",
+          "name": "LEIDU 自製女款羅紋中筒襪 (4色)",
           "role_label": "ACC",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/8815726895cf7ab90ed150e169b7bbba.png",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/b16b47cb9737decce4d3a47b1541dfe8.png",
           "raw_price": 62,
           "member_price": 59,
           "member_group_dc": "T",
@@ -6097,7 +6097,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-12T04:00:09+09:00",
+    "synced_at_kst": "2026-12-12T04:30:08+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
