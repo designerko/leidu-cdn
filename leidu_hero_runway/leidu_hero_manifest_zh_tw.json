@@ -2731,7 +2731,7 @@
           "product_no": 7773,
           "name": "UNDERSON 細緻蕾絲連身洋裝 (2色)",
           "role_label": "DRESS",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261024/3c6714f5d5b66573d81589266f3f4dc9.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/1e4b23c71c0487f9dcd5d3777e883e3c.jpg",
           "raw_price": 864,
           "member_price": 821,
           "member_group_dc": "T",
@@ -3544,9 +3544,9 @@
       "coordi_partners": [
         {
           "product_no": 7824,
-          "name": "BRUNCH 米莉皮草外套 (2色)",
+          "name": "BRUNCH (2色)",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/9a6fbd5f0471d8d49d07ef79e742fb3f.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/218c7fbceb9902778a410302e7cf0ca8.jpg",
           "raw_price": 5877,
           "member_price": 5584,
           "member_group_dc": "T",
@@ -3608,9 +3608,9 @@
       "coordi_partners": [
         {
           "product_no": 7824,
-          "name": "BRUNCH 米莉皮草外套 (2色)",
+          "name": "BRUNCH (2色)",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/9a6fbd5f0471d8d49d07ef79e742fb3f.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/218c7fbceb9902778a410302e7cf0ca8.jpg",
           "raw_price": 5877,
           "member_price": 5584,
           "member_group_dc": "T",
@@ -3999,7 +3999,7 @@
           "product_no": 7825,
           "name": "BRUNCH 插肩袖T恤 (3色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261211/5e66e1d2404b93f4495ebd4240f51c00.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/5aa14119a1c6f1e0b0a234c1d0eaddb1.jpg",
           "raw_price": 1408,
           "member_price": 1338,
           "member_group_dc": "T",
@@ -4080,9 +4080,9 @@
       "coordi_partners": [
         {
           "product_no": 7824,
-          "name": "BRUNCH 米莉皮草外套 (2色)",
+          "name": "BRUNCH (2色)",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/9a6fbd5f0471d8d49d07ef79e742fb3f.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/218c7fbceb9902778a410302e7cf0ca8.jpg",
           "raw_price": 5877,
           "member_price": 5584,
           "member_group_dc": "T",
@@ -4608,7 +4608,7 @@
           "product_no": 7825,
           "name": "BRUNCH 插肩袖T恤 (3色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261211/5e66e1d2404b93f4495ebd4240f51c00.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/5aa14119a1c6f1e0b0a234c1d0eaddb1.jpg",
           "raw_price": 1408,
           "member_price": 1338,
           "member_group_dc": "T",
@@ -6097,7 +6097,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-12T11:00:09+09:00",
+    "synced_at_kst": "2026-12-12T11:15:08+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
