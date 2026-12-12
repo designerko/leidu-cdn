@@ -3882,7 +3882,7 @@
           "product_no": 7950,
           "name": "솝앤워터 몹 티셔츠",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261119/719b8566ce81c5f04210feeb272f7e3a.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/3e16a34067d1ce81d6ef6c1292b5aae0.jpg",
           "raw_price": 62000,
           "member_price": 54560,
           "member_group_dc": "T",
@@ -4306,7 +4306,7 @@
           "product_no": 7813,
           "name": "누즈 퍼머플러",
           "role_label": "ACC",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261026/dda67ca0033944bb023417ad7843278c.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/0efad1a45090d1efbf78d48402578891.jpg",
           "raw_price": 49000,
           "member_price": 43120,
           "member_group_dc": "T",
@@ -5615,7 +5615,7 @@
           "product_no": 7835,
           "name": "바스켓 그로우스트라이프- 티셔츠",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261026/9f42c64643991af78f131e81eb9f303c.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/3690ee29260e9cefe5a8c338c490de8f.jpg",
           "raw_price": 67000,
           "member_price": 58960,
           "member_group_dc": "T",
@@ -6143,7 +6143,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-12T16:15:09+09:00",
+    "synced_at_kst": "2026-12-12T16:45:09+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
