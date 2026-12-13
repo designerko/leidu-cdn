@@ -227,16 +227,6 @@
       "raw_price": 1012
     },
     {
-      "product_no": 7942,
-      "model_id": "M31",
-      "brand": "BASKET",
-      "name": "BASKET Prep 長裙 (2色)",
-      "price": "NT$1,185",
-      "url": "/product/detail.html?product_no=7942",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7942_M31_dark_runway.mp4",
-      "raw_price": 1185
-    },
-    {
       "product_no": 7937,
       "model_id": "M27",
       "brand": "ATOFF",
@@ -245,6 +235,16 @@
       "url": "/product/detail.html?product_no=7937",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7937_M27_dark_runway.mp4",
       "raw_price": 1259
+    },
+    {
+      "product_no": 7942,
+      "model_id": "M31",
+      "brand": "BASKET",
+      "name": "BASKET Prep 長裙 (2色)",
+      "price": "NT$1,185",
+      "url": "/product/detail.html?product_no=7942",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7942_M31_dark_runway.mp4",
+      "raw_price": 1185
     }
   ],
   "banners": [
@@ -6097,7 +6097,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-13T22:30:10+09:00",
+    "synced_at_kst": "2026-12-13T22:45:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
