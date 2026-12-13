@@ -57,16 +57,6 @@
       "raw_price": 1333
     },
     {
-      "product_no": 7975,
-      "model_id": "M27",
-      "brand": "ATOFF",
-      "name": "ATOFF Tory 內刷毛保暖圓領T恤 (4色)",
-      "price": "NT$864",
-      "url": "/product/detail.html?product_no=7975",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7975_M27_dark_runway.mp4?v=1796176044",
-      "raw_price": 864
-    },
-    {
       "product_no": 7858,
       "model_id": "M46",
       "brand": "BRUNCH",
@@ -75,6 +65,16 @@
       "url": "/product/detail.html?product_no=7858",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7858_M46_dark_runway.mp4?v=1796078849",
       "raw_price": 1333
+    },
+    {
+      "product_no": 7975,
+      "model_id": "M27",
+      "brand": "ATOFF",
+      "name": "ATOFF Tory 內刷毛保暖圓領T恤 (4色)",
+      "price": "NT$864",
+      "url": "/product/detail.html?product_no=7975",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7975_M27_dark_runway.mp4?v=1796176044",
+      "raw_price": 864
     },
     {
       "product_no": 7918,
@@ -1622,7 +1622,7 @@
           "product_no": 7876,
           "name": "SOAP & WATER Apoll 質感剪裁環保皮草外套 (單色)",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/fee4bcf7ad8207e905c2c3e878160937.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/8fd8454af8f856e025bc19717bac2928.jpg",
           "raw_price": 6124,
           "member_price": 5818,
           "member_group_dc": "T",
@@ -3222,7 +3222,7 @@
           "product_no": 7889,
           "name": "BRUNCH Molly 質感剪裁環保皮草外套 (2色)",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/58e6f41f066cc676a1697efc61a121df.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/d2e224cc38279218b035993e39cb5258.jpg",
           "raw_price": 7507,
           "member_price": 7132,
           "member_group_dc": "T",
@@ -3557,7 +3557,7 @@
           "product_no": 7889,
           "name": "BRUNCH Molly 質感剪裁環保皮草外套 (2色)",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/58e6f41f066cc676a1697efc61a121df.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/d2e224cc38279218b035993e39cb5258.jpg",
           "raw_price": 7507,
           "member_price": 7132,
           "member_group_dc": "T",
@@ -3632,7 +3632,7 @@
           "product_no": 7889,
           "name": "BRUNCH Molly 質感剪裁環保皮草外套 (2色)",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/58e6f41f066cc676a1697efc61a121df.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/d2e224cc38279218b035993e39cb5258.jpg",
           "raw_price": 7507,
           "member_price": 7132,
           "member_group_dc": "T",
@@ -6097,7 +6097,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-13T23:45:09+09:00",
+    "synced_at_kst": "2026-12-14T00:15:12+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -6105,9 +6105,9 @@
       7912,
       7972,
       7823,
+      7858,
       7973,
       7975,
-      7858,
       7918,
       8005,
       8000,
