@@ -3430,7 +3430,7 @@
           "product_no": 7999,
           "name": "어토프 빌즈 스커트",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/ab38dc9b4b0e29eea091b3c7ebbfa0b8.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/5926e90d9acd7f7b0243176e56580a5a.jpg",
           "raw_price": 59000,
           "member_price": 51920,
           "member_group_dc": "T",
@@ -4035,7 +4035,7 @@
           "product_no": 7971,
           "name": "누즈 빌런 팬츠(기모)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/bb81a670759983360ba2342daf7c2c18.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/8aa0669fc9169cabd39b7473790865fd.jpg",
           "raw_price": 89000,
           "member_price": 78320,
           "member_group_dc": "T",
@@ -5192,7 +5192,7 @@
           "product_no": 7999,
           "name": "어토프 빌즈 스커트",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/ab38dc9b4b0e29eea091b3c7ebbfa0b8.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/5926e90d9acd7f7b0243176e56580a5a.jpg",
           "raw_price": 59000,
           "member_price": 51920,
           "member_group_dc": "T",
@@ -6143,7 +6143,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-14T16:00:09+09:00",
+    "synced_at_kst": "2026-12-14T16:15:09+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
