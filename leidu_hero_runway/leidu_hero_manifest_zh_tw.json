@@ -17,16 +17,6 @@
       "raw_price": 1087
     },
     {
-      "product_no": 8007,
-      "model_id": "M31",
-      "brand": "BASKET",
-      "name": "BASKET Pepper 高領T恤 (2色)",
-      "price": "NT$790",
-      "url": "/product/detail.html?product_no=8007",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8007_M31_dark_runway.mp4?v=1796165231",
-      "raw_price": 790
-    },
-    {
       "product_no": 7972,
       "model_id": "M27",
       "brand": "ATOFF",
@@ -35,6 +25,16 @@
       "url": "/product/detail.html?product_no=7972",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7972_M27_dark_runway.mp4?v=1796345684473",
       "raw_price": 988
+    },
+    {
+      "product_no": 8007,
+      "model_id": "M31",
+      "brand": "BASKET",
+      "name": "BASKET Pepper 高領T恤 (2色)",
+      "price": "NT$790",
+      "url": "/product/detail.html?product_no=8007",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8007_M31_dark_runway.mp4?v=1796165231",
+      "raw_price": 790
     },
     {
       "product_no": 7912,
@@ -77,16 +77,6 @@
       "raw_price": 864
     },
     {
-      "product_no": 8005,
-      "model_id": "M31",
-      "brand": "BASKET",
-      "name": "BASKET 摺褶保暖褲 (2色)",
-      "price": "NT$988",
-      "url": "/product/detail.html?product_no=8005",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8005_M31_dark_runway.mp4?v=1796165231",
-      "raw_price": 988
-    },
-    {
       "product_no": 7918,
       "model_id": "M46",
       "brand": "BRUNCH",
@@ -95,6 +85,16 @@
       "url": "/product/detail.html?product_no=7918",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7918_M46_dark_runway.mp4?v=1795657380",
       "raw_price": 1087
+    },
+    {
+      "product_no": 8005,
+      "model_id": "M31",
+      "brand": "BASKET",
+      "name": "BASKET 摺褶保暖褲 (2色)",
+      "price": "NT$988",
+      "url": "/product/detail.html?product_no=8005",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8005_M31_dark_runway.mp4?v=1796165231",
+      "raw_price": 988
     },
     {
       "product_no": 8000,
@@ -1643,7 +1643,7 @@
           "product_no": 7717,
           "name": "SOAP & WATER Cloud 雲朵感輕柔寬褲 (3色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/4d19bc8164418be32ffa127d234b51ab.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/0bf25cd23af45124d1f4125f47ca44c1.jpg",
           "raw_price": 2173,
           "member_price": 2065,
           "member_group_dc": "T",
@@ -4714,7 +4714,7 @@
           "product_no": 7936,
           "name": "LAKE Saint 親膚柔暖質感針織毛衣 (6色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261213/dbde1b29dccd19563d9af2f5f60c0807.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/0968b408651c3986356752e907b6f2c3.jpg",
           "raw_price": 1655,
           "member_price": 1573,
           "member_group_dc": "T",
@@ -6097,19 +6097,19 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-14T14:30:09+09:00",
+    "synced_at_kst": "2026-12-14T14:45:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
-      8007,
       7972,
+      8007,
       7912,
       7823,
       7973,
       7858,
       7975,
-      8005,
       7918,
+      8005,
       8000,
       7852,
       8002,
