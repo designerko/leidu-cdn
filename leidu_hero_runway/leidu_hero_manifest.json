@@ -3882,7 +3882,7 @@
           "product_no": 7950,
           "name": "솝앤워터 몹 티셔츠",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/73a8454f75e43537626c0ff9a1690ac5.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/2a42379851305ffe387bfbfb76e0a37b.jpg",
           "raw_price": 62000,
           "member_price": 54560,
           "member_group_dc": "T",
@@ -5895,7 +5895,7 @@
           "product_no": 8018,
           "name": "솝앤워터 나타 슬리브리스",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/a01cec871927ecc55220732c64c247a3.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/7fe114d1c49762699884bb466697f6f6.jpg",
           "raw_price": 72000,
           "member_price": 63360,
           "member_group_dc": "T",
@@ -5916,7 +5916,7 @@
           "product_no": 8019,
           "name": "솝앤워터 9부 팬츠",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/16b7b2c4662f94deb02fe5b180679485.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/b9244126100fdd12d6b714e15fa2855b.jpg",
           "raw_price": 94000,
           "member_price": 82720,
           "member_group_dc": "T",
@@ -6143,7 +6143,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-14T11:00:09+09:00",
+    "synced_at_kst": "2026-12-14T11:15:09+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
