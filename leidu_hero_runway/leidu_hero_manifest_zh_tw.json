@@ -17,16 +17,6 @@
       "raw_price": 1087
     },
     {
-      "product_no": 7972,
-      "model_id": "M27",
-      "brand": "ATOFF",
-      "name": "ATOFF Bell 親膚柔暖高領打底上衣 (2色)",
-      "price": "NT$988",
-      "url": "/product/detail.html?product_no=7972",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7972_M27_dark_runway.mp4?v=1796345684473",
-      "raw_price": 988
-    },
-    {
       "product_no": 8007,
       "model_id": "M31",
       "brand": "BASKET",
@@ -35,6 +25,16 @@
       "url": "/product/detail.html?product_no=8007",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8007_M31_dark_runway.mp4?v=1796165231",
       "raw_price": 790
+    },
+    {
+      "product_no": 7972,
+      "model_id": "M27",
+      "brand": "ATOFF",
+      "name": "ATOFF Bell 親膚柔暖高領打底上衣 (2色)",
+      "price": "NT$988",
+      "url": "/product/detail.html?product_no=7972",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7972_M27_dark_runway.mp4?v=1796345684473",
+      "raw_price": 988
     },
     {
       "product_no": 7912,
@@ -107,16 +107,6 @@
       "raw_price": 1383
     },
     {
-      "product_no": 8002,
-      "model_id": "M31",
-      "brand": "BASKET",
-      "name": "BASKET Clay 半身裙 (2色)",
-      "price": "NT$1,531",
-      "url": "/product/detail.html?product_no=8002",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8002_M31_dark_runway.mp4?v=1796251764",
-      "raw_price": 1531
-    },
-    {
       "product_no": 7852,
       "model_id": "M46",
       "brand": "BRUNCH",
@@ -125,6 +115,16 @@
       "url": "/product/detail.html?product_no=7852",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7852_M46_dark_runway.mp4?v=1795783261",
       "raw_price": 1803
+    },
+    {
+      "product_no": 8002,
+      "model_id": "M31",
+      "brand": "BASKET",
+      "name": "BASKET Clay 半身裙 (2色)",
+      "price": "NT$1,531",
+      "url": "/product/detail.html?product_no=8002",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8002_M31_dark_runway.mp4?v=1796251764",
+      "raw_price": 1531
     },
     {
       "product_no": 7714,
@@ -157,14 +157,14 @@
       "raw_price": 1655
     },
     {
-      "product_no": 7969,
-      "model_id": "M25",
-      "brand": "LAKE",
-      "name": "LAKE 艾蕾褲款 (4色)",
-      "price": "NT$1,284",
-      "url": "/product/detail.html?product_no=7969",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7969_M25_dark_runway.mp4?v=1795661484",
-      "raw_price": 1284
+      "product_no": 8015,
+      "model_id": "M72",
+      "brand": "UNDERSON",
+      "name": "UNDERSON 迷霧深V領上衣 (2色)",
+      "price": "NT$1,012",
+      "url": "/product/detail.html?product_no=8015",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8015_M72_dark_runway.mp4?v=1796596800107",
+      "raw_price": 1012
     },
     {
       "product_no": 7335,
@@ -197,14 +197,14 @@
       "raw_price": 1926
     },
     {
-      "product_no": 8015,
-      "model_id": "M72",
-      "brand": "UNDERSON",
-      "name": "UNDERSON 迷霧深V領上衣 (2色)",
-      "price": "NT$1,012",
-      "url": "/product/detail.html?product_no=8015",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8015_M72_dark_runway.mp4?v=1796596800107",
-      "raw_price": 1012
+      "product_no": 7969,
+      "model_id": "M25",
+      "brand": "LAKE",
+      "name": "LAKE 艾蕾褲款 (4色)",
+      "price": "NT$1,284",
+      "url": "/product/detail.html?product_no=7969",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7969_M25_dark_runway.mp4?v=1795661484",
+      "raw_price": 1284
     },
     {
       "product_no": 7952,
@@ -5351,7 +5351,7 @@
           "product_no": 7971,
           "name": "NUESE Villain 保暖內刷毛落地寬褲 (2色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/bb81a670759983360ba2342daf7c2c18.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/8aa0669fc9169cabd39b7473790865fd.jpg",
           "raw_price": 2198,
           "member_price": 2089,
           "member_group_dc": "T",
@@ -5393,7 +5393,7 @@
           "product_no": 7999,
           "name": "ATOFF Bills 半身裙 (1色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/ab38dc9b4b0e29eea091b3c7ebbfa0b8.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/5926e90d9acd7f7b0243176e56580a5a.jpg",
           "raw_price": 1457,
           "member_price": 1385,
           "member_group_dc": "T",
@@ -5849,7 +5849,7 @@
           "product_no": 7999,
           "name": "ATOFF Bills 半身裙 (1色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/ab38dc9b4b0e29eea091b3c7ebbfa0b8.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/5926e90d9acd7f7b0243176e56580a5a.jpg",
           "raw_price": 1457,
           "member_price": 1385,
           "member_group_dc": "T",
@@ -6097,12 +6097,12 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-14T16:00:09+09:00",
+    "synced_at_kst": "2026-12-14T16:15:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
-      7972,
       8007,
+      7972,
       7912,
       7823,
       7858,
@@ -6111,13 +6111,13 @@
       8005,
       7918,
       8000,
-      8002,
       7852,
+      8002,
       7988,
       7714,
       7519,
       7936,
-      7969,
+      8015,
       7424,
       7335,
       7324,
