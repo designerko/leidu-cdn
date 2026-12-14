@@ -77,16 +77,6 @@
       "raw_price": 864
     },
     {
-      "product_no": 8000,
-      "model_id": "M27",
-      "brand": "ATOFF",
-      "name": "ATOFF Ever 連帽T恤 (2色)",
-      "price": "NT$1,383",
-      "url": "/product/detail.html?product_no=8000",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8000_M27_dark_runway.mp4?v=1796251764",
-      "raw_price": 1383
-    },
-    {
       "product_no": 7852,
       "model_id": "M46",
       "brand": "BRUNCH",
@@ -115,6 +105,16 @@
       "url": "/product/detail.html?product_no=8005",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8005_M31_dark_runway.mp4?v=1796165231",
       "raw_price": 988
+    },
+    {
+      "product_no": 8000,
+      "model_id": "M27",
+      "brand": "ATOFF",
+      "name": "ATOFF Ever 連帽T恤 (2色)",
+      "price": "NT$1,383",
+      "url": "/product/detail.html?product_no=8000",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8000_M27_dark_runway.mp4?v=1796251764",
+      "raw_price": 1383
     },
     {
       "product_no": 8002,
@@ -2794,7 +2794,7 @@
           "product_no": 7783,
           "name": "NUESE 燈芯絨短褲（內刷毛）（2色）",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/83366c1d038236000b816e25ee41e090.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261215/0e2f963ba81b36854d65b4de655ff633.jpg",
           "raw_price": 1729,
           "member_price": 1643,
           "member_group_dc": "T",
@@ -6097,7 +6097,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-15T00:00:09+09:00",
+    "synced_at_kst": "2026-12-15T00:15:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -6108,10 +6108,10 @@
       7972,
       7973,
       7975,
-      8000,
       7852,
       7918,
       8005,
+      8000,
       8002,
       7519,
       7988,
