@@ -3684,7 +3684,7 @@
           "product_no": 7975,
           "name": "어토프 토리 기모 티셔츠",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/20b74a64e18cbfef286823d36504ac9f.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/dba625dff840af255a62b1067608b383.jpg",
           "raw_price": 35000,
           "member_price": 30800,
           "member_group_dc": "T",
@@ -4715,7 +4715,7 @@
           "product_no": 7925,
           "name": "브런치 레온 스카프",
           "role_label": "ACC",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/8a270287478dc8ee54b7a24366215f82.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/f554064df3c245e269b008503c740ed0.jpg",
           "raw_price": 70000,
           "member_price": 61600,
           "member_group_dc": "T",
@@ -4779,7 +4779,7 @@
           "product_no": 7925,
           "name": "브런치 레온 스카프",
           "role_label": "ACC",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/8a270287478dc8ee54b7a24366215f82.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/f554064df3c245e269b008503c740ed0.jpg",
           "raw_price": 70000,
           "member_price": 61600,
           "member_group_dc": "T",
@@ -6143,7 +6143,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-14T20:00:12+09:00",
+    "synced_at_kst": "2026-12-14T20:15:09+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
