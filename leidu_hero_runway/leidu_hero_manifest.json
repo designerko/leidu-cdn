@@ -3705,7 +3705,7 @@
           "product_no": 7974,
           "name": "어토프 벨벳 스카프",
           "role_label": "ACC",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/b2aff0ac794e0b180a3cf0085282164d.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/2ee1fa287b18b9e95116d4186885679e.jpg",
           "raw_price": 40000,
           "member_price": 35200,
           "member_group_dc": "T",
@@ -6143,7 +6143,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-14T23:30:08+09:00",
+    "synced_at_kst": "2026-12-14T23:45:08+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
