@@ -3254,7 +3254,7 @@
           "product_no": 7882,
           "name": "BRUNCH 莫斯牛仔褲 (1色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/88ddee50c4c902d432b200aaf1f45510.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/cd3440ce23c9394bed738ed493191cd7.jpg",
           "raw_price": 2000,
           "member_price": 1900,
           "member_group_dc": "T",
@@ -4619,7 +4619,7 @@
           "product_no": 7882,
           "name": "BRUNCH 莫斯牛仔褲 (1色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/88ddee50c4c902d432b200aaf1f45510.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/cd3440ce23c9394bed738ed493191cd7.jpg",
           "raw_price": 2000,
           "member_price": 1900,
           "member_group_dc": "T",
@@ -4873,7 +4873,7 @@
           "product_no": 7943,
           "name": "BASKET And 質感環保皮草背心 (單色)",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/25b5abb3aa1106ca585211551adcbb75.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/18435f8efd97aa0262b652f6bf298e4a.jpg",
           "raw_price": 5334,
           "member_price": 5068,
           "member_group_dc": "T",
@@ -5023,7 +5023,7 @@
           "product_no": 7943,
           "name": "BASKET And 質感環保皮草背心 (單色)",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/25b5abb3aa1106ca585211551adcbb75.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/18435f8efd97aa0262b652f6bf298e4a.jpg",
           "raw_price": 5334,
           "member_price": 5068,
           "member_group_dc": "T",
@@ -6097,7 +6097,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-14T21:15:08+09:00",
+    "synced_at_kst": "2026-12-14T21:30:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -6126,10 +6126,10 @@
       7633,
       7710,
       7288,
-      7718,
       7715,
       7862,
-      7325
+      7325,
+      7525
     ],
     "weekly_best30_product_nos": [
       7962,
