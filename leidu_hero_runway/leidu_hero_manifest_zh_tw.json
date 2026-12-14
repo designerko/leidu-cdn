@@ -6065,7 +6065,7 @@
           "product_no": 8019,
           "name": "SOAP & WATER 九分褲 (1色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/37d520413c380622d255de36c1b91a8a.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/a43624af376775ec98c10fb470d3c935.jpg",
           "raw_price": 2321,
           "member_price": 2205,
           "member_group_dc": "T",
@@ -6097,7 +6097,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-14T12:30:09+09:00",
+    "synced_at_kst": "2026-12-14T12:45:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -6123,13 +6123,13 @@
       7324,
       7379,
       7706,
-      7660,
       7633,
       7710,
       7842,
       7288,
       7715,
-      7862
+      7862,
+      7325
     ],
     "weekly_best30_product_nos": [
       7962,
