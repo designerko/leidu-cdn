@@ -17,16 +17,6 @@
       "raw_price": 1087
     },
     {
-      "product_no": 8007,
-      "model_id": "M31",
-      "brand": "BASKET",
-      "name": "BASKET Pepper 高領T恤 (2色)",
-      "price": "NT$790",
-      "url": "/product/detail.html?product_no=8007",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8007_M31_dark_runway.mp4?v=1796165231",
-      "raw_price": 790
-    },
-    {
       "product_no": 7912,
       "model_id": "M31",
       "brand": "BASKET",
@@ -45,6 +35,16 @@
       "url": "/product/detail.html?product_no=7823",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7823_M25_dark_runway.mp4",
       "raw_price": 1333
+    },
+    {
+      "product_no": 8007,
+      "model_id": "M31",
+      "brand": "BASKET",
+      "name": "BASKET Pepper 高領T恤 (2色)",
+      "price": "NT$790",
+      "url": "/product/detail.html?product_no=8007",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8007_M31_dark_runway.mp4?v=1796165231",
+      "raw_price": 790
     },
     {
       "product_no": 7858,
@@ -4809,7 +4809,7 @@
           "product_no": 7935,
           "name": "NUESE 單釦T恤 (3色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261215/16678ed27d7dabef1da05c8fb4a1a74d.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261215/70ff934e2c56ededeeacda93437d5f4f.jpg",
           "raw_price": 1087,
           "member_price": 1033,
           "member_group_dc": "T",
@@ -6097,13 +6097,13 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-15T03:00:08+09:00",
+    "synced_at_kst": "2026-12-15T03:15:08+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
-      8007,
       7912,
       7823,
+      8007,
       7858,
       7972,
       7973,
