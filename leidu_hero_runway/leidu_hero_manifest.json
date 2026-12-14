@@ -3430,7 +3430,7 @@
           "product_no": 7999,
           "name": "어토프 빌즈 스커트",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261215/f75594d7c462313c42be25c514faa654.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261215/1dd3eb5aca0fe64c6e7c72070e852be2.jpg",
           "raw_price": 59000,
           "member_price": 51920,
           "member_group_dc": "T",
@@ -4800,7 +4800,7 @@
           "product_no": 7827,
           "name": "브런치 크루울아노락",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/5e462ee647aac984ae9171a530c648e3.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261215/1bd50791699dae9c1d9f709c3eb629c7.jpg",
           "raw_price": 121000,
           "member_price": 106480,
           "member_group_dc": "T",
@@ -5192,7 +5192,7 @@
           "product_no": 7999,
           "name": "어토프 빌즈 스커트",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261215/f75594d7c462313c42be25c514faa654.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261215/1dd3eb5aca0fe64c6e7c72070e852be2.jpg",
           "raw_price": 59000,
           "member_price": 51920,
           "member_group_dc": "T",
@@ -6143,7 +6143,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-15T02:30:08+09:00",
+    "synced_at_kst": "2026-12-15T02:45:08+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
