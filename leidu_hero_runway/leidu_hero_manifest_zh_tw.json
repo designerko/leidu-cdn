@@ -17,16 +17,6 @@
       "raw_price": 1087
     },
     {
-      "product_no": 7912,
-      "model_id": "M31",
-      "brand": "BASKET",
-      "name": "BASKET 葉子大學T (3色)",
-      "price": "NT$1,383",
-      "url": "/product/detail.html?product_no=7912",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7912_M31_dark_runway.mp4?v=1796176044",
-      "raw_price": 1383
-    },
-    {
       "product_no": 7972,
       "model_id": "M27",
       "brand": "ATOFF",
@@ -45,6 +35,16 @@
       "url": "/product/detail.html?product_no=8007",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8007_M31_dark_runway.mp4?v=1796165231",
       "raw_price": 790
+    },
+    {
+      "product_no": 7912,
+      "model_id": "M31",
+      "brand": "BASKET",
+      "name": "BASKET 葉子大學T (3色)",
+      "price": "NT$1,383",
+      "url": "/product/detail.html?product_no=7912",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7912_M31_dark_runway.mp4?v=1796176044",
+      "raw_price": 1383
     },
     {
       "product_no": 7823,
@@ -77,16 +77,6 @@
       "raw_price": 864
     },
     {
-      "product_no": 7918,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 卡夫高領T恤 (3色)",
-      "price": "NT$1,087",
-      "url": "/product/detail.html?product_no=7918",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7918_M46_dark_runway.mp4?v=1795657380",
-      "raw_price": 1087
-    },
-    {
       "product_no": 8005,
       "model_id": "M31",
       "brand": "BASKET",
@@ -95,6 +85,16 @@
       "url": "/product/detail.html?product_no=8005",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8005_M31_dark_runway.mp4?v=1796165231",
       "raw_price": 988
+    },
+    {
+      "product_no": 7918,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 卡夫高領T恤 (3色)",
+      "price": "NT$1,087",
+      "url": "/product/detail.html?product_no=7918",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7918_M46_dark_runway.mp4?v=1795657380",
+      "raw_price": 1087
     },
     {
       "product_no": 8000,
@@ -107,16 +107,6 @@
       "raw_price": 1383
     },
     {
-      "product_no": 7852,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH Low 燈芯絨褲 (3色)",
-      "price": "NT$1,803",
-      "url": "/product/detail.html?product_no=7852",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7852_M46_dark_runway.mp4?v=1795783261",
-      "raw_price": 1803
-    },
-    {
       "product_no": 8002,
       "model_id": "M31",
       "brand": "BASKET",
@@ -125,6 +115,16 @@
       "url": "/product/detail.html?product_no=8002",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8002_M31_dark_runway.mp4?v=1796251764",
       "raw_price": 1531
+    },
+    {
+      "product_no": 7852,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH Low 燈芯絨褲 (3色)",
+      "price": "NT$1,803",
+      "url": "/product/detail.html?product_no=7852",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7852_M46_dark_runway.mp4?v=1795783261",
+      "raw_price": 1803
     },
     {
       "product_no": 7714,
@@ -137,16 +137,6 @@
       "raw_price": 1136
     },
     {
-      "product_no": 7936,
-      "model_id": "M25",
-      "brand": "LAKE",
-      "name": "LAKE Saint 親膚柔暖質感針織毛衣 (6色)",
-      "price": "NT$1,655",
-      "url": "/product/detail.html?product_no=7936",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7936_M25_dark_runway.mp4?v=1796165231",
-      "raw_price": 1655
-    },
-    {
       "product_no": 7519,
       "model_id": "M46",
       "brand": "BRUNCH",
@@ -157,14 +147,24 @@
       "raw_price": 1852
     },
     {
-      "product_no": 7952,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 慵懶寬鬆休閒大學T (3色)",
-      "price": "NT$1,408",
-      "url": "/product/detail.html?product_no=7952",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7952_M46_dark_runway.mp4?v=1795783261",
-      "raw_price": 1408
+      "product_no": 7936,
+      "model_id": "M25",
+      "brand": "LAKE",
+      "name": "LAKE Saint 親膚柔暖質感針織毛衣 (6色)",
+      "price": "NT$1,655",
+      "url": "/product/detail.html?product_no=7936",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7936_M25_dark_runway.mp4?v=1796165231",
+      "raw_price": 1655
+    },
+    {
+      "product_no": 7969,
+      "model_id": "M25",
+      "brand": "LAKE",
+      "name": "LAKE 艾蕾褲款 (4色)",
+      "price": "NT$1,284",
+      "url": "/product/detail.html?product_no=7969",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7969_M25_dark_runway.mp4?v=1795661484",
+      "raw_price": 1284
     },
     {
       "product_no": 7335,
@@ -207,14 +207,14 @@
       "raw_price": 1926
     },
     {
-      "product_no": 7969,
-      "model_id": "M25",
-      "brand": "LAKE",
-      "name": "LAKE 艾蕾褲款 (4色)",
-      "price": "NT$1,284",
-      "url": "/product/detail.html?product_no=7969",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7969_M25_dark_runway.mp4?v=1795661484",
-      "raw_price": 1284
+      "product_no": 7952,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 慵懶寬鬆休閒大學T (3色)",
+      "price": "NT$1,408",
+      "url": "/product/detail.html?product_no=7952",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7952_M46_dark_runway.mp4?v=1795783261",
+      "raw_price": 1408
     },
     {
       "product_no": 8015,
@@ -4157,7 +4157,7 @@
           "product_no": 7424,
           "name": "LEIDU 自家製作女款中筒襪 (4色)",
           "role_label": "ACC",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/2d87a61342a0cd54798b23911c2a7e82.png",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/80060c1a11b4788b60d4bd436e1a3fe7.png",
           "raw_price": 62,
           "member_price": 59,
           "member_group_dc": "T",
@@ -4314,7 +4314,7 @@
           "product_no": 7912,
           "name": "BASKET 葉子大學T (3色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261213/003cea54113ac98093ae2b415e3ba66d.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/9d3970d3ecf1f4437656cc09212a5879.jpg",
           "raw_price": 1383,
           "member_price": 1314,
           "member_group_dc": "T",
@@ -4346,7 +4346,7 @@
           "product_no": 7912,
           "name": "BASKET 葉子大學T (3色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261213/003cea54113ac98093ae2b415e3ba66d.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/9d3970d3ecf1f4437656cc09212a5879.jpg",
           "raw_price": 1383,
           "member_price": 1314,
           "member_group_dc": "T",
@@ -6065,7 +6065,7 @@
           "product_no": 8019,
           "name": "SOAP & WATER 九分褲 (1色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/a43624af376775ec98c10fb470d3c935.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/a7ea05596e470c69e5b8adc69c61989a.jpg",
           "raw_price": 2321,
           "member_price": 2205,
           "member_group_dc": "T",
@@ -6097,27 +6097,27 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-14T15:15:10+09:00",
+    "synced_at_kst": "2026-12-14T15:30:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
-      7912,
       7972,
       8007,
+      7912,
       7823,
-      7973,
       7858,
+      7973,
       7975,
-      7918,
       8005,
+      7918,
       8000,
-      7852,
       8002,
+      7852,
       7988,
       7714,
-      7936,
       7519,
-      7952,
+      7936,
+      7969,
       7424,
       7335,
       7324,
