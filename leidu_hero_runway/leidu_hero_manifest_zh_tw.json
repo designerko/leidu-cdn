@@ -77,16 +77,6 @@
       "raw_price": 864
     },
     {
-      "product_no": 7918,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 卡夫高領T恤 (3色)",
-      "price": "NT$1,087",
-      "url": "/product/detail.html?product_no=7918",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7918_M46_dark_runway.mp4?v=1795657380",
-      "raw_price": 1087
-    },
-    {
       "product_no": 8005,
       "model_id": "M31",
       "brand": "BASKET",
@@ -95,6 +85,16 @@
       "url": "/product/detail.html?product_no=8005",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8005_M31_dark_runway.mp4?v=1796165231",
       "raw_price": 988
+    },
+    {
+      "product_no": 7918,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 卡夫高領T恤 (3色)",
+      "price": "NT$1,087",
+      "url": "/product/detail.html?product_no=7918",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7918_M46_dark_runway.mp4?v=1795657380",
+      "raw_price": 1087
     },
     {
       "product_no": 8000,
@@ -187,16 +187,6 @@
       "raw_price": 938
     },
     {
-      "product_no": 7842,
-      "model_id": "M27",
-      "brand": "ATOFF",
-      "name": "ATOFF Flip 質感剪裁保暖刷毛外套 (2色)",
-      "price": "NT$1,778",
-      "url": "/product/detail.html?product_no=7842",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7842_M27_dark_runway.mp4?v=1796532000136",
-      "raw_price": 1778
-    },
-    {
       "product_no": 7715,
       "model_id": "M25",
       "brand": "LAKE",
@@ -207,16 +197,6 @@
       "raw_price": 1926
     },
     {
-      "product_no": 7952,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 慵懶寬鬆休閒大學T (3色)",
-      "price": "NT$1,408",
-      "url": "/product/detail.html?product_no=7952",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7952_M46_dark_runway.mp4?v=1795783261",
-      "raw_price": 1408
-    },
-    {
       "product_no": 8015,
       "model_id": "M72",
       "brand": "UNDERSON",
@@ -225,6 +205,16 @@
       "url": "/product/detail.html?product_no=8015",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8015_M72_dark_runway.mp4?v=1796596800107",
       "raw_price": 1012
+    },
+    {
+      "product_no": 7952,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 慵懶寬鬆休閒大學T (3色)",
+      "price": "NT$1,408",
+      "url": "/product/detail.html?product_no=7952",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7952_M46_dark_runway.mp4?v=1795783261",
+      "raw_price": 1408
     },
     {
       "product_no": 7979,
@@ -245,6 +235,16 @@
       "url": "/product/detail.html?product_no=8019",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8019_M68_dark_runway.mp4?v=1797215209436",
       "raw_price": 2321
+    },
+    {
+      "product_no": 7937,
+      "model_id": "M27",
+      "brand": "ATOFF",
+      "name": "ATOFF 鄉村小屋T恤 (3色)",
+      "price": "NT$1,259",
+      "url": "/product/detail.html?product_no=7937",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7937_M27_dark_runway.mp4",
+      "raw_price": 1259
     }
   ],
   "banners": [
@@ -3254,7 +3254,7 @@
           "product_no": 7882,
           "name": "BRUNCH 莫斯牛仔褲 (1色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/d825bc6b6b64439eed47c71b7a97a503.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/88ddee50c4c902d432b200aaf1f45510.jpg",
           "raw_price": 2000,
           "member_price": 1900,
           "member_group_dc": "T",
@@ -3738,7 +3738,7 @@
           "product_no": 7904,
           "name": "ATOFF Eve 優雅傘擺長裙 (3色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261213/be8044f9c26adb1ec2c06b1ed10a4760.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/492ac037f5a50b64163043811bd341ce.jpg",
           "raw_price": 1333,
           "member_price": 1267,
           "member_group_dc": "T",
@@ -3813,7 +3813,7 @@
           "product_no": 7904,
           "name": "ATOFF Eve 優雅傘擺長裙 (3色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261213/be8044f9c26adb1ec2c06b1ed10a4760.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/492ac037f5a50b64163043811bd341ce.jpg",
           "raw_price": 1333,
           "member_price": 1267,
           "member_group_dc": "T",
@@ -4619,7 +4619,7 @@
           "product_no": 7882,
           "name": "BRUNCH 莫斯牛仔褲 (1色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/d825bc6b6b64439eed47c71b7a97a503.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/88ddee50c4c902d432b200aaf1f45510.jpg",
           "raw_price": 2000,
           "member_price": 1900,
           "member_group_dc": "T",
@@ -4735,7 +4735,7 @@
           "product_no": 7940,
           "name": "NUESE Canna 內刷毛保暖休閒長褲 (3色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261213/a9236c30bff0de14c05b611d67168094.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/472eba8b4a359715e0dbad5bc0055ca7.jpg",
           "raw_price": 2469,
           "member_price": 2346,
           "member_group_dc": "T",
@@ -4809,7 +4809,7 @@
           "product_no": 7935,
           "name": "NUESE 單釦T恤 (3色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/31332acef56a17520628fb5c7a3e05e7.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/d4d6f5e4d56c8f6eeb1d7ab84b88004b.jpg",
           "raw_price": 1087,
           "member_price": 1033,
           "member_group_dc": "T",
@@ -5096,7 +5096,7 @@
           "product_no": 7982,
           "name": "BRUNCH 刷毛半身裙 (3色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261211/a9044247fb64a46743f99e6582b6f5fa.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/04c8529e1f1784de1817d796606b32d4.jpg",
           "raw_price": 1136,
           "member_price": 1080,
           "member_group_dc": "T",
@@ -5613,7 +5613,7 @@
           "product_no": 7982,
           "name": "BRUNCH 刷毛半身裙 (3色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261211/a9044247fb64a46743f99e6582b6f5fa.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/04c8529e1f1784de1817d796606b32d4.jpg",
           "raw_price": 1136,
           "member_price": 1080,
           "member_group_dc": "T",
@@ -6097,7 +6097,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-14T15:45:09+09:00",
+    "synced_at_kst": "2026-12-14T16:00:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -6108,8 +6108,8 @@
       7858,
       7973,
       7975,
-      7918,
       8005,
+      7918,
       8000,
       8002,
       7852,
@@ -6125,11 +6125,11 @@
       7706,
       7633,
       7710,
-      7842,
       7288,
       7718,
       7715,
-      7862
+      7862,
+      7325
     ],
     "weekly_best30_product_nos": [
       7962,
