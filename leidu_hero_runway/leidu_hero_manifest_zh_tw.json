@@ -117,16 +117,6 @@
       "raw_price": 988
     },
     {
-      "product_no": 8002,
-      "model_id": "M31",
-      "brand": "BASKET",
-      "name": "BASKET Clay 半身裙 (2色)",
-      "price": "NT$1,531",
-      "url": "/product/detail.html?product_no=8002",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8002_M31_dark_runway.mp4?v=1796251764",
-      "raw_price": 1531
-    },
-    {
       "product_no": 7519,
       "model_id": "M46",
       "brand": "BRUNCH",
@@ -155,6 +145,16 @@
       "url": "/product/detail.html?product_no=8015",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8015_M72_dark_runway.mp4?v=1796596800107",
       "raw_price": 1012
+    },
+    {
+      "product_no": 8002,
+      "model_id": "M31",
+      "brand": "BASKET",
+      "name": "BASKET Clay 半身裙 (2色)",
+      "price": "NT$1,531",
+      "url": "/product/detail.html?product_no=8002",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8002_M31_dark_runway.mp4?v=1796251764",
+      "raw_price": 1531
     },
     {
       "product_no": 7335,
@@ -2877,7 +2877,7 @@
           "product_no": 7798,
           "name": "ATOFF Harbor 俐落打褶休閒寬褲 (3色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/f088bfc00da7d9bca0163c6c56b3041c.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261215/3e4863acebcc5e3596995e894b6dd977.jpg",
           "raw_price": 1655,
           "member_price": 1573,
           "member_group_dc": "T",
@@ -3505,7 +3505,7 @@
           "product_no": 7800,
           "name": "SOAP & WATER 辣椒T恤 (1色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261213/49d5de42a4bbf7a678b7493ec4f107a6.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261215/d8ff716bb5c275737def38cf4ee7b409.jpg",
           "raw_price": 1383,
           "member_price": 1314,
           "member_group_dc": "T",
@@ -3939,7 +3939,7 @@
           "product_no": 7800,
           "name": "SOAP & WATER 辣椒T恤 (1色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261213/49d5de42a4bbf7a678b7493ec4f107a6.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261215/d8ff716bb5c275737def38cf4ee7b409.jpg",
           "raw_price": 1383,
           "member_price": 1314,
           "member_group_dc": "T",
@@ -5085,7 +5085,7 @@
           "product_no": 7983,
           "name": "BRUNCH Nova V領針織上衣 (5色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261215/2607383ee9701efa4c675d0fb8f9a742.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261215/a84d07ab57cac4e978fd38e2597ed312.jpg",
           "raw_price": 2272,
           "member_price": 2159,
           "member_group_dc": "T",
@@ -5207,7 +5207,7 @@
           "product_no": 7963,
           "name": "UNDERSON Lua 舒適垂墜棉質寬褲 (2色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/66f42412f4686a39ebdfd4950b7aa722.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261215/3c79aa4a4c9db7307176403b921b0c1d.jpg",
           "raw_price": 1926,
           "member_price": 1830,
           "member_group_dc": "T",
@@ -5581,7 +5581,7 @@
           "product_no": 7983,
           "name": "BRUNCH Nova V領針織上衣 (5色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261215/2607383ee9701efa4c675d0fb8f9a742.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261215/a84d07ab57cac4e978fd38e2597ed312.jpg",
           "raw_price": 2272,
           "member_price": 2159,
           "member_group_dc": "T",
@@ -6097,7 +6097,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-15T22:00:09+09:00",
+    "synced_at_kst": "2026-12-15T22:15:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -6114,10 +6114,10 @@
       8005,
       7988,
       7983,
-      8002,
       7519,
       7714,
       8015,
+      8002,
       7424,
       7335,
       7324,
