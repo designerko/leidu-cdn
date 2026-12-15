@@ -3462,7 +3462,7 @@
           "product_no": 8000,
           "name": "어토프 에버 후드 티셔츠",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/dfa430ed9a6a359a0d71a2e7fdfc2099.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261215/d49e7ca224af6e0a3278dc9b54652806.jpg",
           "raw_price": 56000,
           "member_price": 49280,
           "member_group_dc": "T",
@@ -6143,7 +6143,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-15T12:00:09+09:00",
+    "synced_at_kst": "2026-12-15T12:30:09+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
