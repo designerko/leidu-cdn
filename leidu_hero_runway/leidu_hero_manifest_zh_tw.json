@@ -217,16 +217,6 @@
       "raw_price": 988
     },
     {
-      "product_no": 7882,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 莫斯牛仔褲 (1色)",
-      "price": "NT$2,000",
-      "url": "/product/detail.html?product_no=7882",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7882_M46_dark_runway.mp4?v=1796078849",
-      "raw_price": 2000
-    },
-    {
       "product_no": 7952,
       "model_id": "M46",
       "brand": "BRUNCH",
@@ -245,6 +235,16 @@
       "url": "/product/detail.html?product_no=7937",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7937_M27_dark_runway.mp4",
       "raw_price": 1259
+    },
+    {
+      "product_no": 7930,
+      "model_id": "M72",
+      "brand": "UNDERSON",
+      "name": "UNDERSON 烏爾斯撞色插肩上衣 (3色)",
+      "price": "NT$1,136",
+      "url": "/product/detail.html?product_no=7930",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7930_M72_dark_runway.mp4?v=1796176044",
+      "raw_price": 1136
     }
   ],
   "banners": [
@@ -6097,7 +6097,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-15T14:00:09+09:00",
+    "synced_at_kst": "2026-12-15T14:30:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -6116,8 +6116,8 @@
       7988,
       7519,
       7714,
-      7969,
       7983,
+      7969,
       7424,
       7335,
       7324,
