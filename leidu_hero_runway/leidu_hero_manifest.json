@@ -3975,7 +3975,7 @@
           "product_no": 7987,
           "name": "브런치 보노 티셔츠",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/2b34b2cca7363d6de519fde2a46e10fe.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261215/9e5d143fd0d7cceb484dd1d54b267a59.jpg",
           "raw_price": 46000,
           "member_price": 40480,
           "member_group_dc": "T",
@@ -4557,7 +4557,7 @@
           "product_no": 7980,
           "name": "런던플랏 스노우 플리스 팬츠",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261215/8deb4e736bae15289ec348547e21c976.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261215/04154f7cc830aeba00f1ac4583e850d3.jpg",
           "raw_price": 88000,
           "member_price": 77440,
           "member_group_dc": "T",
@@ -6143,7 +6143,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-15T13:30:09+09:00",
+    "synced_at_kst": "2026-12-15T13:45:09+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
