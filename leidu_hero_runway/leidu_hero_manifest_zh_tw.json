@@ -67,16 +67,6 @@
       "raw_price": 988
     },
     {
-      "product_no": 7852,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH Low 燈芯絨褲 (3色)",
-      "price": "NT$1,803",
-      "url": "/product/detail.html?product_no=7852",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7852_M46_dark_runway.mp4?v=1795783261",
-      "raw_price": 1803
-    },
-    {
       "product_no": 7918,
       "model_id": "M46",
       "brand": "BRUNCH",
@@ -87,6 +77,16 @@
       "raw_price": 1087
     },
     {
+      "product_no": 7852,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH Low 燈芯絨褲 (3色)",
+      "price": "NT$1,803",
+      "url": "/product/detail.html?product_no=7852",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7852_M46_dark_runway.mp4?v=1795783261",
+      "raw_price": 1803
+    },
+    {
       "product_no": 8005,
       "model_id": "M31",
       "brand": "BASKET",
@@ -95,16 +95,6 @@
       "url": "/product/detail.html?product_no=8005",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8005_M31_dark_runway.mp4?v=1796165231",
       "raw_price": 988
-    },
-    {
-      "product_no": 8000,
-      "model_id": "M27",
-      "brand": "ATOFF",
-      "name": "ATOFF Ever 連帽T恤 (2色)",
-      "price": "NT$1,383",
-      "url": "/product/detail.html?product_no=8000",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8000_M27_dark_runway.mp4?v=1796251764",
-      "raw_price": 1383
     },
     {
       "product_no": 8002,
@@ -125,6 +115,16 @@
       "url": "/product/detail.html?product_no=7975",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7975_M27_dark_runway.mp4?v=1796176044",
       "raw_price": 864
+    },
+    {
+      "product_no": 8000,
+      "model_id": "M27",
+      "brand": "ATOFF",
+      "name": "ATOFF Ever 連帽T恤 (2色)",
+      "price": "NT$1,383",
+      "url": "/product/detail.html?product_no=8000",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8000_M27_dark_runway.mp4?v=1796251764",
+      "raw_price": 1383
     },
     {
       "product_no": 7519,
@@ -5519,7 +5519,7 @@
           "product_no": 7980,
           "name": "LONDONFLAT 雪花絨感搖粒絨休閒長褲 (2色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/d969dca98e7cab10e6cd3b047e4b37f3.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261215/8deb4e736bae15289ec348547e21c976.jpg",
           "raw_price": 2173,
           "member_price": 2065,
           "member_group_dc": "T",
@@ -6097,7 +6097,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-15T08:30:09+09:00",
+    "synced_at_kst": "2026-12-15T09:15:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -6107,12 +6107,12 @@
       7858,
       7972,
       7973,
-      7852,
       7918,
+      7852,
       8005,
-      8000,
       8002,
       7975,
+      8000,
       7519,
       7988,
       7714,
