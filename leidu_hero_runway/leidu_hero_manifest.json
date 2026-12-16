@@ -5895,7 +5895,7 @@
           "product_no": 8018,
           "name": "솝앤워터 나타 슬리브리스",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261216/bfe96314cca0ca4d1ee5ea5598050de2.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261216/83795041468785092171e7bf1e344ba7.jpg",
           "raw_price": 72000,
           "member_price": 63360,
           "member_group_dc": "T",
@@ -5916,7 +5916,7 @@
           "product_no": 8019,
           "name": "솝앤워터 9부 팬츠",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261215/318015023aeb9408fe2a044b17059cff.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261216/6487b1615f4ec141f3ed622614fb88d8.jpg",
           "raw_price": 94000,
           "member_price": 82720,
           "member_group_dc": "T",
@@ -6143,7 +6143,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-16T21:15:08+09:00",
+    "synced_at_kst": "2026-12-16T21:30:09+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
