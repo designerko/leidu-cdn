@@ -47,16 +47,6 @@
       "raw_price": 1333
     },
     {
-      "product_no": 7972,
-      "model_id": "M27",
-      "brand": "ATOFF",
-      "name": "ATOFF Bell 親膚柔暖高領打底上衣 (2色)",
-      "price": "NT$988",
-      "url": "/product/detail.html?product_no=7972",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7972_M27_dark_runway.mp4?v=1796345684473",
-      "raw_price": 988
-    },
-    {
       "product_no": 7823,
       "model_id": "M25",
       "brand": "LAKE",
@@ -67,6 +57,16 @@
       "raw_price": 1333
     },
     {
+      "product_no": 7972,
+      "model_id": "M27",
+      "brand": "ATOFF",
+      "name": "ATOFF Bell 親膚柔暖高領打底上衣 (2色)",
+      "price": "NT$988",
+      "url": "/product/detail.html?product_no=7972",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7972_M27_dark_runway.mp4?v=1796345684473",
+      "raw_price": 988
+    },
+    {
       "product_no": 7918,
       "model_id": "M46",
       "brand": "BRUNCH",
@@ -75,6 +75,16 @@
       "url": "/product/detail.html?product_no=7918",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7918_M46_dark_runway.mp4?v=1795657380",
       "raw_price": 1087
+    },
+    {
+      "product_no": 7852,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH Low 燈芯絨褲 (3色)",
+      "price": "NT$1,803",
+      "url": "/product/detail.html?product_no=7852",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7852_M46_dark_runway.mp4?v=1795783261",
+      "raw_price": 1803
     },
     {
       "product_no": 7975,
@@ -95,16 +105,6 @@
       "url": "/product/detail.html?product_no=8000",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8000_M27_dark_runway.mp4?v=1796251764",
       "raw_price": 1383
-    },
-    {
-      "product_no": 7852,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH Low 燈芯絨褲 (3色)",
-      "price": "NT$1,803",
-      "url": "/product/detail.html?product_no=7852",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7852_M46_dark_runway.mp4?v=1795783261",
-      "raw_price": 1803
     },
     {
       "product_no": 7519,
@@ -4293,7 +4293,7 @@
           "product_no": 7913,
           "name": "BASKET 索芙羊毛圍巾 (5色)",
           "role_label": "ACC",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261216/0603f0dea71a980f88f86d4912ab7888.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261216/ceead113f80844ff83224ab8460286ad.jpg",
           "raw_price": 617,
           "member_price": 587,
           "member_group_dc": "T",
@@ -5477,7 +5477,7 @@
           "product_no": 7973,
           "name": "ATOFF Grand 保暖刷毛休閒寬褲 (3色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261215/20398f0fce9ba6d1bc57212d5dcbadfd.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261216/2e54b6c494cfd8584c8d997950a9a4ec.jpg",
           "raw_price": 1531,
           "member_price": 1455,
           "member_group_dc": "T",
@@ -5498,7 +5498,7 @@
           "product_no": 7973,
           "name": "ATOFF Grand 保暖刷毛休閒寬褲 (3色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261215/20398f0fce9ba6d1bc57212d5dcbadfd.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261216/2e54b6c494cfd8584c8d997950a9a4ec.jpg",
           "raw_price": 1531,
           "member_price": 1455,
           "member_group_dc": "T",
@@ -6097,20 +6097,20 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-16T13:15:09+09:00",
+    "synced_at_kst": "2026-12-16T13:30:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
       7912,
       8007,
       7858,
-      7972,
       7823,
+      7972,
       7973,
       7918,
+      7852,
       7975,
       8000,
-      7852,
       7519,
       8005,
       7988,
