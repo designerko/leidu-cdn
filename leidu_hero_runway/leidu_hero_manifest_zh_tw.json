@@ -17,16 +17,6 @@
       "raw_price": 1087
     },
     {
-      "product_no": 8007,
-      "model_id": "M31",
-      "brand": "BASKET",
-      "name": "BASKET Pepper 高領T恤 (2色)",
-      "price": "NT$790",
-      "url": "/product/detail.html?product_no=8007",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8007_M31_dark_runway.mp4?v=1796165231",
-      "raw_price": 790
-    },
-    {
       "product_no": 7912,
       "model_id": "M31",
       "brand": "BASKET",
@@ -37,13 +27,23 @@
       "raw_price": 1383
     },
     {
-      "product_no": 7823,
-      "model_id": "M25",
-      "brand": "LAKE",
-      "name": "LAKE Meta 垂墜感修飾神褲 (5色)",
+      "product_no": 8007,
+      "model_id": "M31",
+      "brand": "BASKET",
+      "name": "BASKET Pepper 高領T恤 (2色)",
+      "price": "NT$790",
+      "url": "/product/detail.html?product_no=8007",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8007_M31_dark_runway.mp4?v=1796165231",
+      "raw_price": 790
+    },
+    {
+      "product_no": 7858,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 個性條紋T恤 (3色)",
       "price": "NT$1,333",
-      "url": "/product/detail.html?product_no=7823",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7823_M25_dark_runway.mp4",
+      "url": "/product/detail.html?product_no=7858",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7858_M46_dark_runway.mp4?v=1796078849",
       "raw_price": 1333
     },
     {
@@ -57,13 +57,13 @@
       "raw_price": 988
     },
     {
-      "product_no": 7858,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 個性條紋T恤 (3色)",
+      "product_no": 7823,
+      "model_id": "M25",
+      "brand": "LAKE",
+      "name": "LAKE Meta 垂墜感修飾神褲 (5色)",
       "price": "NT$1,333",
-      "url": "/product/detail.html?product_no=7858",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7858_M46_dark_runway.mp4?v=1796078849",
+      "url": "/product/detail.html?product_no=7823",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7823_M25_dark_runway.mp4",
       "raw_price": 1333
     },
     {
@@ -75,6 +75,16 @@
       "url": "/product/detail.html?product_no=7918",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7918_M46_dark_runway.mp4?v=1795657380",
       "raw_price": 1087
+    },
+    {
+      "product_no": 7975,
+      "model_id": "M27",
+      "brand": "ATOFF",
+      "name": "ATOFF Tory 內刷毛保暖圓領T恤 (4色)",
+      "price": "NT$864",
+      "url": "/product/detail.html?product_no=7975",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7975_M27_dark_runway.mp4?v=1796176044",
+      "raw_price": 864
     },
     {
       "product_no": 8000,
@@ -95,16 +105,6 @@
       "url": "/product/detail.html?product_no=7852",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7852_M46_dark_runway.mp4?v=1795783261",
       "raw_price": 1803
-    },
-    {
-      "product_no": 7975,
-      "model_id": "M27",
-      "brand": "ATOFF",
-      "name": "ATOFF Tory 內刷毛保暖圓領T恤 (4色)",
-      "price": "NT$864",
-      "url": "/product/detail.html?product_no=7975",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7975_M27_dark_runway.mp4?v=1796176044",
-      "raw_price": 864
     },
     {
       "product_no": 7519,
@@ -4714,7 +4714,7 @@
           "product_no": 7936,
           "name": "LAKE Saint 親膚柔暖質感針織毛衣 (6色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261215/5abef5c2dc8593ab5b2321b751b12741.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261216/be630b233f93092f61cea39b8e0aedb4.jpg",
           "raw_price": 1655,
           "member_price": 1573,
           "member_group_dc": "T",
@@ -5435,7 +5435,7 @@
           "product_no": 7975,
           "name": "ATOFF Tory 內刷毛保暖圓領T恤 (4色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261215/1a9591296259891a082247b99ef37b19.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261216/0677f196955d3b4bc0da990cab36a52b.jpg",
           "raw_price": 864,
           "member_price": 821,
           "member_group_dc": "T",
@@ -6097,20 +6097,20 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-16T13:00:09+09:00",
+    "synced_at_kst": "2026-12-16T13:15:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
-      8007,
       7912,
-      7823,
-      7972,
+      8007,
       7858,
+      7972,
+      7823,
       7973,
       7918,
+      7975,
       8000,
       7852,
-      7975,
       7519,
       8005,
       7988,
