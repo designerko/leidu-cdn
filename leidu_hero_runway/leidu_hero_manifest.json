@@ -3462,7 +3462,7 @@
           "product_no": 8000,
           "name": "어토프 에버 후드 티셔츠",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261215/c229e23af22ef3325aef45f3f90b47b3.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261216/4f5000b2cdaa64e8052f8f9a21fe581d.jpg",
           "raw_price": 56000,
           "member_price": 49280,
           "member_group_dc": "T",
@@ -4641,7 +4641,7 @@
           "product_no": 7966,
           "name": "누즈 나미 벨벳 나시",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/55afec8d083af634bc4213c2f3069f6b.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261216/f4084451c2777b529e486bcefe6c566d.jpg",
           "raw_price": 40000,
           "member_price": 35200,
           "member_group_dc": "T",
@@ -6143,7 +6143,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-16T09:00:09+09:00",
+    "synced_at_kst": "2026-12-16T10:15:09+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
