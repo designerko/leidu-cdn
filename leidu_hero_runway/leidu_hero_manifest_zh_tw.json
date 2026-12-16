@@ -67,16 +67,6 @@
       "raw_price": 988
     },
     {
-      "product_no": 7918,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 卡夫高領T恤 (3色)",
-      "price": "NT$1,087",
-      "url": "/product/detail.html?product_no=7918",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7918_M46_dark_runway.mp4?v=1795657380",
-      "raw_price": 1087
-    },
-    {
       "product_no": 7852,
       "model_id": "M46",
       "brand": "BRUNCH",
@@ -85,6 +75,16 @@
       "url": "/product/detail.html?product_no=7852",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7852_M46_dark_runway.mp4?v=1795783261",
       "raw_price": 1803
+    },
+    {
+      "product_no": 7918,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 卡夫高領T恤 (3色)",
+      "price": "NT$1,087",
+      "url": "/product/detail.html?product_no=7918",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7918_M46_dark_runway.mp4?v=1795657380",
+      "raw_price": 1087
     },
     {
       "product_no": 7975,
@@ -207,14 +207,14 @@
       "raw_price": 1259
     },
     {
-      "product_no": 7706,
-      "model_id": "M31",
-      "brand": "BASKET",
-      "name": "BASKET Burning 柔軟高領內搭上衣 (3色)",
-      "price": "NT$938",
-      "url": "/product/detail.html?product_no=7706",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7706_M31_dark_runway.mp4",
-      "raw_price": 938
+      "product_no": 7995,
+      "model_id": "M29",
+      "brand": "NUESE",
+      "name": "NUESE 阿黛拉套裝 (4色)",
+      "price": "NT$1,580",
+      "url": "/product/detail.html?product_no=7995",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7995_M29_dark_runway.mp4?v=1796338185",
+      "raw_price": 1580
     },
     {
       "product_no": 7982,
@@ -2428,7 +2428,7 @@
           "product_no": 7706,
           "name": "BASKET Burning 柔軟高領內搭上衣 (3色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261215/1af0aa27676f9e10396cf03e114b49bb.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261216/82ac72365c7b9d326dff294ca393b9b8.jpg",
           "raw_price": 938,
           "member_price": 892,
           "member_group_dc": "T",
@@ -5477,7 +5477,7 @@
           "product_no": 7973,
           "name": "ATOFF Grand 保暖刷毛休閒寬褲 (3色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261216/2e54b6c494cfd8584c8d997950a9a4ec.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261216/f2f0a74d9473c4eabbe80d022233ecf0.jpg",
           "raw_price": 1531,
           "member_price": 1455,
           "member_group_dc": "T",
@@ -5498,7 +5498,7 @@
           "product_no": 7973,
           "name": "ATOFF Grand 保暖刷毛休閒寬褲 (3色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261216/2e54b6c494cfd8584c8d997950a9a4ec.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261216/f2f0a74d9473c4eabbe80d022233ecf0.jpg",
           "raw_price": 1531,
           "member_price": 1455,
           "member_group_dc": "T",
@@ -6097,7 +6097,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-16T13:30:09+09:00",
+    "synced_at_kst": "2026-12-16T13:45:08+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -6107,8 +6107,8 @@
       7823,
       7972,
       7973,
-      7918,
       7852,
+      7918,
       7975,
       8000,
       7519,
