@@ -117,16 +117,6 @@
       "raw_price": 1852
     },
     {
-      "product_no": 8005,
-      "model_id": "M31",
-      "brand": "BASKET",
-      "name": "BASKET 摺褶保暖褲 (2色)",
-      "price": "NT$988",
-      "url": "/product/detail.html?product_no=8005",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8005_M31_dark_runway.mp4?v=1796165231",
-      "raw_price": 988
-    },
-    {
       "product_no": 7969,
       "model_id": "M25",
       "brand": "LAKE",
@@ -135,6 +125,16 @@
       "url": "/product/detail.html?product_no=7969",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7969_M25_dark_runway.mp4?v=1795661484",
       "raw_price": 1284
+    },
+    {
+      "product_no": 8005,
+      "model_id": "M31",
+      "brand": "BASKET",
+      "name": "BASKET 摺褶保暖褲 (2色)",
+      "price": "NT$988",
+      "url": "/product/detail.html?product_no=8005",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8005_M31_dark_runway.mp4?v=1796165231",
+      "raw_price": 988
     },
     {
       "product_no": 8002,
@@ -6097,7 +6097,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-16T21:30:09+09:00",
+    "synced_at_kst": "2026-12-16T22:15:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -6105,16 +6105,16 @@
       7912,
       7858,
       7823,
-      7852,
       7973,
+      7852,
       7972,
       8000,
       7975,
       7918,
       7519,
+      7969,
       7988,
       8005,
-      7969,
       7983,
       8002,
       8025,
