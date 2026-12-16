@@ -3684,7 +3684,7 @@
           "product_no": 7975,
           "name": "어토프 토리 기모 티셔츠",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261216/bf78c0bff353f0c4c89be0fe1374383e.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261216/2aef936c5fb58f36924fc2bb208c389d.jpg",
           "raw_price": 35000,
           "member_price": 30800,
           "member_group_dc": "T",
@@ -6143,7 +6143,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-16T17:30:09+09:00",
+    "synced_at_kst": "2026-12-16T18:00:09+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
