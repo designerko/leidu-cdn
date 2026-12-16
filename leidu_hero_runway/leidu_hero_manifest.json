@@ -3684,7 +3684,7 @@
           "product_no": 7975,
           "name": "어토프 토리 기모 티셔츠",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261215/1a9591296259891a082247b99ef37b19.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261216/0677f196955d3b4bc0da990cab36a52b.jpg",
           "raw_price": 35000,
           "member_price": 30800,
           "member_group_dc": "T",
@@ -5160,7 +5160,7 @@
           "product_no": 7936,
           "name": "레이크 세인트 니트",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261215/5abef5c2dc8593ab5b2321b751b12741.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261216/be630b233f93092f61cea39b8e0aedb4.jpg",
           "raw_price": 67000,
           "member_price": 58960,
           "member_group_dc": "T",
@@ -6143,7 +6143,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-16T13:00:09+09:00",
+    "synced_at_kst": "2026-12-16T13:15:09+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
