@@ -17,16 +17,6 @@
       "raw_price": 1087
     },
     {
-      "product_no": 7912,
-      "model_id": "M31",
-      "brand": "BASKET",
-      "name": "BASKET 葉子大學T (3色)",
-      "price": "NT$1,383",
-      "url": "/product/detail.html?product_no=7912",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7912_M31_dark_runway.mp4?v=1796176044",
-      "raw_price": 1383
-    },
-    {
       "product_no": 8007,
       "model_id": "M31",
       "brand": "BASKET",
@@ -35,6 +25,16 @@
       "url": "/product/detail.html?product_no=8007",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8007_M31_dark_runway.mp4?v=1796165231",
       "raw_price": 790
+    },
+    {
+      "product_no": 7912,
+      "model_id": "M31",
+      "brand": "BASKET",
+      "name": "BASKET 葉子大學T (3色)",
+      "price": "NT$1,383",
+      "url": "/product/detail.html?product_no=7912",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7912_M31_dark_runway.mp4?v=1796176044",
+      "raw_price": 1383
     },
     {
       "product_no": 7858,
@@ -177,16 +177,6 @@
       "raw_price": 1926
     },
     {
-      "product_no": 7714,
-      "model_id": "M25",
-      "brand": "LAKE",
-      "name": "LAKE Ciao T恤 (10色)",
-      "price": "NT$1,136",
-      "url": "/product/detail.html?product_no=7714",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7714_M25_dark_runway.mp4?v=1795657380",
-      "raw_price": 1136
-    },
-    {
       "product_no": 8019,
       "model_id": "M68",
       "brand": "SOAP & WATER",
@@ -215,6 +205,16 @@
       "url": "/product/detail.html?product_no=7995",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7995_M29_dark_runway.mp4?v=1796338185",
       "raw_price": 1580
+    },
+    {
+      "product_no": 7714,
+      "model_id": "M25",
+      "brand": "LAKE",
+      "name": "LAKE Ciao T恤 (10色)",
+      "price": "NT$1,136",
+      "url": "/product/detail.html?product_no=7714",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7714_M25_dark_runway.mp4?v=1795657380",
+      "raw_price": 1136
     },
     {
       "product_no": 7930,
@@ -6097,17 +6097,17 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-16T14:30:09+09:00",
+    "synced_at_kst": "2026-12-16T15:00:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
-      7912,
       8007,
+      7912,
       7858,
       7823,
       7972,
-      7973,
       7852,
+      7973,
       7975,
       7918,
       8000,
