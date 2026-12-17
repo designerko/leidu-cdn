@@ -2290,7 +2290,7 @@
           "product_no": 7717,
           "name": "솝앤워터 구름 팬츠",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261215/ec8bfea58363259fc14f0b6ff8c707b6.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/fb597c42fa942de38011108dc9c76392.jpg",
           "raw_price": 88000,
           "member_price": 77440,
           "member_group_dc": "T",
@@ -4704,7 +4704,7 @@
           "product_no": 7825,
           "name": "브런치 래글런 티셔츠",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261216/bcd8161a6f2615af4675b397e62e3830.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/301776fc9230652acd8ca23a84cf9852.jpg",
           "raw_price": 57000,
           "member_price": 50160,
           "member_group_dc": "T",
@@ -4736,7 +4736,7 @@
           "product_no": 7825,
           "name": "브런치 래글런 티셔츠",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261216/bcd8161a6f2615af4675b397e62e3830.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/301776fc9230652acd8ca23a84cf9852.jpg",
           "raw_price": 57000,
           "member_price": 50160,
           "member_group_dc": "T",
@@ -6143,7 +6143,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-17T09:00:09+09:00",
+    "synced_at_kst": "2026-12-17T09:15:09+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
