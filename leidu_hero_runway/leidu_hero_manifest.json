@@ -3840,7 +3840,7 @@
           "product_no": 7963,
           "name": "언더슨 루아스웻 팬츠",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/beefa080378936ee56e5e8c215346ceb.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261218/d015a3020e4ef5264d3e2c6837ee4682.jpg",
           "raw_price": 78000,
           "member_price": 68640,
           "member_group_dc": "T",
@@ -3933,7 +3933,7 @@
           "product_no": 7957,
           "name": "언더슨 튠 레이스 캐미 니트",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/25f77bbe4b82ab0e92ee30283e811ea1.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261218/f9efc7c14b19351bf42f28f821d179a6.jpg",
           "raw_price": 52000,
           "member_price": 45760,
           "member_group_dc": "T",
@@ -6143,7 +6143,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-18T08:15:08+09:00",
+    "synced_at_kst": "2026-12-18T08:45:08+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
