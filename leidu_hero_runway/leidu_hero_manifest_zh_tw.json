@@ -27,16 +27,6 @@
       "raw_price": 1383
     },
     {
-      "product_no": 8007,
-      "model_id": "M31",
-      "brand": "BASKET",
-      "name": "BASKET Pepper 高領T恤 (2色)",
-      "price": "NT$790",
-      "url": "/product/detail.html?product_no=8007",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8007_M31_dark_runway.mp4?v=1796165231",
-      "raw_price": 790
-    },
-    {
       "product_no": 7858,
       "model_id": "M46",
       "brand": "BRUNCH",
@@ -45,6 +35,16 @@
       "url": "/product/detail.html?product_no=7858",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7858_M46_dark_runway.mp4?v=1796078849",
       "raw_price": 1333
+    },
+    {
+      "product_no": 8007,
+      "model_id": "M31",
+      "brand": "BASKET",
+      "name": "BASKET Pepper 高領T恤 (2色)",
+      "price": "NT$790",
+      "url": "/product/detail.html?product_no=8007",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8007_M31_dark_runway.mp4?v=1796165231",
+      "raw_price": 790
     },
     {
       "product_no": 7823,
@@ -107,16 +107,6 @@
       "raw_price": 1383
     },
     {
-      "product_no": 7918,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 卡夫高領T恤 (3色)",
-      "price": "NT$1,087",
-      "url": "/product/detail.html?product_no=7918",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7918_M46_dark_runway.mp4?v=1795657380",
-      "raw_price": 1087
-    },
-    {
       "product_no": 8002,
       "model_id": "M31",
       "brand": "BASKET",
@@ -125,6 +115,16 @@
       "url": "/product/detail.html?product_no=8002",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8002_M31_dark_runway.mp4?v=1796251764",
       "raw_price": 1531
+    },
+    {
+      "product_no": 7918,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 卡夫高領T恤 (3色)",
+      "price": "NT$1,087",
+      "url": "/product/detail.html?product_no=7918",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7918_M46_dark_runway.mp4?v=1795657380",
+      "raw_price": 1087
     },
     {
       "product_no": 8005,
@@ -197,16 +197,6 @@
       "raw_price": 2321
     },
     {
-      "product_no": 7882,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 莫斯牛仔褲 (1色)",
-      "price": "NT$2,000",
-      "url": "/product/detail.html?product_no=7882",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7882_M46_dark_runway.mp4?v=1796078849",
-      "raw_price": 2000
-    },
-    {
       "product_no": 7982,
       "model_id": "M46",
       "brand": "BRUNCH",
@@ -227,16 +217,6 @@
       "raw_price": 1087
     },
     {
-      "product_no": 7706,
-      "model_id": "M31",
-      "brand": "BASKET",
-      "name": "BASKET Burning 柔軟高領內搭上衣 (3色)",
-      "price": "NT$938",
-      "url": "/product/detail.html?product_no=7706",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7706_M31_dark_runway.mp4",
-      "raw_price": 938
-    },
-    {
       "product_no": 7995,
       "model_id": "M29",
       "brand": "NUESE",
@@ -245,6 +225,26 @@
       "url": "/product/detail.html?product_no=7995",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7995_M29_dark_runway.mp4?v=1796338185",
       "raw_price": 1580
+    },
+    {
+      "product_no": 7882,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 莫斯牛仔褲 (1色)",
+      "price": "NT$2,000",
+      "url": "/product/detail.html?product_no=7882",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7882_M46_dark_runway.mp4?v=1796078849",
+      "raw_price": 2000
+    },
+    {
+      "product_no": 7706,
+      "model_id": "M31",
+      "brand": "BASKET",
+      "name": "BASKET Burning 柔軟高領內搭上衣 (3色)",
+      "price": "NT$938",
+      "url": "/product/detail.html?product_no=7706",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7706_M31_dark_runway.mp4",
+      "raw_price": 938
     }
   ],
   "banners": [
@@ -4178,7 +4178,7 @@
           "product_no": 7896,
           "name": "NUESE Fred 內刷毛保暖休閒長褲 (4色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/c4d9b285223a834653f841004ded8390.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/886c97c06e17af36d5fc7f2e37799250.jpg",
           "raw_price": 2642,
           "member_price": 2510,
           "member_group_dc": "T",
@@ -5724,7 +5724,7 @@
           "product_no": 7995,
           "name": "NUESE 阿黛拉套裝 (4色)",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/4574f6c8375fce2be06d5ddd6a90123e.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/72c277b4b8211e9215025fac58267caf.jpg",
           "raw_price": 1580,
           "member_price": 1501,
           "member_group_dc": "T",
@@ -5774,7 +5774,7 @@
           "product_no": 7995,
           "name": "NUESE 阿黛拉套裝 (4色)",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/4574f6c8375fce2be06d5ddd6a90123e.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/72c277b4b8211e9215025fac58267caf.jpg",
           "raw_price": 1580,
           "member_price": 1501,
           "member_group_dc": "T",
@@ -6065,7 +6065,7 @@
           "product_no": 8019,
           "name": "SOAP & WATER 九分褲 (1色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/f27dc2b926739b6e5d2dc51b1399a51d.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/aefce1cc669e1c4765b19b0ad65141a3.jpg",
           "raw_price": 2321,
           "member_price": 2205,
           "member_group_dc": "T",
@@ -6097,13 +6097,13 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-17T16:00:10+09:00",
+    "synced_at_kst": "2026-12-17T16:15:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
       7912,
-      8007,
       7858,
+      8007,
       7823,
       7973,
       7852,
@@ -6111,9 +6111,9 @@
       7975,
       7969,
       8000,
-      7918,
-      8002,
       7983,
+      8002,
+      7918,
       7988,
       8005,
       8021,
