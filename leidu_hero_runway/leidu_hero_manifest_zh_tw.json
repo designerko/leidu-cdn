@@ -27,16 +27,6 @@
       "raw_price": 1333
     },
     {
-      "product_no": 7912,
-      "model_id": "M31",
-      "brand": "BASKET",
-      "name": "BASKET 葉子大學T (3色)",
-      "price": "NT$1,383",
-      "url": "/product/detail.html?product_no=7912",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7912_M31_dark_runway.mp4?v=1796176044",
-      "raw_price": 1383
-    },
-    {
       "product_no": 8007,
       "model_id": "M31",
       "brand": "BASKET",
@@ -45,6 +35,16 @@
       "url": "/product/detail.html?product_no=8007",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8007_M31_dark_runway.mp4?v=1796165231",
       "raw_price": 790
+    },
+    {
+      "product_no": 7912,
+      "model_id": "M31",
+      "brand": "BASKET",
+      "name": "BASKET 葉子大學T (3色)",
+      "price": "NT$1,383",
+      "url": "/product/detail.html?product_no=7912",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7912_M31_dark_runway.mp4?v=1796176044",
+      "raw_price": 1383
     },
     {
       "product_no": 7823,
@@ -6097,13 +6097,13 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-17T19:30:09+09:00",
+    "synced_at_kst": "2026-12-17T20:00:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
       7858,
-      7912,
       8007,
+      7912,
       7823,
       7852,
       7973,
@@ -6115,9 +6115,9 @@
       8000,
       7988,
       8002,
+      8025,
       8005,
       8021,
-      8025,
       7424,
       7335,
       7382,
