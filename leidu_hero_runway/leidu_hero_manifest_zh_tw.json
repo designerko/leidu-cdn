@@ -77,16 +77,6 @@
       "raw_price": 1383
     },
     {
-      "product_no": 7972,
-      "model_id": "M27",
-      "brand": "ATOFF",
-      "name": "ATOFF Bell 親膚柔暖高領打底上衣 (2色)",
-      "price": "NT$988",
-      "url": "/product/detail.html?product_no=7972",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7972_M27_dark_runway.mp4?v=1796345684473",
-      "raw_price": 988
-    },
-    {
       "product_no": 8002,
       "model_id": "M31",
       "brand": "BASKET",
@@ -105,6 +95,16 @@
       "url": "/product/detail.html?product_no=7975",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7975_M27_dark_runway.mp4?v=1796176044",
       "raw_price": 864
+    },
+    {
+      "product_no": 7972,
+      "model_id": "M27",
+      "brand": "ATOFF",
+      "name": "ATOFF Bell 親膚柔暖高領打底上衣 (2色)",
+      "price": "NT$988",
+      "url": "/product/detail.html?product_no=7972",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7972_M27_dark_runway.mp4?v=1796345684473",
+      "raw_price": 988
     },
     {
       "product_no": 7918,
@@ -2016,7 +2016,7 @@
           "product_no": 7519,
           "name": "BRUNCH 親膚內刷毛立體抽繩束口棉褲 (3色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/7ae8c23162a410d76517362c17a4a386.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/297c846cdc193d979d9261110bd6a7be.jpg",
           "raw_price": 1852,
           "member_price": 1760,
           "member_group_dc": "T",
@@ -2239,7 +2239,7 @@
           "product_no": 7950,
           "name": "SOAP & WATER Mob T恤 (1色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261215/e06284814382a2570e4f2ef7e353be19.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/0afade24f719948d57b231fa8f7903c1.jpg",
           "raw_price": 1531,
           "member_price": 1455,
           "member_group_dc": "T",
@@ -2428,7 +2428,7 @@
           "product_no": 7706,
           "name": "BASKET Burning 柔軟高領內搭上衣 (3色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261216/82ac72365c7b9d326dff294ca393b9b8.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/b78e3d65108a09c0071a1f32bc7e0145.jpg",
           "raw_price": 938,
           "member_price": 892,
           "member_group_dc": "T",
@@ -6097,7 +6097,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-17T12:15:09+09:00",
+    "synced_at_kst": "2026-12-17T12:30:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -6108,9 +6108,9 @@
       7852,
       7973,
       8000,
-      7972,
       8002,
       7975,
+      7972,
       7918,
       7969,
       7988,
