@@ -2790,7 +2790,7 @@
           "product_no": 7937,
           "name": "어토프 코티지 티셔츠",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261216/752e03a23d2b163ede0f22064c403c1f.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/ac7557a96d97a8eb9a6d04108fed462b.jpg",
           "raw_price": 51000,
           "member_price": 44880,
           "member_group_dc": "T",
@@ -2833,7 +2833,7 @@
           "product_no": 7937,
           "name": "어토프 코티지 티셔츠",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261216/752e03a23d2b163ede0f22064c403c1f.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/ac7557a96d97a8eb9a6d04108fed462b.jpg",
           "raw_price": 51000,
           "member_price": 44880,
           "member_group_dc": "T",
@@ -3303,7 +3303,7 @@
           "product_no": 7519,
           "name": "브런치 코니 조거 팬츠",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261216/e61f03434617105455bb1e95d8451df1.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/7ae8c23162a410d76517362c17a4a386.jpg",
           "raw_price": 75000,
           "member_price": 66000,
           "member_group_dc": "T",
@@ -6143,7 +6143,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-17T12:00:09+09:00",
+    "synced_at_kst": "2026-12-17T12:15:09+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
