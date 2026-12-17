@@ -67,16 +67,6 @@
       "raw_price": 1803
     },
     {
-      "product_no": 7975,
-      "model_id": "M27",
-      "brand": "ATOFF",
-      "name": "ATOFF Tory 內刷毛保暖圓領T恤 (4色)",
-      "price": "NT$864",
-      "url": "/product/detail.html?product_no=7975",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7975_M27_dark_runway.mp4?v=1796176044",
-      "raw_price": 864
-    },
-    {
       "product_no": 7972,
       "model_id": "M27",
       "brand": "ATOFF",
@@ -107,14 +97,14 @@
       "raw_price": 1531
     },
     {
-      "product_no": 7918,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 卡夫高領T恤 (3色)",
-      "price": "NT$1,087",
-      "url": "/product/detail.html?product_no=7918",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7918_M46_dark_runway.mp4?v=1795657380",
-      "raw_price": 1087
+      "product_no": 7975,
+      "model_id": "M27",
+      "brand": "ATOFF",
+      "name": "ATOFF Tory 內刷毛保暖圓領T恤 (4色)",
+      "price": "NT$864",
+      "url": "/product/detail.html?product_no=7975",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7975_M27_dark_runway.mp4?v=1796176044",
+      "raw_price": 864
     },
     {
       "product_no": 7969,
@@ -125,6 +115,16 @@
       "url": "/product/detail.html?product_no=7969",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7969_M25_dark_runway.mp4?v=1795661484",
       "raw_price": 1284
+    },
+    {
+      "product_no": 7918,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 卡夫高領T恤 (3色)",
+      "price": "NT$1,087",
+      "url": "/product/detail.html?product_no=7918",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7918_M46_dark_runway.mp4?v=1795657380",
+      "raw_price": 1087
     },
     {
       "product_no": 8005,
@@ -2218,7 +2218,7 @@
           "product_no": 7891,
           "name": "UNDERSON 26 披肩圍巾 (3色)",
           "role_label": "ACC",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261215/25e1bc875faf3949b760a320889cba47.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/36f7c531be1ae1e1fd687768375cdb64.jpg",
           "raw_price": 988,
           "member_price": 939,
           "member_group_dc": "T",
@@ -4959,7 +4959,7 @@
           "product_no": 7937,
           "name": "ATOFF 鄉村小屋T恤 (3色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/084dba152cf03edcceca58221ce7c5d3.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/c75b3cc2e7df3aff7acd0210d95fbbaa.jpg",
           "raw_price": 1259,
           "member_price": 1197,
           "member_group_dc": "T",
@@ -4980,7 +4980,7 @@
           "product_no": 7937,
           "name": "ATOFF 鄉村小屋T恤 (3色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/084dba152cf03edcceca58221ce7c5d3.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/c75b3cc2e7df3aff7acd0210d95fbbaa.jpg",
           "raw_price": 1259,
           "member_price": 1197,
           "member_group_dc": "T",
@@ -5228,7 +5228,7 @@
           "product_no": 7962,
           "name": "UNDERSON 歐莉層次疊穿T恤 (2色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261215/978a58f8b12741f471abee11e2e26481.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/a2c218ab05412332beb0913af7c90cc3.jpg",
           "raw_price": 1087,
           "member_price": 1033,
           "member_group_dc": "T",
@@ -6097,7 +6097,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-17T14:30:09+09:00",
+    "synced_at_kst": "2026-12-17T14:45:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -6107,14 +6107,14 @@
       7823,
       7973,
       7852,
-      7975,
       7972,
       8000,
       8002,
-      7918,
+      7975,
       7969,
-      7988,
+      7918,
       7983,
+      7988,
       8005,
       8021,
       8025,
