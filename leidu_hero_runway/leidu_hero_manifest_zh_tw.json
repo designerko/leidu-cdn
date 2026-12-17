@@ -27,16 +27,6 @@
       "raw_price": 1383
     },
     {
-      "product_no": 7858,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 個性條紋T恤 (3色)",
-      "price": "NT$1,333",
-      "url": "/product/detail.html?product_no=7858",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7858_M46_dark_runway.mp4?v=1796078849",
-      "raw_price": 1333
-    },
-    {
       "product_no": 8007,
       "model_id": "M31",
       "brand": "BASKET",
@@ -45,6 +35,16 @@
       "url": "/product/detail.html?product_no=8007",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8007_M31_dark_runway.mp4?v=1796165231",
       "raw_price": 790
+    },
+    {
+      "product_no": 7858,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 個性條紋T恤 (3色)",
+      "price": "NT$1,333",
+      "url": "/product/detail.html?product_no=7858",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7858_M46_dark_runway.mp4?v=1796078849",
+      "raw_price": 1333
     },
     {
       "product_no": 7823,
@@ -77,6 +77,16 @@
       "raw_price": 988
     },
     {
+      "product_no": 7975,
+      "model_id": "M27",
+      "brand": "ATOFF",
+      "name": "ATOFF Tory 內刷毛保暖圓領T恤 (4色)",
+      "price": "NT$864",
+      "url": "/product/detail.html?product_no=7975",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7975_M27_dark_runway.mp4?v=1796176044",
+      "raw_price": 864
+    },
+    {
       "product_no": 7969,
       "model_id": "M25",
       "brand": "LAKE",
@@ -97,14 +107,14 @@
       "raw_price": 1383
     },
     {
-      "product_no": 7975,
-      "model_id": "M27",
-      "brand": "ATOFF",
-      "name": "ATOFF Tory 內刷毛保暖圓領T恤 (4色)",
-      "price": "NT$864",
-      "url": "/product/detail.html?product_no=7975",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7975_M27_dark_runway.mp4?v=1796176044",
-      "raw_price": 864
+      "product_no": 7918,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 卡夫高領T恤 (3色)",
+      "price": "NT$1,087",
+      "url": "/product/detail.html?product_no=7918",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7918_M46_dark_runway.mp4?v=1795657380",
+      "raw_price": 1087
     },
     {
       "product_no": 8002,
@@ -115,16 +125,6 @@
       "url": "/product/detail.html?product_no=8002",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8002_M31_dark_runway.mp4?v=1796251764",
       "raw_price": 1531
-    },
-    {
-      "product_no": 7918,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 卡夫高領T恤 (3色)",
-      "price": "NT$1,087",
-      "url": "/product/detail.html?product_no=7918",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7918_M46_dark_runway.mp4?v=1795657380",
-      "raw_price": 1087
     },
     {
       "product_no": 8005,
@@ -227,6 +227,16 @@
       "raw_price": 1087
     },
     {
+      "product_no": 7706,
+      "model_id": "M31",
+      "brand": "BASKET",
+      "name": "BASKET Burning 柔軟高領內搭上衣 (3色)",
+      "price": "NT$938",
+      "url": "/product/detail.html?product_no=7706",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7706_M31_dark_runway.mp4",
+      "raw_price": 938
+    },
+    {
       "product_no": 7995,
       "model_id": "M29",
       "brand": "NUESE",
@@ -235,16 +245,6 @@
       "url": "/product/detail.html?product_no=7995",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7995_M29_dark_runway.mp4?v=1796338185",
       "raw_price": 1580
-    },
-    {
-      "product_no": 7974,
-      "model_id": "M27",
-      "brand": "ATOFF",
-      "name": "ATOFF 復古絲絨百搭窄版領巾 (單色)",
-      "price": "NT$988",
-      "url": "/product/detail.html?product_no=7974",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7974_M27_dark_runway.mp4?v=1795657380",
-      "raw_price": 988
     }
   ],
   "banners": [
@@ -4959,7 +4959,7 @@
           "product_no": 7937,
           "name": "ATOFF 鄉村小屋T恤 (3色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/c75b3cc2e7df3aff7acd0210d95fbbaa.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/6f48f368219dddc3ce4ab6a82174934e.jpg",
           "raw_price": 1259,
           "member_price": 1197,
           "member_group_dc": "T",
@@ -4980,7 +4980,7 @@
           "product_no": 7937,
           "name": "ATOFF 鄉村小屋T恤 (3色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/c75b3cc2e7df3aff7acd0210d95fbbaa.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/6f48f368219dddc3ce4ab6a82174934e.jpg",
           "raw_price": 1259,
           "member_price": 1197,
           "member_group_dc": "T",
@@ -5435,7 +5435,7 @@
           "product_no": 7975,
           "name": "ATOFF Tory 內刷毛保暖圓領T恤 (4色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/f157b45dd42d3105ea2f9b7b04534e69.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/eade049e46cb4bdeff0c2a84cd44f979.jpg",
           "raw_price": 864,
           "member_price": 821,
           "member_group_dc": "T",
@@ -5870,7 +5870,7 @@
           "product_no": 8008,
           "name": "BASKET Bay 羊羔絨背心 (1色)",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261216/e73804d7e94cbdb13c24c996f7b3dcf9.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/bad0ff8f474294eca36ae4a0bbca5872.jpg",
           "raw_price": 2716,
           "member_price": 2581,
           "member_group_dc": "T",
@@ -5974,7 +5974,7 @@
           "product_no": 8008,
           "name": "BASKET Bay 羊羔絨背心 (1色)",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261216/e73804d7e94cbdb13c24c996f7b3dcf9.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/bad0ff8f474294eca36ae4a0bbca5872.jpg",
           "raw_price": 2716,
           "member_price": 2581,
           "member_group_dc": "T",
@@ -6097,22 +6097,22 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-17T15:45:09+09:00",
+    "synced_at_kst": "2026-12-17T16:00:10+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
       7912,
-      7858,
       8007,
+      7858,
       7823,
       7973,
       7852,
       7972,
+      7975,
       7969,
       8000,
-      7975,
-      8002,
       7918,
+      8002,
       7983,
       7988,
       8005,
