@@ -2332,7 +2332,7 @@
           "product_no": 7706,
           "name": "바스켓 버닝폴라 티셔츠",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261216/82ac72365c7b9d326dff294ca393b9b8.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/b78e3d65108a09c0071a1f32bc7e0145.jpg",
           "raw_price": 38000,
           "member_price": 33440,
           "member_group_dc": "T",
@@ -3303,7 +3303,7 @@
           "product_no": 7519,
           "name": "브런치 코니 조거 팬츠",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/7ae8c23162a410d76517362c17a4a386.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/297c846cdc193d979d9261110bd6a7be.jpg",
           "raw_price": 75000,
           "member_price": 66000,
           "member_group_dc": "T",
@@ -3882,7 +3882,7 @@
           "product_no": 7950,
           "name": "솝앤워터 몹 티셔츠",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261215/e06284814382a2570e4f2ef7e353be19.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/0afade24f719948d57b231fa8f7903c1.jpg",
           "raw_price": 62000,
           "member_price": 54560,
           "member_group_dc": "T",
@@ -6143,7 +6143,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-17T12:15:09+09:00",
+    "synced_at_kst": "2026-12-17T12:30:09+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
