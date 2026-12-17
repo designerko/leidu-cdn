@@ -67,6 +67,16 @@
       "raw_price": 1803
     },
     {
+      "product_no": 7972,
+      "model_id": "M27",
+      "brand": "ATOFF",
+      "name": "ATOFF Bell 親膚柔暖高領打底上衣 (2色)",
+      "price": "NT$988",
+      "url": "/product/detail.html?product_no=7972",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7972_M27_dark_runway.mp4?v=1796345684473",
+      "raw_price": 988
+    },
+    {
       "product_no": 8000,
       "model_id": "M27",
       "brand": "ATOFF",
@@ -95,16 +105,6 @@
       "url": "/product/detail.html?product_no=7975",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7975_M27_dark_runway.mp4?v=1796176044",
       "raw_price": 864
-    },
-    {
-      "product_no": 7972,
-      "model_id": "M27",
-      "brand": "ATOFF",
-      "name": "ATOFF Bell 親膚柔暖高領打底上衣 (2色)",
-      "price": "NT$988",
-      "url": "/product/detail.html?product_no=7972",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7972_M27_dark_runway.mp4?v=1796345684473",
-      "raw_price": 988
     },
     {
       "product_no": 7918,
@@ -3380,7 +3380,7 @@
           "product_no": 7941,
           "name": "BASKET All-Day 輕奢柔軟環保皮草外套 (2色)",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/a7956ea4a1e68ef69822d05b7cc5a3c2.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/19a0b0c0aa77f5ffea9182d4861b4f08.jpg",
           "raw_price": 6667,
           "member_price": 6334,
           "member_group_dc": "T",
@@ -4862,7 +4862,7 @@
           "product_no": 7941,
           "name": "BASKET All-Day 輕奢柔軟環保皮草外套 (2色)",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/a7956ea4a1e68ef69822d05b7cc5a3c2.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/19a0b0c0aa77f5ffea9182d4861b4f08.jpg",
           "raw_price": 6667,
           "member_price": 6334,
           "member_group_dc": "T",
@@ -4905,7 +4905,7 @@
           "product_no": 7941,
           "name": "BASKET All-Day 輕奢柔軟環保皮草外套 (2色)",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/a7956ea4a1e68ef69822d05b7cc5a3c2.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/19a0b0c0aa77f5ffea9182d4861b4f08.jpg",
           "raw_price": 6667,
           "member_price": 6334,
           "member_group_dc": "T",
@@ -5012,7 +5012,7 @@
           "product_no": 7941,
           "name": "BASKET All-Day 輕奢柔軟環保皮草外套 (2色)",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/a7956ea4a1e68ef69822d05b7cc5a3c2.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/19a0b0c0aa77f5ffea9182d4861b4f08.jpg",
           "raw_price": 6667,
           "member_price": 6334,
           "member_group_dc": "T",
@@ -6097,7 +6097,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-17T13:30:09+09:00",
+    "synced_at_kst": "2026-12-17T13:45:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -6107,10 +6107,10 @@
       7823,
       7973,
       7852,
+      7972,
       8000,
       8002,
       7975,
-      7972,
       7918,
       7969,
       7988,
