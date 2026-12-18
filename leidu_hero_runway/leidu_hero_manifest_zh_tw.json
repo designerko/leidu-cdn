@@ -27,16 +27,6 @@
       "raw_price": 790
     },
     {
-      "product_no": 7858,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 個性條紋T恤 (3色)",
-      "price": "NT$1,333",
-      "url": "/product/detail.html?product_no=7858",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7858_M46_dark_runway.mp4?v=1796078849",
-      "raw_price": 1333
-    },
-    {
       "product_no": 7912,
       "model_id": "M31",
       "brand": "BASKET",
@@ -45,6 +35,16 @@
       "url": "/product/detail.html?product_no=7912",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7912_M31_dark_runway.mp4?v=1796176044",
       "raw_price": 1383
+    },
+    {
+      "product_no": 7858,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 個性條紋T恤 (3色)",
+      "price": "NT$1,333",
+      "url": "/product/detail.html?product_no=7858",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7858_M46_dark_runway.mp4?v=1796078849",
+      "raw_price": 1333
     },
     {
       "product_no": 7823,
@@ -57,16 +57,6 @@
       "raw_price": 1333
     },
     {
-      "product_no": 7972,
-      "model_id": "M27",
-      "brand": "ATOFF",
-      "name": "ATOFF Bell 親膚柔暖高領打底上衣 (2色)",
-      "price": "NT$988",
-      "url": "/product/detail.html?product_no=7972",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7972_M27_dark_runway.mp4?v=1796345684473",
-      "raw_price": 988
-    },
-    {
       "product_no": 7852,
       "model_id": "M46",
       "brand": "BRUNCH",
@@ -75,6 +65,16 @@
       "url": "/product/detail.html?product_no=7852",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7852_M46_dark_runway.mp4?v=1795783261",
       "raw_price": 1803
+    },
+    {
+      "product_no": 7972,
+      "model_id": "M27",
+      "brand": "ATOFF",
+      "name": "ATOFF Bell 親膚柔暖高領打底上衣 (2色)",
+      "price": "NT$988",
+      "url": "/product/detail.html?product_no=7972",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7972_M27_dark_runway.mp4?v=1796345684473",
+      "raw_price": 988
     },
     {
       "product_no": 7969,
@@ -157,16 +157,6 @@
       "raw_price": 1926
     },
     {
-      "product_no": 7937,
-      "model_id": "M27",
-      "brand": "ATOFF",
-      "name": "ATOFF 鄉村小屋T恤 (3色)",
-      "price": "NT$1,259",
-      "url": "/product/detail.html?product_no=7937",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7937_M27_dark_runway.mp4",
-      "raw_price": 1259
-    },
-    {
       "product_no": 8015,
       "model_id": "M72",
       "brand": "UNDERSON",
@@ -175,6 +165,16 @@
       "url": "/product/detail.html?product_no=8015",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8015_M72_dark_runway.mp4?v=1796596800107",
       "raw_price": 1012
+    },
+    {
+      "product_no": 7937,
+      "model_id": "M27",
+      "brand": "ATOFF",
+      "name": "ATOFF 鄉村小屋T恤 (3色)",
+      "price": "NT$1,259",
+      "url": "/product/detail.html?product_no=7937",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7937_M27_dark_runway.mp4",
+      "raw_price": 1259
     },
     {
       "product_no": 8019,
@@ -227,6 +227,16 @@
       "raw_price": 1087
     },
     {
+      "product_no": 7930,
+      "model_id": "M72",
+      "brand": "UNDERSON",
+      "name": "UNDERSON 烏爾斯撞色插肩上衣 (3色)",
+      "price": "NT$1,136",
+      "url": "/product/detail.html?product_no=7930",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7930_M72_dark_runway.mp4?v=1796176044",
+      "raw_price": 1136
+    },
+    {
       "product_no": 7882,
       "model_id": "M46",
       "brand": "BRUNCH",
@@ -235,16 +245,6 @@
       "url": "/product/detail.html?product_no=7882",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7882_M46_dark_runway.mp4?v=1796078849",
       "raw_price": 2000
-    },
-    {
-      "product_no": 7936,
-      "model_id": "M25",
-      "brand": "LAKE",
-      "name": "LAKE Saint 親膚柔暖質感針織毛衣 (6色)",
-      "price": "NT$1,655",
-      "url": "/product/detail.html?product_no=7936",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7936_M25_dark_runway.mp4?v=1796165231",
-      "raw_price": 1655
     }
   ],
   "banners": [
@@ -5351,7 +5351,7 @@
           "product_no": 7971,
           "name": "NUESE Villain 保暖內刷毛落地寬褲 (2色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261218/c2860a63375a41ce666014b78c89b345.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261218/352db45d1b19913522593ccfe0247083.jpg",
           "raw_price": 2198,
           "member_price": 2089,
           "member_group_dc": "T",
@@ -6097,18 +6097,18 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-18T14:45:09+09:00",
+    "synced_at_kst": "2026-12-18T15:00:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
       8007,
-      7858,
       7912,
+      7858,
       7823,
       8025,
+      7852,
       7972,
       7973,
-      7852,
       7969,
       7975,
       8005,
