@@ -17,16 +17,6 @@
       "raw_price": 1087
     },
     {
-      "product_no": 8007,
-      "model_id": "M31",
-      "brand": "BASKET",
-      "name": "BASKET Pepper 高領T恤 (2色)",
-      "price": "NT$790",
-      "url": "/product/detail.html?product_no=8007",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8007_M31_dark_runway.mp4?v=1796165231",
-      "raw_price": 790
-    },
-    {
       "product_no": 7858,
       "model_id": "M46",
       "brand": "BRUNCH",
@@ -35,6 +25,16 @@
       "url": "/product/detail.html?product_no=7858",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7858_M46_dark_runway.mp4?v=1796078849",
       "raw_price": 1333
+    },
+    {
+      "product_no": 8007,
+      "model_id": "M31",
+      "brand": "BASKET",
+      "name": "BASKET Pepper 高領T恤 (2色)",
+      "price": "NT$790",
+      "url": "/product/detail.html?product_no=8007",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8007_M31_dark_runway.mp4?v=1796165231",
+      "raw_price": 790
     },
     {
       "product_no": 7912,
@@ -5207,7 +5207,7 @@
           "product_no": 7963,
           "name": "UNDERSON Lua 舒適垂墜棉質寬褲 (2色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261218/d015a3020e4ef5264d3e2c6837ee4682.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261218/32a76409893971e1487a2e070efeda91.jpg",
           "raw_price": 1926,
           "member_price": 1830,
           "member_group_dc": "T",
@@ -6097,12 +6097,12 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-18T12:30:10+09:00",
+    "synced_at_kst": "2026-12-18T12:45:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
-      8007,
       7858,
+      8007,
       7912,
       7823,
       7973,
