@@ -57,14 +57,14 @@
       "raw_price": 1333
     },
     {
-      "product_no": 7852,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH Low 燈芯絨褲 (3色)",
-      "price": "NT$1,803",
-      "url": "/product/detail.html?product_no=7852",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7852_M46_dark_runway.mp4?v=1795783261",
-      "raw_price": 1803
+      "product_no": 7969,
+      "model_id": "M25",
+      "brand": "LAKE",
+      "name": "LAKE 艾蕾褲款 (4色)",
+      "price": "NT$1,284",
+      "url": "/product/detail.html?product_no=7969",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7969_M25_dark_runway.mp4?v=1795661484",
+      "raw_price": 1284
     },
     {
       "product_no": 7972,
@@ -77,6 +77,16 @@
       "raw_price": 988
     },
     {
+      "product_no": 7852,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH Low 燈芯絨褲 (3色)",
+      "price": "NT$1,803",
+      "url": "/product/detail.html?product_no=7852",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7852_M46_dark_runway.mp4?v=1795783261",
+      "raw_price": 1803
+    },
+    {
       "product_no": 7975,
       "model_id": "M27",
       "brand": "ATOFF",
@@ -85,16 +95,6 @@
       "url": "/product/detail.html?product_no=7975",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7975_M27_dark_runway.mp4?v=1796176044",
       "raw_price": 864
-    },
-    {
-      "product_no": 7969,
-      "model_id": "M25",
-      "brand": "LAKE",
-      "name": "LAKE 艾蕾褲款 (4色)",
-      "price": "NT$1,284",
-      "url": "/product/detail.html?product_no=7969",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7969_M25_dark_runway.mp4?v=1795661484",
-      "raw_price": 1284
     },
     {
       "product_no": 8005,
@@ -5944,7 +5944,7 @@
           "product_no": 8002,
           "name": "BASKET Clay 半身裙 (2色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/87976b323a194be87760300829d022dd.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261218/dcf6159c376c9876fa249fc8402cbbca.jpg",
           "raw_price": 1531,
           "member_price": 1455,
           "member_group_dc": "T",
@@ -6097,7 +6097,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-18T11:00:10+09:00",
+    "synced_at_kst": "2026-12-18T11:15:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -6106,10 +6106,10 @@
       7912,
       7823,
       7973,
-      7852,
-      7972,
-      7975,
       7969,
+      7972,
+      7852,
+      7975,
       8025,
       7983,
       7988,
