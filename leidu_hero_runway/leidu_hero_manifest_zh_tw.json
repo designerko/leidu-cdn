@@ -207,16 +207,6 @@
       "raw_price": 988
     },
     {
-      "product_no": 7954,
-      "model_id": "M68",
-      "brand": "SOAP & WATER",
-      "name": "SOAP & WATER 柯莉褲 (3色)",
-      "price": "NT$1,580",
-      "url": "/product/detail.html?product_no=7954",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7954_M68_dark_runway.mp4?v=1797215209436",
-      "raw_price": 1580
-    },
-    {
       "product_no": 7930,
       "model_id": "M72",
       "brand": "UNDERSON",
@@ -245,6 +235,16 @@
       "url": "/product/detail.html?product_no=7995",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7995_M29_dark_runway.mp4?v=1796338185",
       "raw_price": 1580
+    },
+    {
+      "product_no": 7882,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 莫斯牛仔褲 (1色)",
+      "price": "NT$2,000",
+      "url": "/product/detail.html?product_no=7882",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7882_M46_dark_runway.mp4?v=1796078849",
+      "raw_price": 2000
     }
   ],
   "banners": [
@@ -5351,7 +5351,7 @@
           "product_no": 7971,
           "name": "NUESE Villain 保暖內刷毛落地寬褲 (2色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261218/3175c6546c0cc42e2a5e6b2f2a144e25.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261218/e8188f8d627eb0462f677901b08d46cc.jpg",
           "raw_price": 2198,
           "member_price": 2089,
           "member_group_dc": "T",
@@ -6097,7 +6097,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-18T21:30:09+09:00",
+    "synced_at_kst": "2026-12-18T22:30:08+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
