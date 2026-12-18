@@ -2385,7 +2385,7 @@
           "product_no": 7335,
           "name": "어토프 보우 브이 맨투맨",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/a690be2cd5b061f30db5d2942adee8c7.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261218/c4235b1271010442e757250cc4fddf16.jpg",
           "raw_price": 51000,
           "member_price": 44880,
           "member_group_dc": "T",
@@ -3975,7 +3975,7 @@
           "product_no": 7987,
           "name": "브런치 보노 티셔츠",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261215/979472f7251048f0d3cd715a11b9942a.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261218/97bd8e33d42f4396aa4cfd8b6b999296.jpg",
           "raw_price": 46000,
           "member_price": 40480,
           "member_group_dc": "T",
@@ -6143,7 +6143,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-18T19:30:08+09:00",
+    "synced_at_kst": "2026-12-18T19:45:09+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
