@@ -207,6 +207,16 @@
       "raw_price": 988
     },
     {
+      "product_no": 7995,
+      "model_id": "M29",
+      "brand": "NUESE",
+      "name": "NUESE 阿黛拉套裝 (4色)",
+      "price": "NT$1,580",
+      "url": "/product/detail.html?product_no=7995",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7995_M29_dark_runway.mp4?v=1796338185",
+      "raw_price": 1580
+    },
+    {
       "product_no": 7849,
       "model_id": "M46",
       "brand": "BRUNCH",
@@ -235,16 +245,6 @@
       "url": "/product/detail.html?product_no=7982",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7982_M46_dark_runway.mp4?v=1796078849",
       "raw_price": 1136
-    },
-    {
-      "product_no": 7995,
-      "model_id": "M29",
-      "brand": "NUESE",
-      "name": "NUESE 阿黛拉套裝 (4色)",
-      "price": "NT$1,580",
-      "url": "/product/detail.html?product_no=7995",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7995_M29_dark_runway.mp4?v=1796338185",
-      "raw_price": 1580
     }
   ],
   "banners": [
@@ -5351,7 +5351,7 @@
           "product_no": 7971,
           "name": "NUESE Villain 保暖內刷毛落地寬褲 (2色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/b6014cb02acac7df75492bccfaaf7b2a.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261218/c2860a63375a41ce666014b78c89b345.jpg",
           "raw_price": 2198,
           "member_price": 2089,
           "member_group_dc": "T",
@@ -6097,7 +6097,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-18T11:15:09+09:00",
+    "synced_at_kst": "2026-12-18T11:30:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
