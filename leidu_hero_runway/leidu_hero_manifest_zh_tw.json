@@ -107,16 +107,6 @@
       "raw_price": 988
     },
     {
-      "product_no": 8002,
-      "model_id": "M31",
-      "brand": "BASKET",
-      "name": "BASKET Clay 半身裙 (2色)",
-      "price": "NT$1,531",
-      "url": "/product/detail.html?product_no=8002",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8002_M31_dark_runway.mp4?v=1796251764",
-      "raw_price": 1531
-    },
-    {
       "product_no": 8000,
       "model_id": "M27",
       "brand": "ATOFF",
@@ -125,6 +115,16 @@
       "url": "/product/detail.html?product_no=8000",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8000_M27_dark_runway.mp4?v=1796251764",
       "raw_price": 1383
+    },
+    {
+      "product_no": 8002,
+      "model_id": "M31",
+      "brand": "BASKET",
+      "name": "BASKET Clay 半身裙 (2色)",
+      "price": "NT$1,531",
+      "url": "/product/detail.html?product_no=8002",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8002_M31_dark_runway.mp4?v=1796251764",
+      "raw_price": 1531
     },
     {
       "product_no": 7918,
@@ -5944,7 +5944,7 @@
           "product_no": 8002,
           "name": "BASKET Clay 半身裙 (2色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261218/dcf6159c376c9876fa249fc8402cbbca.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261218/435ca13243e43752dc0e1f95a2c6da72.jpg",
           "raw_price": 1531,
           "member_price": 1455,
           "member_group_dc": "T",
@@ -6097,7 +6097,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-18T12:15:09+09:00",
+    "synced_at_kst": "2026-12-18T12:30:10+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -6114,8 +6114,8 @@
       7983,
       7988,
       8005,
-      8002,
       8000,
+      8002,
       8021,
       7918,
       7424,
