@@ -197,16 +197,6 @@
       "raw_price": 1852
     },
     {
-      "product_no": 7982,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 刷毛半身裙 (3色)",
-      "price": "NT$1,136",
-      "url": "/product/detail.html?product_no=7982",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7982_M46_dark_runway.mp4?v=1796078849",
-      "raw_price": 1136
-    },
-    {
       "product_no": 7974,
       "model_id": "M27",
       "brand": "ATOFF",
@@ -235,6 +225,16 @@
       "url": "/product/detail.html?product_no=7849",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7849_M46_dark_runway.mp4?v=1796532000136",
       "raw_price": 1087
+    },
+    {
+      "product_no": 7982,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 刷毛半身裙 (3色)",
+      "price": "NT$1,136",
+      "url": "/product/detail.html?product_no=7982",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7982_M46_dark_runway.mp4?v=1796078849",
+      "raw_price": 1136
     },
     {
       "product_no": 7995,
@@ -4714,7 +4714,7 @@
           "product_no": 7936,
           "name": "LAKE Saint 親膚柔暖質感針織毛衣 (6色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261218/c72c3678424640f703dac2091bba9aac.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261218/c95aeed551ace6c484e6686ad73300d5.jpg",
           "raw_price": 1655,
           "member_price": 1573,
           "member_group_dc": "T",
@@ -6097,7 +6097,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-18T09:30:10+09:00",
+    "synced_at_kst": "2026-12-18T09:45:10+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -6112,11 +6112,11 @@
       7969,
       7988,
       7983,
+      8025,
       8005,
       7918,
       8000,
       8002,
-      8025,
       8021,
       7424,
       7335,
