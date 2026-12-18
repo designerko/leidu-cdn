@@ -17,16 +17,6 @@
       "raw_price": 1087
     },
     {
-      "product_no": 7858,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 個性條紋T恤 (3色)",
-      "price": "NT$1,333",
-      "url": "/product/detail.html?product_no=7858",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7858_M46_dark_runway.mp4?v=1796078849",
-      "raw_price": 1333
-    },
-    {
       "product_no": 8007,
       "model_id": "M31",
       "brand": "BASKET",
@@ -35,6 +25,16 @@
       "url": "/product/detail.html?product_no=8007",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8007_M31_dark_runway.mp4?v=1796165231",
       "raw_price": 790
+    },
+    {
+      "product_no": 7858,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 個性條紋T恤 (3色)",
+      "price": "NT$1,333",
+      "url": "/product/detail.html?product_no=7858",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7858_M46_dark_runway.mp4?v=1796078849",
+      "raw_price": 1333
     },
     {
       "product_no": 7912,
@@ -107,6 +107,16 @@
       "raw_price": 988
     },
     {
+      "product_no": 7918,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 卡夫高領T恤 (3色)",
+      "price": "NT$1,087",
+      "url": "/product/detail.html?product_no=7918",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7918_M46_dark_runway.mp4?v=1795657380",
+      "raw_price": 1087
+    },
+    {
       "product_no": 8000,
       "model_id": "M27",
       "brand": "ATOFF",
@@ -125,16 +135,6 @@
       "url": "/product/detail.html?product_no=8002",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8002_M31_dark_runway.mp4?v=1796251764",
       "raw_price": 1531
-    },
-    {
-      "product_no": 7918,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 卡夫高領T恤 (3色)",
-      "price": "NT$1,087",
-      "url": "/product/detail.html?product_no=7918",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7918_M46_dark_runway.mp4?v=1795657380",
-      "raw_price": 1087
     },
     {
       "product_no": 7335,
@@ -227,16 +227,6 @@
       "raw_price": 1087
     },
     {
-      "product_no": 7936,
-      "model_id": "M25",
-      "brand": "LAKE",
-      "name": "LAKE Saint 親膚柔暖質感針織毛衣 (6色)",
-      "price": "NT$1,655",
-      "url": "/product/detail.html?product_no=7936",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7936_M25_dark_runway.mp4?v=1796165231",
-      "raw_price": 1655
-    },
-    {
       "product_no": 7982,
       "model_id": "M46",
       "brand": "BRUNCH",
@@ -245,6 +235,16 @@
       "url": "/product/detail.html?product_no=7982",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7982_M46_dark_runway.mp4?v=1796078849",
       "raw_price": 1136
+    },
+    {
+      "product_no": 7882,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 莫斯牛仔褲 (1色)",
+      "price": "NT$2,000",
+      "url": "/product/detail.html?product_no=7882",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7882_M46_dark_runway.mp4?v=1796078849",
+      "raw_price": 2000
     }
   ],
   "banners": [
@@ -5881,7 +5881,7 @@
           "product_no": 8007,
           "name": "BASKET Pepper 高領T恤 (2色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261218/faebaf92bfddacebeada7879ae715a72.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261218/f237b18e50f0611aaf9fdcb165b1b84e.jpg",
           "raw_price": 790,
           "member_price": 751,
           "member_group_dc": "T",
@@ -6006,7 +6006,7 @@
           "product_no": 8007,
           "name": "BASKET Pepper 高領T恤 (2色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261218/faebaf92bfddacebeada7879ae715a72.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261218/f237b18e50f0611aaf9fdcb165b1b84e.jpg",
           "raw_price": 790,
           "member_price": 751,
           "member_group_dc": "T",
@@ -6097,27 +6097,27 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-18T12:45:09+09:00",
+    "synced_at_kst": "2026-12-18T13:00:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
-      7858,
       8007,
+      7858,
       7912,
       7823,
-      7973,
       7969,
       7972,
+      7973,
       7852,
       7975,
       8025,
-      7983,
       7988,
+      7983,
       8005,
-      8000,
-      8002,
       8021,
       7918,
+      8000,
+      8002,
       7424,
       7335,
       7382,
