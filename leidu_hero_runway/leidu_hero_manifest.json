@@ -1773,7 +1773,7 @@
           "product_no": 7855,
           "name": "언더슨 26 부클 머플러",
           "role_label": "ACC",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/2ee43258d79ea2efe41b836e9f1a9983.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261218/9d0a8ec189672dd88d5c53b400feee95.jpg",
           "raw_price": 41000,
           "member_price": 36080,
           "member_group_dc": "T",
@@ -4800,7 +4800,7 @@
           "product_no": 7827,
           "name": "브런치 크루울아노락",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261215/1bd50791699dae9c1d9f709c3eb629c7.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261218/9f3a867661216f851c3726f95ae37aa6.jpg",
           "raw_price": 121000,
           "member_price": 106480,
           "member_group_dc": "T",
@@ -5792,7 +5792,7 @@
           "product_no": 7696,
           "name": "어토프 폴라자수 스커트",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/701cf2a06545b0d9745ea8a3a5dccd55.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261218/23fdc824af8a0d5f594725958b60d37b.jpg",
           "raw_price": 59000,
           "member_price": 51920,
           "member_group_dc": "T",
@@ -6143,7 +6143,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-18T20:15:09+09:00",
+    "synced_at_kst": "2026-12-18T20:30:09+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
