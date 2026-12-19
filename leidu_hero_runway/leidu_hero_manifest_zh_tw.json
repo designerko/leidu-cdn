@@ -157,16 +157,6 @@
       "raw_price": 1926
     },
     {
-      "product_no": 8019,
-      "model_id": "M68",
-      "brand": "SOAP & WATER",
-      "name": "SOAP & WATER 九分褲 (1色)",
-      "price": "NT$2,321",
-      "url": "/product/detail.html?product_no=8019",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8019_M68_dark_runway.mp4?v=1797215209436",
-      "raw_price": 2321
-    },
-    {
       "product_no": 7937,
       "model_id": "M27",
       "brand": "ATOFF",
@@ -185,6 +175,16 @@
       "url": "/product/detail.html?product_no=8015",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8015_M72_dark_runway.mp4?v=1796596800107",
       "raw_price": 1012
+    },
+    {
+      "product_no": 8019,
+      "model_id": "M68",
+      "brand": "SOAP & WATER",
+      "name": "SOAP & WATER 九分褲 (1色)",
+      "price": "NT$2,321",
+      "url": "/product/detail.html?product_no=8019",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8019_M68_dark_runway.mp4?v=1797215209436",
+      "raw_price": 2321
     },
     {
       "product_no": 7519,
@@ -6097,7 +6097,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-19T17:30:09+09:00",
+    "synced_at_kst": "2026-12-19T17:45:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
