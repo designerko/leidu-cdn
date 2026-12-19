@@ -217,6 +217,16 @@
       "raw_price": 1136
     },
     {
+      "product_no": 7706,
+      "model_id": "M31",
+      "brand": "BASKET",
+      "name": "BASKET Burning 柔軟高領內搭上衣 (3色)",
+      "price": "NT$938",
+      "url": "/product/detail.html?product_no=7706",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7706_M31_dark_runway.mp4",
+      "raw_price": 938
+    },
+    {
       "product_no": 7995,
       "model_id": "M29",
       "brand": "NUESE",
@@ -235,16 +245,6 @@
       "url": "/product/detail.html?product_no=7882",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7882_M46_dark_runway.mp4?v=1796078849",
       "raw_price": 2000
-    },
-    {
-      "product_no": 7954,
-      "model_id": "M68",
-      "brand": "SOAP & WATER",
-      "name": "SOAP & WATER 柯莉褲 (3色)",
-      "price": "NT$1,580",
-      "url": "/product/detail.html?product_no=7954",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7954_M68_dark_runway.mp4?v=1797215209436",
-      "raw_price": 1580
     }
   ],
   "banners": [
@@ -3233,7 +3233,7 @@
           "product_no": 7852,
           "name": "BRUNCH Low 燈芯絨褲 (3色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261218/ecd971f90bb5878dafd0694539483914.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261219/545f2b3d63362df6abfa537afc63798e.jpg",
           "raw_price": 1803,
           "member_price": 1713,
           "member_group_dc": "T",
@@ -3568,7 +3568,7 @@
           "product_no": 7852,
           "name": "BRUNCH Low 燈芯絨褲 (3色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261218/ecd971f90bb5878dafd0694539483914.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261219/545f2b3d63362df6abfa537afc63798e.jpg",
           "raw_price": 1803,
           "member_price": 1713,
           "member_group_dc": "T",
@@ -4104,7 +4104,7 @@
           "product_no": 7852,
           "name": "BRUNCH Low 燈芯絨褲 (3色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261218/ecd971f90bb5878dafd0694539483914.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261219/545f2b3d63362df6abfa537afc63798e.jpg",
           "raw_price": 1803,
           "member_price": 1713,
           "member_group_dc": "T",
@@ -6097,7 +6097,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-19T15:00:09+09:00",
+    "synced_at_kst": "2026-12-19T15:15:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -6112,8 +6112,8 @@
       7972,
       7975,
       7983,
-      8021,
       7988,
+      8021,
       8002,
       7918,
       8000,
