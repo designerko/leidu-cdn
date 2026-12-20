@@ -187,16 +187,6 @@
       "raw_price": 988
     },
     {
-      "product_no": 7519,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 親膚內刷毛立體抽繩束口棉褲 (3色)",
-      "price": "NT$1,852",
-      "url": "/product/detail.html?product_no=7519",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7519_M46_dark_runway.mp4",
-      "raw_price": 1852
-    },
-    {
       "product_no": 8015,
       "model_id": "M72",
       "brand": "UNDERSON",
@@ -205,6 +195,16 @@
       "url": "/product/detail.html?product_no=8015",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8015_M72_dark_runway.mp4?v=1796596800107",
       "raw_price": 1012
+    },
+    {
+      "product_no": 7519,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 親膚內刷毛立體抽繩束口棉褲 (3色)",
+      "price": "NT$1,852",
+      "url": "/product/detail.html?product_no=7519",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7519_M46_dark_runway.mp4",
+      "raw_price": 1852
     },
     {
       "product_no": 7930,
@@ -5414,7 +5414,7 @@
           "product_no": 7976,
           "name": "ATOFF Abel 慵懶插肩羊毛長版大衣 (2色)",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/7a78c3f17ef7bf1e0d0f83809cd0533b.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261220/cef3faa05b9511584c0e5e33f1abbfed.jpg",
           "raw_price": 5087,
           "member_price": 4833,
           "member_group_dc": "T",
@@ -5570,7 +5570,7 @@
           "product_no": 7951,
           "name": "BRUNCH Margaret 質感剪裁環保皮草外套 (單色)",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/bed1677ae19e3e41dbe3a6516632fe0d.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261220/b19c7f943468ffc756f382b2a8190b49.jpg",
           "raw_price": 6272,
           "member_price": 5959,
           "member_group_dc": "T",
@@ -5602,7 +5602,7 @@
           "product_no": 7951,
           "name": "BRUNCH Margaret 質感剪裁環保皮草外套 (單色)",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/bed1677ae19e3e41dbe3a6516632fe0d.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261220/b19c7f943468ffc756f382b2a8190b49.jpg",
           "raw_price": 6272,
           "member_price": 5959,
           "member_group_dc": "T",
@@ -5806,7 +5806,7 @@
           "product_no": 7976,
           "name": "ATOFF Abel 慵懶插肩羊毛長版大衣 (2色)",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/7a78c3f17ef7bf1e0d0f83809cd0533b.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261220/cef3faa05b9511584c0e5e33f1abbfed.jpg",
           "raw_price": 5087,
           "member_price": 4833,
           "member_group_dc": "T",
@@ -5838,7 +5838,7 @@
           "product_no": 7976,
           "name": "ATOFF Abel 慵懶插肩羊毛長版大衣 (2色)",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/7a78c3f17ef7bf1e0d0f83809cd0533b.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261220/cef3faa05b9511584c0e5e33f1abbfed.jpg",
           "raw_price": 5087,
           "member_price": 4833,
           "member_group_dc": "T",
@@ -6097,7 +6097,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-20T23:00:09+09:00",
+    "synced_at_kst": "2026-12-20T23:30:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
