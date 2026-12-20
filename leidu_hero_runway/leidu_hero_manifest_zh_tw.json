@@ -107,16 +107,6 @@
       "raw_price": 1531
     },
     {
-      "product_no": 7918,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 卡夫高領T恤 (3色)",
-      "price": "NT$1,087",
-      "url": "/product/detail.html?product_no=7918",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7918_M46_dark_runway.mp4?v=1795657380",
-      "raw_price": 1087
-    },
-    {
       "product_no": 8000,
       "model_id": "M27",
       "brand": "ATOFF",
@@ -135,6 +125,16 @@
       "url": "/product/detail.html?product_no=8005",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8005_M31_dark_runway.mp4?v=1796165231",
       "raw_price": 988
+    },
+    {
+      "product_no": 7918,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 卡夫高領T恤 (3色)",
+      "price": "NT$1,087",
+      "url": "/product/detail.html?product_no=7918",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7918_M46_dark_runway.mp4?v=1795657380",
+      "raw_price": 1087
     },
     {
       "product_no": 7335,
@@ -4956,7 +4956,7 @@
           "product_no": 7937,
           "name": "ATOFF 鄉村小屋T恤 (3色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261219/eb0105565a0271a976eb223437616500.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261220/a70f1ac0af58b5173e282dce72a045b7.jpg",
           "raw_price": 1259,
           "member_price": 1197,
           "member_group_dc": "T",
@@ -4977,7 +4977,7 @@
           "product_no": 7937,
           "name": "ATOFF 鄉村小屋T恤 (3色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261219/eb0105565a0271a976eb223437616500.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261220/a70f1ac0af58b5173e282dce72a045b7.jpg",
           "raw_price": 1259,
           "member_price": 1197,
           "member_group_dc": "T",
@@ -5442,7 +5442,7 @@
           "product_no": 7973,
           "name": "ATOFF Grand 保暖刷毛休閒寬褲 (3色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261218/801e0f989ddfbe7ef05b4090305fd469.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261220/3a8b0f7d67f8f77fedfbdbe9eeaefd0d.jpg",
           "raw_price": 1531,
           "member_price": 1455,
           "member_group_dc": "T",
@@ -5463,7 +5463,7 @@
           "product_no": 7973,
           "name": "ATOFF Grand 保暖刷毛休閒寬褲 (3色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261218/801e0f989ddfbe7ef05b4090305fd469.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261220/3a8b0f7d67f8f77fedfbdbe9eeaefd0d.jpg",
           "raw_price": 1531,
           "member_price": 1455,
           "member_group_dc": "T",
@@ -5727,7 +5727,7 @@
           "product_no": 8000,
           "name": "ATOFF Ever 連帽T恤 (2色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/458cb161e07c3e41df4981cd97c02a5c.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261220/1dc028fb28cc30f91216fc595b11a4b4.jpg",
           "raw_price": 1383,
           "member_price": 1314,
           "member_group_dc": "T",
@@ -6007,7 +6007,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-20T20:00:09+09:00",
+    "synced_at_kst": "2026-12-20T20:30:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -6025,9 +6025,9 @@
       7988,
       8021,
       8002,
-      7918,
       8000,
       8005,
+      7918,
       7424,
       7335,
       7382,
