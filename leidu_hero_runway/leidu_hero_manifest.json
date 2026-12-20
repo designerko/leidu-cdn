@@ -37,7 +37,7 @@
       "url": "/product/detail.html?product_no=7977",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7977_M27_dark_runway.mp4?v=1795784077",
       "raw_price": 190000,
-      "best30_rank": 3
+      "best30_rank": 4
     },
     {
       "product_no": 8019,
@@ -48,7 +48,7 @@
       "url": "/product/detail.html?product_no=8019",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8019_M68_dark_runway.mp4?v=1797215209436",
       "raw_price": 94000,
-      "best30_rank": 6
+      "best30_rank": 7
     },
     {
       "product_no": 7979,
@@ -59,216 +59,7 @@
       "url": "/product/detail.html?product_no=7979",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7979_M57_dark_runway.mp4?v=1796683200174",
       "raw_price": 78000,
-      "best30_rank": 8
-    },
-    {
-      "product_no": 7858,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "브런치 엣지 스트라이프 티셔츠",
-      "price": "54,000원",
-      "url": "/product/detail.html?product_no=7858",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7858_M46_dark_runway.mp4?v=1796078849",
-      "raw_price": 54000,
-      "best30_rank": 4
-    },
-    {
-      "product_no": 7976,
-      "model_id": "M27",
-      "brand": "ATOFF",
-      "name": "어토프 아벨 나그랑 코트",
-      "price": "206,000원",
-      "url": "/product/detail.html?product_no=7976",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7976_M27_dark_runway.mp4?v=1795819686",
-      "raw_price": 206000,
-      "best30_rank": 3
-    },
-    {
-      "product_no": 7942,
-      "model_id": "M31",
-      "brand": "BASKET",
-      "name": "바스켓 프랩 롱 스커트",
-      "price": "48,000원",
-      "url": "/product/detail.html?product_no=7942",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7942_M31_dark_runway.mp4",
-      "raw_price": 48000,
-      "best30_rank": 11
-    },
-    {
-      "product_no": 7891,
-      "model_id": "M72",
-      "brand": "UNDERSON",
-      "name": "언더슨 26 숄 머플러",
-      "price": "40,000원",
-      "url": "/product/detail.html?product_no=7891",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7891_M72_dark_runway.mp4",
-      "raw_price": 40000,
-      "best30_rank": 12
-    },
-    {
-      "product_no": 7519,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "브런치 코니 조거 팬츠",
-      "price": "75,000원",
-      "url": "/product/detail.html?product_no=7519",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7519_M46_dark_runway.mp4",
-      "raw_price": 75000,
-      "best30_rank": 14
-    },
-    {
-      "product_no": 7972,
-      "model_id": "M27",
-      "brand": "ATOFF",
-      "name": "어토프 벨 폴라 티셔츠",
-      "price": "40,000원",
-      "url": "/product/detail.html?product_no=7972",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7972_M27_dark_runway.mp4?v=1796345684473",
-      "raw_price": 40000,
       "best30_rank": 9
-    },
-    {
-      "product_no": 7865,
-      "model_id": "M31",
-      "brand": "BASKET",
-      "name": "바스켓 숄 머플러",
-      "price": "78,000원",
-      "url": "/product/detail.html?product_no=7865",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7865_M31_dark_runway.mp4",
-      "raw_price": 78000,
-      "best30_rank": 15
-    },
-    {
-      "product_no": 8015,
-      "model_id": "M72",
-      "brand": "UNDERSON",
-      "name": "언더슨 포그 딥 브이넥",
-      "price": "41,000원",
-      "url": "/product/detail.html?product_no=8015",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8015_M72_dark_runway.mp4?v=1796596800107",
-      "raw_price": 41000,
-      "best30_rank": 18
-    },
-    {
-      "product_no": 7995,
-      "model_id": "M29",
-      "brand": "NUESE",
-      "name": "누즈 아델라 세트",
-      "price": "64,000원",
-      "url": "/product/detail.html?product_no=7995",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7995_M29_dark_runway.mp4?v=1796338185",
-      "raw_price": 64000,
-      "best30_rank": 23
-    },
-    {
-      "product_no": 7975,
-      "model_id": "M27",
-      "brand": "ATOFF",
-      "name": "어토프 토리 기모 티셔츠",
-      "price": "35,000원",
-      "url": "/product/detail.html?product_no=7975",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7975_M27_dark_runway.mp4?v=1796176044",
-      "raw_price": 35000,
-      "best30_rank": 10
-    },
-    {
-      "product_no": 8002,
-      "model_id": "M31",
-      "brand": "BASKET",
-      "name": "바스켓 클레이 스커트",
-      "price": "62,000원",
-      "url": "/product/detail.html?product_no=8002",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8002_M31_dark_runway.mp4?v=1796251764",
-      "raw_price": 62000,
-      "best30_rank": 19
-    },
-    {
-      "product_no": 7984,
-      "model_id": "M72",
-      "brand": "UNDERSON",
-      "name": "언더슨 해리 울 스트라이프 티셔츠",
-      "price": "83,000원",
-      "url": "/product/detail.html?product_no=7984",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7984_M72_dark_runway.mp4?v=1796532000136",
-      "raw_price": 83000,
-      "best30_rank": 25
-    },
-    {
-      "product_no": 7994,
-      "model_id": "M29",
-      "brand": "NUESE",
-      "name": "누즈 시리 후리스 팬츠",
-      "price": "142,000원",
-      "url": "/product/detail.html?product_no=7994",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7994_M29_dark_runway.mp4?v=1796596800107",
-      "raw_price": 142000,
-      "best30_rank": 23
-    },
-    {
-      "product_no": 7974,
-      "model_id": "M27",
-      "brand": "ATOFF",
-      "name": "어토프 벨벳 스카프",
-      "price": "40,000원",
-      "url": "/product/detail.html?product_no=7974",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7974_M27_dark_runway.mp4?v=1795657380",
-      "raw_price": 40000,
-      "best30_rank": 10
-    },
-    {
-      "product_no": 8003,
-      "model_id": "M31",
-      "brand": "BASKET",
-      "name": "바스켓 누아 토글 코트",
-      "price": "227,000원",
-      "url": "/product/detail.html?product_no=8003",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8003_M31_dark_runway.mp4?v=1796251764",
-      "raw_price": 227000,
-      "best30_rank": 19
-    },
-    {
-      "product_no": 7982,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "브런치 플리스 스커트",
-      "price": "46,000원",
-      "url": "/product/detail.html?product_no=7982",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7982_M46_dark_runway.mp4?v=1796078849",
-      "raw_price": 46000,
-      "best30_rank": 26
-    },
-    {
-      "product_no": 7997,
-      "model_id": "M29",
-      "brand": "NUESE",
-      "name": "누즈 제트 벨벳 스커트",
-      "price": "60,000원",
-      "url": "/product/detail.html?product_no=7997",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7997_M29_dark_runway.mp4?v=1796345684473",
-      "raw_price": 60000,
-      "best30_rank": 24
-    },
-    {
-      "product_no": 7381,
-      "model_id": "M27",
-      "brand": "ATOFF",
-      "name": "어토프 아카이브 데님 팬츠",
-      "price": "72,000원",
-      "url": "/product/detail.html?product_no=7381",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7381_M27_dark_runway.mp4?v=1795657380",
-      "raw_price": 72000,
-      "best30_rank": 16
-    },
-    {
-      "product_no": 8007,
-      "model_id": "M31",
-      "brand": "BASKET",
-      "name": "바스켓 페퍼 폴라 티셔츠",
-      "price": "32,000원",
-      "url": "/product/detail.html?product_no=8007",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8007_M31_dark_runway.mp4?v=1796165231",
-      "raw_price": 32000,
-      "best30_rank": 20
     },
     {
       "product_no": 8009,
@@ -279,7 +70,216 @@
       "url": "/product/detail.html?product_no=8009",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8009_M46_dark_runway.mp4?v=1796338185",
       "raw_price": 318000,
-      "best30_rank": 29
+      "best30_rank": 3
+    },
+    {
+      "product_no": 7976,
+      "model_id": "M27",
+      "brand": "ATOFF",
+      "name": "어토프 아벨 나그랑 코트",
+      "price": "206,000원",
+      "url": "/product/detail.html?product_no=7976",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7976_M27_dark_runway.mp4?v=1795819686",
+      "raw_price": 206000,
+      "best30_rank": 4
+    },
+    {
+      "product_no": 7942,
+      "model_id": "M31",
+      "brand": "BASKET",
+      "name": "바스켓 프랩 롱 스커트",
+      "price": "48,000원",
+      "url": "/product/detail.html?product_no=7942",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7942_M31_dark_runway.mp4",
+      "raw_price": 48000,
+      "best30_rank": 12
+    },
+    {
+      "product_no": 7891,
+      "model_id": "M72",
+      "brand": "UNDERSON",
+      "name": "언더슨 26 숄 머플러",
+      "price": "40,000원",
+      "url": "/product/detail.html?product_no=7891",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7891_M72_dark_runway.mp4",
+      "raw_price": 40000,
+      "best30_rank": 13
+    },
+    {
+      "product_no": 7858,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "브런치 엣지 스트라이프 티셔츠",
+      "price": "54,000원",
+      "url": "/product/detail.html?product_no=7858",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7858_M46_dark_runway.mp4?v=1796078849",
+      "raw_price": 54000,
+      "best30_rank": 5
+    },
+    {
+      "product_no": 7972,
+      "model_id": "M27",
+      "brand": "ATOFF",
+      "name": "어토프 벨 폴라 티셔츠",
+      "price": "40,000원",
+      "url": "/product/detail.html?product_no=7972",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7972_M27_dark_runway.mp4?v=1796345684473",
+      "raw_price": 40000,
+      "best30_rank": 10
+    },
+    {
+      "product_no": 7865,
+      "model_id": "M31",
+      "brand": "BASKET",
+      "name": "바스켓 숄 머플러",
+      "price": "78,000원",
+      "url": "/product/detail.html?product_no=7865",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7865_M31_dark_runway.mp4",
+      "raw_price": 78000,
+      "best30_rank": 16
+    },
+    {
+      "product_no": 8015,
+      "model_id": "M72",
+      "brand": "UNDERSON",
+      "name": "언더슨 포그 딥 브이넥",
+      "price": "41,000원",
+      "url": "/product/detail.html?product_no=8015",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8015_M72_dark_runway.mp4?v=1796596800107",
+      "raw_price": 41000,
+      "best30_rank": 19
+    },
+    {
+      "product_no": 7519,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "브런치 코니 조거 팬츠",
+      "price": "75,000원",
+      "url": "/product/detail.html?product_no=7519",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7519_M46_dark_runway.mp4",
+      "raw_price": 75000,
+      "best30_rank": 15
+    },
+    {
+      "product_no": 7975,
+      "model_id": "M27",
+      "brand": "ATOFF",
+      "name": "어토프 토리 기모 티셔츠",
+      "price": "35,000원",
+      "url": "/product/detail.html?product_no=7975",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7975_M27_dark_runway.mp4?v=1796176044",
+      "raw_price": 35000,
+      "best30_rank": 11
+    },
+    {
+      "product_no": 8002,
+      "model_id": "M31",
+      "brand": "BASKET",
+      "name": "바스켓 클레이 스커트",
+      "price": "62,000원",
+      "url": "/product/detail.html?product_no=8002",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8002_M31_dark_runway.mp4?v=1796251764",
+      "raw_price": 62000,
+      "best30_rank": 20
+    },
+    {
+      "product_no": 7995,
+      "model_id": "M29",
+      "brand": "NUESE",
+      "name": "누즈 아델라 세트",
+      "price": "64,000원",
+      "url": "/product/detail.html?product_no=7995",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7995_M29_dark_runway.mp4?v=1796338185",
+      "raw_price": 64000,
+      "best30_rank": 24
+    },
+    {
+      "product_no": 7984,
+      "model_id": "M72",
+      "brand": "UNDERSON",
+      "name": "언더슨 해리 울 스트라이프 티셔츠",
+      "price": "83,000원",
+      "url": "/product/detail.html?product_no=7984",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7984_M72_dark_runway.mp4?v=1796532000136",
+      "raw_price": 83000,
+      "best30_rank": 26
+    },
+    {
+      "product_no": 7974,
+      "model_id": "M27",
+      "brand": "ATOFF",
+      "name": "어토프 벨벳 스카프",
+      "price": "40,000원",
+      "url": "/product/detail.html?product_no=7974",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7974_M27_dark_runway.mp4?v=1795657380",
+      "raw_price": 40000,
+      "best30_rank": 11
+    },
+    {
+      "product_no": 8003,
+      "model_id": "M31",
+      "brand": "BASKET",
+      "name": "바스켓 누아 토글 코트",
+      "price": "227,000원",
+      "url": "/product/detail.html?product_no=8003",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8003_M31_dark_runway.mp4?v=1796251764",
+      "raw_price": 227000,
+      "best30_rank": 20
+    },
+    {
+      "product_no": 7994,
+      "model_id": "M29",
+      "brand": "NUESE",
+      "name": "누즈 시리 후리스 팬츠",
+      "price": "142,000원",
+      "url": "/product/detail.html?product_no=7994",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7994_M29_dark_runway.mp4?v=1796596800107",
+      "raw_price": 142000,
+      "best30_rank": 24
+    },
+    {
+      "product_no": 7982,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "브런치 플리스 스커트",
+      "price": "46,000원",
+      "url": "/product/detail.html?product_no=7982",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7982_M46_dark_runway.mp4?v=1796078849",
+      "raw_price": 46000,
+      "best30_rank": 27
+    },
+    {
+      "product_no": 7381,
+      "model_id": "M27",
+      "brand": "ATOFF",
+      "name": "어토프 아카이브 데님 팬츠",
+      "price": "72,000원",
+      "url": "/product/detail.html?product_no=7381",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7381_M27_dark_runway.mp4?v=1795657380",
+      "raw_price": 72000,
+      "best30_rank": 17
+    },
+    {
+      "product_no": 8007,
+      "model_id": "M31",
+      "brand": "BASKET",
+      "name": "바스켓 페퍼 폴라 티셔츠",
+      "price": "32,000원",
+      "url": "/product/detail.html?product_no=8007",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8007_M31_dark_runway.mp4?v=1796165231",
+      "raw_price": 32000,
+      "best30_rank": 21
+    },
+    {
+      "product_no": 7997,
+      "model_id": "M29",
+      "brand": "NUESE",
+      "name": "누즈 제트 벨벳 스커트",
+      "price": "60,000원",
+      "url": "/product/detail.html?product_no=7997",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7997_M29_dark_runway.mp4?v=1796345684473",
+      "raw_price": 60000,
+      "best30_rank": 25
     },
     {
       "product_no": 8000,
@@ -290,7 +290,7 @@
       "url": "/product/detail.html?product_no=8000",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8000_M27_dark_runway.mp4?v=1796251764",
       "raw_price": 56000,
-      "best30_rank": 22
+      "best30_rank": 23
     }
   ],
   "banners": [
@@ -1578,7 +1578,9 @@
       "url": "/product/detail.html?product_no=7992",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7992_M68_dark_runway.mp4?v=1796596800107",
       "raw_price": 112000,
-      "coordi_partner_nos": []
+      "coordi_partner_nos": [
+        7990
+      ]
     },
     {
       "product_no": 7959,
@@ -5875,7 +5877,40 @@
       "is_with_item_shared": false,
       "brand": "SOAP & WATER",
       "model_id": "M68",
-      "coordi_partners": []
+      "coordi_partners": [
+        {
+          "product_no": 7990,
+          "name": "솝앤워터 플리스 점퍼",
+          "role_label": "OUTER",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261218/6c236b63a1718c5fe6fd1d3ba4529a3f.jpg",
+          "raw_price": 96000,
+          "member_price": 84480,
+          "member_group_dc": "T",
+          "discount_rate": 12,
+          "url": "/product/detail.html?product_no=7990"
+        }
+      ]
+    },
+    "7990": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7992_M68_dark_runway.mp4?v=1796596800107",
+      "primary_product_no": 7992,
+      "primary_name": "솝앤워터 플리스 스커트",
+      "is_with_item_shared": true,
+      "brand": "SOAP & WATER",
+      "model_id": "M68",
+      "coordi_partners": [
+        {
+          "product_no": 7992,
+          "name": "솝앤워터 플리스 스커트",
+          "role_label": "BOTTOM",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/e3ff6e2ae88f28fbc5401ac43d54921b.jpg",
+          "raw_price": 112000,
+          "member_price": 98560,
+          "member_group_dc": "T",
+          "discount_rate": 12,
+          "url": "/product/detail.html?product_no=7992"
+        }
+      ]
     },
     "7959": {
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7959_M72_dark_runway.mp4?v=1796596800107",
@@ -6053,11 +6088,12 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-20T21:30:09+09:00",
+    "synced_at_kst": "2026-12-20T22:15:09+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
       7918,
+      8009,
       7973,
       7858,
       8021,
@@ -6084,7 +6120,6 @@
       7983,
       7981,
       7974,
-      8009,
       7065
     ],
     "weekly_best30_product_nos": [
@@ -6123,7 +6158,7 @@
     "guard_padded_count": 0,
     "main_items_count": 26,
     "archive_items_count": 106,
-    "pdp_videos_total_count": 187,
+    "pdp_videos_total_count": 188,
     "pdp_primary_nos": [
       7036,
       7335,
@@ -6308,6 +6343,7 @@
       7973,
       7980,
       7983,
+      7990,
       7998,
       7999,
       8001,
