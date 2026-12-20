@@ -1167,6 +1167,7 @@
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7982_M46_dark_runway.mp4?v=1796078849",
       "raw_price": 46000,
       "coordi_partner_nos": [
+        7951,
         7983
       ]
     },
@@ -4934,6 +4935,17 @@
       "model_id": "M46",
       "coordi_partners": [
         {
+          "product_no": 7951,
+          "name": "브런치 마가렛 퍼 자켓",
+          "role_label": "OUTER",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/bed1677ae19e3e41dbe3a6516632fe0d.jpg",
+          "raw_price": 254000,
+          "member_price": 223520,
+          "member_group_dc": "T",
+          "discount_rate": 12,
+          "url": "/product/detail.html?product_no=7951"
+        },
+        {
           "product_no": 7983,
           "name": "브런치 노바 V넥 니트",
           "role_label": "INNER · TOP",
@@ -4946,6 +4958,38 @@
         }
       ]
     },
+    "7951": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7982_M46_dark_runway.mp4?v=1796078849",
+      "primary_product_no": 7982,
+      "primary_name": "브런치 플리스 스커트",
+      "is_with_item_shared": true,
+      "brand": "BRUNCH",
+      "model_id": "M46",
+      "coordi_partners": [
+        {
+          "product_no": 7983,
+          "name": "브런치 노바 V넥 니트",
+          "role_label": "INNER · TOP",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261218/410618ac73f3d279fddb718a11a35e8e.jpg",
+          "raw_price": 92000,
+          "member_price": 80960,
+          "member_group_dc": "T",
+          "discount_rate": 12,
+          "url": "/product/detail.html?product_no=7983"
+        },
+        {
+          "product_no": 7982,
+          "name": "브런치 플리스 스커트",
+          "role_label": "BOTTOM",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261218/ffc21571cf1fc725b9c1b1504345f6cc.jpg",
+          "raw_price": 46000,
+          "member_price": 40480,
+          "member_group_dc": "T",
+          "discount_rate": 12,
+          "url": "/product/detail.html?product_no=7982"
+        }
+      ]
+    },
     "7983": {
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7982_M46_dark_runway.mp4?v=1796078849",
       "primary_product_no": 7982,
@@ -4954,6 +4998,17 @@
       "brand": "BRUNCH",
       "model_id": "M46",
       "coordi_partners": [
+        {
+          "product_no": 7951,
+          "name": "브런치 마가렛 퍼 자켓",
+          "role_label": "OUTER",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/bed1677ae19e3e41dbe3a6516632fe0d.jpg",
+          "raw_price": 254000,
+          "member_price": 223520,
+          "member_group_dc": "T",
+          "discount_rate": 12,
+          "url": "/product/detail.html?product_no=7951"
+        },
         {
           "product_no": 7982,
           "name": "브런치 플리스 스커트",
@@ -6088,7 +6143,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-20T22:15:09+09:00",
+    "synced_at_kst": "2026-12-20T22:30:09+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
@@ -6158,7 +6213,7 @@
     "guard_padded_count": 0,
     "main_items_count": 26,
     "archive_items_count": 106,
-    "pdp_videos_total_count": 188,
+    "pdp_videos_total_count": 189,
     "pdp_primary_nos": [
       7036,
       7335,
@@ -6336,6 +6391,7 @@
       7944,
       7945,
       7946,
+      7951,
       7956,
       7960,
       7961,
