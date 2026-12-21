@@ -6097,7 +6097,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-21T10:00:13+09:00",
+    "synced_at_kst": "2026-12-21T10:15:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -6123,13 +6123,13 @@
       7382,
       7324,
       7379,
+      7831,
       7633,
       7710,
       7288,
       7718,
       7715,
-      7862,
-      7325
+      7862
     ],
     "weekly_best30_product_nos": [
       8025,
