@@ -3,8 +3,8 @@
   'use strict';
   if (typeof window === 'undefined' || typeof document === 'undefined') return;
   if (/^tw\./i.test(location.hostname || '')) return;
-  if (window.__LEIDU_SEASONOFF_202612_V10__) return;
-  window.__LEIDU_SEASONOFF_202612_V10__ = true;
+  if (window.__LEIDU_SEASONOFF_202612_V11D__) return;
+  window.__LEIDU_SEASONOFF_202612_V11D__ = true;
 
   var START_MS = Date.parse('2026-12-22T00:00:00+09:00');
   var END_MS = Date.parse('2027-02-01T00:00:00+09:00');
@@ -45,6 +45,25 @@
   var MK_NPAY  = '<span class="so26-mk so26-mk-n">' + N_SVG + '<span class="so26-pay">pay</span></span>';
 
   var CSS = [
+    /* v11c: Never strike through 무료배송 / 오늘출발 / 리뷰 badges even when Cafe24 adds .deco_strikethrough */
+    'html body #contents .ec-base-product .prdList .spec li.deco_price.deco_strikethrough .leidu-price-badges,html body #contents .ec-base-product .prdList .spec li.deco_price.deco_strikethrough .leidu-price-badges *,html body #contents .prdList li .description .spec li.leidu-so26-orig-muted .leidu-price-badges,html body #contents .prdList li .description .spec li.leidu-so26-orig-muted .leidu-price-badges *,html body .ec-base-product .prdList .spec li.deco_price.deco_strikethrough .leidu-price-badges,html body .ec-base-product .prdList .spec li.deco_price.deco_strikethrough .leidu-price-badges *,html body .ec-base-product .prdList .spec li.deco_price.deco_strikethrough span.leidu-free-shipping-badge,html body .ec-base-product .prdList .spec li.deco_price.deco_strikethrough span.leidu-card-fs-badge,html body .ec-base-product .prdList .spec li.deco_price.deco_strikethrough span.leidu-card-today-badge,html body .ec-base-product .prdList .spec li.deco_price.deco_strikethrough span.leidu-best-badge,html body .prdList li.leidu-orig-price-muted .leidu-price-badges,html body .prdList li.leidu-orig-price-muted .leidu-price-badges *,html body .prdList li.leidu-so26-orig-muted .leidu-price-badges,html body .prdList li.leidu-so26-orig-muted .leidu-price-badges *,html body .prdList li.leidu-so26-orig-muted em.leidu-gm-rev-chip,html body .prdList li.leidu-so26-orig-muted em.leidu-gm-rev-chip *,html body .xans-product-detail .infoArea .leidu-detail-badges,html body .xans-product-detail .infoArea .leidu-detail-badges *,html body .xans-product-detail .infoArea .leidu-gm-meta-badges,html body .xans-product-detail .infoArea .leidu-gm-meta-badges *{text-decoration:none!important;text-decoration-line:none!important}',
+    'html body #contents .ec-base-product .prdList .spec li.deco_price.deco_strikethrough span.leidu-free-shipping-badge,html body #contents .ec-base-product .prdList .spec li.deco_price.deco_strikethrough span.leidu-card-fs-badge,html body .ec-base-product .prdList .spec li.deco_price.deco_strikethrough span.leidu-free-shipping-badge,html body .ec-base-product .prdList .spec li.deco_price.deco_strikethrough span.leidu-card-fs-badge{color:#444444!important;font-size:10px!important;font-weight:400!important;line-height:15px!important}',
+    'html body #contents .ec-base-product .prdList .spec li.deco_price.deco_strikethrough span.leidu-card-today-badge,html body .ec-base-product .prdList .spec li.deco_price.deco_strikethrough span.leidu-card-today-badge{color:#ffffff!important;font-size:10px!important;font-weight:500!important;line-height:15px!important}',
+    /* v11c: Independent Season-Off 15% card & hero display (outside ul.spec li hiding, works everywhere for BOTH guest and member) */
+    'html body #contents .prdList li .description .spec li.leidu-so26-orig-muted > span:not(.leidu-price-badges):not(.leidu-free-shipping-badge):not(.leidu-card-fs-badge):not(.leidu-card-today-badge):not(#span_product_tax_type_text),html body .prdList li .description .spec li.leidu-so26-orig-muted > span:not(.leidu-price-badges):not(.leidu-free-shipping-badge):not(.leidu-card-fs-badge):not(.leidu-card-today-badge):not(#span_product_tax_type_text){color:#6b7280!important;font-size:13px!important;font-weight:500!important;line-height:19px!important;text-decoration:line-through!important;text-decoration-color:#6b7280!important;text-decoration-thickness:1.2px!important}',
+    'html body .prdList li .description .leidu-so26-card-row{display:flex!important;flex-wrap:wrap!important;align-items:center!important;column-gap:6px!important;row-gap:3px!important;margin:4px 0 0!important;padding:0!important;text-align:left!important}',
+    'html body .prdList li .description .leidu-so26-card-row strong.so26-rate{color:#d9381e!important;font-size:14.5px!important;font-weight:700!important;line-height:20px!important;letter-spacing:-0.01em!important}',
+    'html body .prdList li .description .leidu-so26-card-row strong.so26-val{color:#111111!important;font-size:15px!important;font-weight:700!important;line-height:20px!important;letter-spacing:-0.01em!important}',
+    'html body .prdList li .description .leidu-so26-card-row span.so26-save{display:inline-flex!important;align-items:center!important;padding:1px 6px!important;border:1px solid #ffd5cc!important;background:#fff1ee!important;color:#c83219!important;font-size:10.5px!important;font-weight:600!important;line-height:16px!important;border-radius:3px!important;white-space:nowrap!important}',
+    'html body #contents .prdList li .description .spec li.leidu-so26-orig-muted ~ li.leidu-member-price-row,html body #contents .prdList li .description .spec li.leidu-so26-hide-native-sale,html body .prdList li .description ul.spec li.leidu-so26-orig-muted ~ li.leidu-member-price-row,html body .prdList li .description ul.spec li.leidu-so26-hide-native-sale{display:none!important}',
+    '@media(max-width:767px){html body .prdList li .description .spec li.leidu-so26-orig-muted > span:not(.leidu-price-badges):not(.leidu-free-shipping-badge):not(.leidu-card-fs-badge):not(.leidu-card-today-badge):not(#span_product_tax_type_text){font-size:12px!important;line-height:17px!important}html body .prdList li .description .leidu-so26-card-row strong.so26-rate,html body .prdList li .description .leidu-so26-card-row strong.so26-val{font-size:13.5px!important;line-height:18px!important}html body .prdList li .description .leidu-so26-card-row span.so26-save{font-size:10px!important;padding:1px 5px!important}}',
+    /* Runway Hero 15% display (both guest and member) */
+    'html body .leidu-runway-col .leidu-col-price .so26-hw{display:inline-flex!important;flex-direction:column!important;gap:2px!important}',
+    'html body .leidu-runway-col .leidu-col-price .so26-ho{display:inline-block!important;color:rgba(255,255,255,.78)!important;font-size:11.5px!important;font-weight:400!important;line-height:1.25!important;text-decoration:line-through!important}',
+    'html body .leidu-runway-col .leidu-col-price .so26-hr{display:inline-flex!important;align-items:center!important;gap:5px!important;flex-wrap:wrap!important}',
+    'html body .leidu-runway-col .leidu-col-price .so26-hr-rate{color:#f2d7a4!important;font-size:13px!important;font-weight:700!important}',
+    'html body .leidu-runway-col .leidu-col-price .so26-hr-val{color:#ffffff!important;font-size:13.5px!important;font-weight:700!important}',
+    'html body .leidu-runway-col .leidu-col-price .so26-hr-tag{font-size:10px!important;padding:1px 5px!important;border:1px solid rgba(242,215,164,.48)!important;background:rgba(242,215,164,.14)!important;color:#f5e5c4!important;border-radius:2px!important;line-height:1.35!important}',
     /* Suppress legacy membership white popup & original promo-bar while active */
     'html body #leidu-benefit-popup,html body #leidu-benefit-popup.is-open{display:none!important;visibility:hidden!important;opacity:0!important;pointer-events:none!important}',
     'html body .leidu-hero > .leidu-promo-bar:not(#leidu-so26-promobar){display:none!important}',
@@ -98,9 +117,9 @@
   ].join('');
 
   function ensureStyle() {
-    if (document.getElementById('leidu-so26-v10-style')) return;
+    if (document.getElementById('leidu-so26-v11d-style')) return;
     var st = document.createElement('style');
-    st.id = 'leidu-so26-v10-style';
+    st.id = 'leidu-so26-v11d-style';
     st.textContent = CSS;
     (document.head || document.documentElement).appendChild(st);
   }
@@ -452,57 +471,81 @@
         }
       }
 
-      /* 2) Product List & Main Cards (.prdList li) — sync logged-in member price row to 15% for base >= 50,000 */
-      if (logged) {
-        var cards = document.querySelectorAll('.prdList li[id^="anchorBoxId_"], .prdList .prdList__item');
-        for (var i = 0; i < cards.length; i++) {
-          var card = cards[i];
-          var spec = card.querySelector('.description ul.spec, ul.spec');
-          if (!spec) continue;
-          var row = spec.querySelector(':scope > li.leidu-member-price-row');
-          var priceLi = spec.querySelector(':scope > li.leidu-orig-price-muted') || spec.querySelector(':scope > li');
-          if (!priceLi) continue;
-          var cBase = parseInt(priceLi.dataset.leiduBasePrice || '0', 10) || so26ParseWon(priceLi.textContent);
-          if (cBase < SO26_MIN_PRICE) continue;
-          var cc = so26Calc15(cBase);
-          var cKey = 'so15c:' + cBase;
-          if (!row) {
-            priceLi.classList.add('leidu-orig-price-muted');
-            row = document.createElement('li');
-            row.className = 'leidu-member-price-row';
-            priceLi.insertAdjacentElement('afterend', row);
-          }
-          if (row.dataset.so26Sig !== cKey || (row.textContent || '').indexOf('시즌오프') < 0) {
-            row.dataset.so26Sig = cKey;
-            row.title = '윈터 시즌오프 · 단일 5만 원 이상 전 상품 회원가입 고객 누구나 15% 즉시 할인';
-            row.innerHTML =
-              '<strong class="leidu-mp-rate">15%</strong>' +
-              '<strong class="leidu-mp-val">' + so26FormatWon(cc.price) + '</strong>' +
-              '<span class="leidu-mp-save">시즌오프 -' + so26FormatWon(cc.disc) + '</span>';
+      /* 2) Product List & Main Cards (.prdList li) — mounted right AFTER ul.spec so ul.spec > li hiding rules NEVER hide it! */
+      var cards = document.querySelectorAll('.prdList li[id^="anchorBoxId_"]');
+      if (!cards.length) cards = document.querySelectorAll('.prdList > li');
+      for (var i = 0; i < cards.length; i++) {
+        var card = cards[i];
+        var spec = card.querySelector('.description ul.spec, ul.spec');
+        if (!spec || !spec.parentNode) continue;
+        var priceLi = spec.querySelector(':scope > li.deco_price, :scope > li.leidu-price-row, :scope > li.leidu-orig-price-muted');
+        if (!priceLi) continue;
+        var cBase = parseInt(priceLi.dataset.leiduBasePrice || '0', 10);
+        if (!cBase) {
+          var clone = priceLi.cloneNode(true);
+          var strips = clone.querySelectorAll('.title, .leidu-price-badges, .leidu-free-shipping-badge, .leidu-card-fs-badge, .leidu-card-today-badge, .leidu-best-badge, .leidu-gm-rev-chip, .displaynone, #span_product_tax_type_text');
+          for (var si = 0; si < strips.length; si++) strips[si].remove();
+          cBase = so26ParseWon(clone.textContent);
+          if (cBase > 0) priceLi.dataset.leiduBasePrice = String(cBase);
+        }
+        if (cBase < SO26_MIN_PRICE) continue;
+
+        var cc = so26Calc15(cBase);
+        var cKey = 'so15c:' + cBase + ':' + (logged ? 1 : 0);
+        if (!priceLi.classList.contains('leidu-so26-orig-muted')) {
+          priceLi.classList.add('leidu-so26-orig-muted');
+        }
+
+        /* Hide duplicate native sale row if Cafe24 also rendered one on a logged-in card */
+        var nativeSales = spec.querySelectorAll(':scope > li.deco_sale_price, :scope > li.deco_member_sale_price, :scope > li.deco_optimum_price, :scope > li.deco_member_optimum_price');
+        for (var ns = 0; ns < nativeSales.length; ns++) {
+          if (!nativeSales[ns].classList.contains('leidu-so26-hide-native-sale')) {
+            nativeSales[ns].classList.add('leidu-so26-hide-native-sale');
           }
         }
 
-        /* 3) Runway Hero Cards (.leidu-col-price) */
-        var hPrices = document.querySelectorAll('.leidu-runway-col .leidu-col-price, .leidu-runway-price');
-        for (var j = 0; j < hPrices.length; j++) {
-          var el = hPrices[j];
-          var hBase = parseInt(el.dataset.leiduHeroBase || '0', 10) || so26ParseWon(el.getAttribute('data-raw-price') || '');
-          if (hBase < SO26_MIN_PRICE) continue;
-          var hc = so26Calc15(hBase);
-          var hKey = 'so15h:' + hBase;
-          if (el.querySelector('.leidu-mbp-wrap') && (el.dataset.so26Sig !== hKey || (el.textContent || '').indexOf('시즌오프') < 0)) {
-            el.dataset.so26Sig = hKey;
-            el.innerHTML =
-              '<span class="leidu-mbp-wrap">' +
-                '<span class="leidu-hero-orig">' + so26FormatWon(hc.base) + '</span>' +
-                '<span class="leidu-hero-benefit-row">' +
-                  '<strong class="leidu-hero-rate">15%</strong>' +
-                  '<strong class="leidu-hero-mp">' + so26FormatWon(hc.price) + '</strong>' +
-                  '<span class="leidu-hero-save">시즌오프 -' + so26FormatWon(hc.disc) + '</span>' +
-                  '<em>→</em>' +
-                '</span>' +
-              '</span>';
-          }
+        var descBox = spec.parentNode;
+        var row = descBox.querySelector(':scope > .leidu-so26-card-row');
+        if (!row) {
+          row = document.createElement('div');
+          row.className = 'leidu-so26-card-row';
+          spec.insertAdjacentElement('afterend', row);
+        }
+        if (row.dataset.so26Sig !== cKey || (row.textContent || '').indexOf('시즌오프') < 0) {
+          row.dataset.so26Sig = cKey;
+          row.title = '윈터 시즌오프 · 단일 5만 원 이상 전 상품 회원가입 고객 누구나 15% 즉시 할인';
+          var saveLabel = logged ? ('시즌오프 -' + so26FormatWon(cc.disc)) : '시즌오프 회원가';
+          row.innerHTML =
+            '<strong class="so26-rate">15%</strong>' +
+            '<strong class="so26-val">' + so26FormatWon(cc.price) + '</strong>' +
+            '<span class="so26-save">' + saveLabel + '</span>';
+        }
+      }
+
+      /* 3) Runway Hero Cards (.leidu-col-price) — visible for BOTH guests and members on >= 50k items */
+      var hPrices = document.querySelectorAll('.leidu-runway-col .leidu-col-price, .leidu-runway-price');
+      for (var j = 0; j < hPrices.length; j++) {
+        var el = hPrices[j];
+        var rawAttr = el.getAttribute('data-raw-price') || '';
+        var hBase = so26ParseWon(rawAttr) || parseInt(el.dataset.leiduHeroBase || '0', 10) || (!el.querySelector('.so26-hw') && !el.querySelector('.leidu-mbp-wrap') ? so26ParseWon(el.textContent) : 0);
+        if (hBase < SO26_MIN_PRICE) continue;
+        el.dataset.leiduHeroBase = String(hBase);
+        if (!rawAttr) el.setAttribute('data-raw-price', so26FormatWon(hBase));
+        var hc = so26Calc15(hBase);
+        var hKey = 'so15h:' + hBase + ':' + (logged ? 1 : 0);
+        if (!el.querySelector('.so26-hw') || el.dataset.so26Sig !== hKey) {
+          el.dataset.so26Sig = hKey;
+          var hSave = logged ? ('-' + so26FormatWon(hc.disc)) : '회원 15%';
+          el.innerHTML =
+            '<span class="so26-hw">' +
+              '<span class="so26-ho">' + so26FormatWon(hc.base) + '</span>' +
+              '<span class="so26-hr">' +
+                '<strong class="so26-hr-rate">15%</strong>' +
+                '<strong class="so26-hr-val">' + so26FormatWon(hc.price) + '</strong>' +
+                '<span class="so26-hr-tag">' + hSave + '</span>' +
+                '<em>→</em>' +
+              '</span>' +
+            '</span>';
         }
       }
     } finally {
@@ -531,7 +574,7 @@
     if (typeof MutationObserver !== 'undefined') {
       var targets = document.querySelectorAll('.xans-product-detail .infoArea, .prdList, .leidu-runway-4split, #leidu-gm-pdp-member-line');
       for (var k = 0; k < targets.length; k++) {
-        new MutationObserver(schedulePriceSync).observe(targets[k], { childList: true, subtree: true });
+        new MutationObserver(schedulePriceSync).observe(targets[k], { childList: true, subtree: true, attributes: true, attributeFilter: ['data-raw-price'] });
       }
     }
   }
