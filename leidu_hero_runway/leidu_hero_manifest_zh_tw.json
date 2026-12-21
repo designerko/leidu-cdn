@@ -177,6 +177,16 @@
       "raw_price": 988
     },
     {
+      "product_no": 7706,
+      "model_id": "M31",
+      "brand": "BASKET",
+      "name": "BASKET Burning 柔軟高領內搭上衣 (3色)",
+      "price": "NT$938",
+      "url": "/product/detail.html?product_no=7706",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7706_M31_dark_runway.mp4",
+      "raw_price": 938
+    },
+    {
       "product_no": 7936,
       "model_id": "M25",
       "brand": "LAKE",
@@ -197,26 +207,6 @@
       "raw_price": 1852
     },
     {
-      "product_no": 7849,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 愛麗絲T恤 (3色)",
-      "price": "NT$1,087",
-      "url": "/product/detail.html?product_no=7849",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7849_M46_dark_runway.mp4?v=1796532000136",
-      "raw_price": 1087
-    },
-    {
-      "product_no": 7706,
-      "model_id": "M31",
-      "brand": "BASKET",
-      "name": "BASKET Burning 柔軟高領內搭上衣 (3色)",
-      "price": "NT$938",
-      "url": "/product/detail.html?product_no=7706",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7706_M31_dark_runway.mp4",
-      "raw_price": 938
-    },
-    {
       "product_no": 7882,
       "model_id": "M46",
       "brand": "BRUNCH",
@@ -225,6 +215,16 @@
       "url": "/product/detail.html?product_no=7882",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7882_M46_dark_runway.mp4?v=1796078849",
       "raw_price": 2000
+    },
+    {
+      "product_no": 7849,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 愛麗絲T恤 (3色)",
+      "price": "NT$1,087",
+      "url": "/product/detail.html?product_no=7849",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7849_M46_dark_runway.mp4?v=1796532000136",
+      "raw_price": 1087
     },
     {
       "product_no": 7930,
@@ -5015,7 +5015,7 @@
           "product_no": 7983,
           "name": "BRUNCH Nova V領針織上衣 (5色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/3a74018254bac9974ec8bd99c5215fa9.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/4d40c95c1b586a3649b1258e9c45c66c.jpg",
           "raw_price": 2272,
           "member_price": 2159,
           "member_group_dc": "T",
@@ -5511,7 +5511,7 @@
           "product_no": 7983,
           "name": "BRUNCH Nova V領針織上衣 (5色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/3a74018254bac9974ec8bd99c5215fa9.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/4d40c95c1b586a3649b1258e9c45c66c.jpg",
           "raw_price": 2272,
           "member_price": 2159,
           "member_group_dc": "T",
@@ -6027,7 +6027,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-21T21:45:09+09:00",
+    "synced_at_kst": "2026-12-21T22:15:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
