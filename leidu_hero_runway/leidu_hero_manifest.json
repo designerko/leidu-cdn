@@ -2244,7 +2244,7 @@
           "product_no": 7793,
           "name": "레이크 포비 팬츠",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/717d3c718d0041089dfb70c9e1ac373a.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/9be092393de3987165077f06028f2430.jpg",
           "raw_price": 51000,
           "member_price": 44880,
           "member_group_dc": "T",
@@ -6073,7 +6073,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-21T17:30:09+09:00",
+    "synced_at_kst": "2026-12-21T19:00:09+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
