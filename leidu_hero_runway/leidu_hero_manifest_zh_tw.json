@@ -127,6 +127,16 @@
       "raw_price": 988
     },
     {
+      "product_no": 8019,
+      "model_id": "M68",
+      "brand": "SOAP & WATER",
+      "name": "SOAP & WATER 九分褲 (1色)",
+      "price": "NT$2,321",
+      "url": "/product/detail.html?product_no=8019",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8019_M68_dark_runway.mp4?v=1797215209436",
+      "raw_price": 2321
+    },
+    {
       "product_no": 7335,
       "model_id": "M27",
       "brand": "ATOFF",
@@ -167,26 +177,6 @@
       "raw_price": 1087
     },
     {
-      "product_no": 7937,
-      "model_id": "M27",
-      "brand": "ATOFF",
-      "name": "ATOFF 鄉村小屋T恤 (3色)",
-      "price": "NT$1,259",
-      "url": "/product/detail.html?product_no=7937",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7937_M27_dark_runway.mp4",
-      "raw_price": 1259
-    },
-    {
-      "product_no": 8019,
-      "model_id": "M68",
-      "brand": "SOAP & WATER",
-      "name": "SOAP & WATER 九分褲 (1色)",
-      "price": "NT$2,321",
-      "url": "/product/detail.html?product_no=8019",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8019_M68_dark_runway.mp4?v=1797215209436",
-      "raw_price": 2321
-    },
-    {
       "product_no": 7519,
       "model_id": "M46",
       "brand": "BRUNCH",
@@ -195,6 +185,16 @@
       "url": "/product/detail.html?product_no=7519",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7519_M46_dark_runway.mp4",
       "raw_price": 1852
+    },
+    {
+      "product_no": 7937,
+      "model_id": "M27",
+      "brand": "ATOFF",
+      "name": "ATOFF 鄉村小屋T恤 (3色)",
+      "price": "NT$1,259",
+      "url": "/product/detail.html?product_no=7937",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7937_M27_dark_runway.mp4",
+      "raw_price": 1259
     },
     {
       "product_no": 8015,
@@ -1344,9 +1344,7 @@
       "url": "/product/detail.html?product_no=7835",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7835_M31_dark_runway.mp4?v=1796338565",
       "raw_price": 1655,
-      "coordi_partner_nos": [
-        7836
-      ]
+      "coordi_partner_nos": []
     },
     {
       "product_no": 7832,
@@ -1557,9 +1555,7 @@
       "url": "/product/detail.html?product_no=7887",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7887_M72_dark_runway.mp4?v=1796596800107",
       "raw_price": 1062,
-      "coordi_partner_nos": [
-        7926
-      ]
+      "coordi_partner_nos": []
     },
     {
       "product_no": 7979,
@@ -3407,40 +3403,7 @@
       "is_with_item_shared": false,
       "brand": "BASKET",
       "model_id": "M31",
-      "coordi_partners": [
-        {
-          "product_no": 7836,
-          "name": "BASKET Crease 絲絨光澤半身裙 (3色)",
-          "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/e8748ef5deeb2d8f60b71f07ffea1068.jpg",
-          "raw_price": 1259,
-          "member_price": 1197,
-          "member_group_dc": "T",
-          "discount_rate": 5,
-          "url": "/product/detail.html?product_no=7836"
-        }
-      ]
-    },
-    "7836": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7835_M31_dark_runway.mp4?v=1796338565",
-      "primary_product_no": 7835,
-      "primary_name": "BASKET Grow 條紋T恤 (3色)",
-      "is_with_item_shared": true,
-      "brand": "BASKET",
-      "model_id": "M31",
-      "coordi_partners": [
-        {
-          "product_no": 7835,
-          "name": "BASKET Grow 條紋T恤 (3色)",
-          "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/5e4dcaa342bc48d2712130ceefce4e8d.jpg",
-          "raw_price": 1655,
-          "member_price": 1573,
-          "member_group_dc": "T",
-          "discount_rate": 5,
-          "url": "/product/detail.html?product_no=7835"
-        }
-      ]
+      "coordi_partners": []
     },
     "7841": {
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7842_M27_dark_runway.mp4?v=1796532000136",
@@ -4056,19 +4019,7 @@
       "is_with_item_shared": false,
       "brand": "UNDERSON",
       "model_id": "M72",
-      "coordi_partners": [
-        {
-          "product_no": 7926,
-          "name": "UNDERSON Rove 親膚柔暖保暖針織連帽圍脖 (3色)",
-          "role_label": "ACC",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/3bf73c54502d0dfe70c1fbd4bf2f522e.jpg",
-          "raw_price": 1210,
-          "member_price": 1150,
-          "member_group_dc": "T",
-          "discount_rate": 5,
-          "url": "/product/detail.html?product_no=7926"
-        }
-      ]
+      "coordi_partners": []
     },
     "7889": {
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7852_M46_dark_runway.mp4?v=1795783261",
@@ -4625,27 +4576,6 @@
           "member_group_dc": "T",
           "discount_rate": 5,
           "url": "/product/detail.html?product_no=7882"
-        }
-      ]
-    },
-    "7926": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7887_M72_dark_runway.mp4?v=1796596800107",
-      "primary_product_no": 7887,
-      "primary_name": "UNDERSON Rove 親膚柔暖半高領針織衫 (2色)",
-      "is_with_item_shared": true,
-      "brand": "UNDERSON",
-      "model_id": "M72",
-      "coordi_partners": [
-        {
-          "product_no": 7887,
-          "name": "UNDERSON Rove 親膚柔暖半高領針織衫 (2色)",
-          "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261216/c1fdbbe3c958c89e5f41fc33edbf9316.jpg",
-          "raw_price": 1062,
-          "member_price": 1009,
-          "member_group_dc": "T",
-          "discount_rate": 5,
-          "url": "/product/detail.html?product_no=7887"
         }
       ]
     },
@@ -6097,7 +6027,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-21T13:45:09+09:00",
+    "synced_at_kst": "2026-12-21T14:00:08+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -6106,18 +6036,18 @@
       8007,
       7858,
       7823,
-      7852,
       7973,
+      7852,
       7969,
       7972,
       7975,
       8000,
       7988,
       8021,
-      7983,
       8002,
+      7983,
       8005,
-      7946,
+      8019,
       7424,
       7335,
       7382,
@@ -6167,7 +6097,7 @@
     "guard_padded_count": 0,
     "main_items_count": 24,
     "archive_items_count": 106,
-    "pdp_videos_total_count": 189,
+    "pdp_videos_total_count": 187,
     "pdp_primary_nos": [
       7036,
       7335,
@@ -6317,7 +6247,6 @@
       7830,
       7831,
       7834,
-      7836,
       7841,
       7848,
       7850,
@@ -6338,7 +6267,6 @@
       7913,
       7914,
       7925,
-      7926,
       7931,
       7940,
       7943,
