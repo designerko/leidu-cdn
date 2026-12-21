@@ -5874,7 +5874,7 @@
           "product_no": 7994,
           "name": "누즈 시리 후리스 팬츠 (후리스안감)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/2fe3101ad4cc6952fdc2ed2b271c726b.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/d152750214274d8599b01a4898989853.jpg",
           "raw_price": 142000,
           "member_price": 124960,
           "member_group_dc": "T",
@@ -5916,7 +5916,7 @@
           "product_no": 8019,
           "name": "솝앤워터 9부 팬츠",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261220/a3349fe8c87cb6148d6bf623da72555f.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/219a959cc13ff9d127382f0dbc52e597.jpg",
           "raw_price": 94000,
           "member_price": 82720,
           "member_group_dc": "T",
@@ -6143,7 +6143,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-21T13:00:10+09:00",
+    "synced_at_kst": "2026-12-21T13:45:09+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
