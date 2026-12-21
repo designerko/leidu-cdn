@@ -296,9 +296,9 @@
   "banners": [
     {
       "tag": "NEW MAGAZINE",
-      "title": "LEIDU WEEKLY 10 · 부드러움은 선을 바꾼다",
+      "title": "LEIDU WEEKLY 09 · 결이 움직이는 겨울",
       "cta": "매거진 읽기 →",
-      "url": "/magazine.html?issue=2026-12-21"
+      "url": "/magazine.html?issue=2026-12-14"
     },
     {
       "tag": "MEMBERSHIP & LIVE FIT",
@@ -3025,7 +3025,7 @@
           "product_no": 7383,
           "name": "바스켓 딥 브이 니트",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261218/193973b4fc9e76bbf3a786ee1607f504.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/c2f9ba0aa3b228205eb075bcad42d07e.jpg",
           "raw_price": 78000,
           "member_price": 68640,
           "member_group_dc": "T",
@@ -3068,7 +3068,7 @@
           "product_no": 7383,
           "name": "바스켓 딥 브이 니트",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261218/193973b4fc9e76bbf3a786ee1607f504.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/c2f9ba0aa3b228205eb075bcad42d07e.jpg",
           "raw_price": 78000,
           "member_price": 68640,
           "member_group_dc": "T",
@@ -3143,7 +3143,7 @@
           "product_no": 7383,
           "name": "바스켓 딥 브이 니트",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261218/193973b4fc9e76bbf3a786ee1607f504.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/c2f9ba0aa3b228205eb075bcad42d07e.jpg",
           "raw_price": 78000,
           "member_price": 68640,
           "member_group_dc": "T",
@@ -6143,7 +6143,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-21T10:15:09+09:00",
+    "synced_at_kst": "2026-12-21T10:30:10+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
