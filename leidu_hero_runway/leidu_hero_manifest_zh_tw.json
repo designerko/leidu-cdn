@@ -177,16 +177,6 @@
       "raw_price": 988
     },
     {
-      "product_no": 7519,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 親膚內刷毛立體抽繩束口棉褲 (3色)",
-      "price": "NT$1,852",
-      "url": "/product/detail.html?product_no=7519",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7519_M46_dark_runway.mp4",
-      "raw_price": 1852
-    },
-    {
       "product_no": 7937,
       "model_id": "M27",
       "brand": "ATOFF",
@@ -205,6 +195,16 @@
       "url": "/product/detail.html?product_no=8015",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8015_M72_dark_runway.mp4?v=1796596800107",
       "raw_price": 1012
+    },
+    {
+      "product_no": 7519,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 親膚內刷毛立體抽繩束口棉褲 (3色)",
+      "price": "NT$1,852",
+      "url": "/product/detail.html?product_no=7519",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7519_M46_dark_runway.mp4",
+      "raw_price": 1852
     },
     {
       "product_no": 7930,
@@ -227,16 +227,6 @@
       "raw_price": 1087
     },
     {
-      "product_no": 7936,
-      "model_id": "M25",
-      "brand": "LAKE",
-      "name": "LAKE Saint 親膚柔暖質感針織毛衣 (6色)",
-      "price": "NT$1,655",
-      "url": "/product/detail.html?product_no=7936",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7936_M25_dark_runway.mp4?v=1796165231",
-      "raw_price": 1655
-    },
-    {
       "product_no": 7706,
       "model_id": "M31",
       "brand": "BASKET",
@@ -245,6 +235,16 @@
       "url": "/product/detail.html?product_no=7706",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7706_M31_dark_runway.mp4",
       "raw_price": 938
+    },
+    {
+      "product_no": 7936,
+      "model_id": "M25",
+      "brand": "LAKE",
+      "name": "LAKE Saint 親膚柔暖質感針織毛衣 (6色)",
+      "price": "NT$1,655",
+      "url": "/product/detail.html?product_no=7936",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7936_M25_dark_runway.mp4?v=1796165231",
+      "raw_price": 1655
     }
   ],
   "banners": [
@@ -4644,7 +4644,7 @@
           "product_no": 7936,
           "name": "LAKE Saint 親膚柔暖質感針織毛衣 (6色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261218/c95aeed551ace6c484e6686ad73300d5.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/ecc0d25536682347d465b5b0f7319bbc.jpg",
           "raw_price": 1655,
           "member_price": 1573,
           "member_group_dc": "T",
@@ -6027,7 +6027,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-21T15:45:09+09:00",
+    "synced_at_kst": "2026-12-21T16:00:11+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -6036,13 +6036,13 @@
       8007,
       7858,
       7823,
-      7973,
       7852,
+      7973,
       7969,
       7972,
+      7988,
       8000,
       8002,
-      7988,
       8021,
       7975,
       7983,
