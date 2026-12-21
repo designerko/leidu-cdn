@@ -137,6 +137,16 @@
       "raw_price": 1087
     },
     {
+      "product_no": 7937,
+      "model_id": "M27",
+      "brand": "ATOFF",
+      "name": "ATOFF 鄉村小屋T恤 (3色)",
+      "price": "NT$1,259",
+      "url": "/product/detail.html?product_no=7937",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7937_M27_dark_runway.mp4",
+      "raw_price": 1259
+    },
+    {
       "product_no": 7335,
       "model_id": "M27",
       "brand": "ATOFF",
@@ -165,16 +175,6 @@
       "url": "/product/detail.html?product_no=7974",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7974_M27_dark_runway.mp4?v=1795657380",
       "raw_price": 988
-    },
-    {
-      "product_no": 7937,
-      "model_id": "M27",
-      "brand": "ATOFF",
-      "name": "ATOFF 鄉村小屋T恤 (3色)",
-      "price": "NT$1,259",
-      "url": "/product/detail.html?product_no=7937",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7937_M27_dark_runway.mp4",
-      "raw_price": 1259
     },
     {
       "product_no": 8019,
@@ -1835,7 +1835,7 @@
           "product_no": 7590,
           "name": "ATOFF Ness 經典雙排釦風衣外套 (2色)",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/af88d2bbd231cc8f7faf8a56b7636d5c.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/4a483977fa65bf956b896ccfe4b0e3ea.jpg",
           "raw_price": 4544,
           "member_price": 4317,
           "member_group_dc": "T",
@@ -1867,7 +1867,7 @@
           "product_no": 7590,
           "name": "ATOFF Ness 經典雙排釦風衣外套 (2色)",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/af88d2bbd231cc8f7faf8a56b7636d5c.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/4a483977fa65bf956b896ccfe4b0e3ea.jpg",
           "raw_price": 4544,
           "member_price": 4317,
           "member_group_dc": "T",
@@ -6097,13 +6097,12 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-21T09:45:09+09:00",
+    "synced_at_kst": "2026-12-21T10:00:13+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
       7912,
       8007,
-      8025,
       7858,
       7823,
       7852,
@@ -6118,6 +6117,7 @@
       8002,
       8005,
       7918,
+      7937,
       7424,
       7335,
       7382,
