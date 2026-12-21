@@ -57,16 +57,6 @@
       "raw_price": 1333
     },
     {
-      "product_no": 7969,
-      "model_id": "M25",
-      "brand": "LAKE",
-      "name": "LAKE 艾蕾褲款 (4色)",
-      "price": "NT$1,284",
-      "url": "/product/detail.html?product_no=7969",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7969_M25_dark_runway.mp4?v=1795661484",
-      "raw_price": 1284
-    },
-    {
       "product_no": 7852,
       "model_id": "M46",
       "brand": "BRUNCH",
@@ -75,6 +65,16 @@
       "url": "/product/detail.html?product_no=7852",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7852_M46_dark_runway.mp4?v=1795783261",
       "raw_price": 1803
+    },
+    {
+      "product_no": 7969,
+      "model_id": "M25",
+      "brand": "LAKE",
+      "name": "LAKE 艾蕾褲款 (4色)",
+      "price": "NT$1,284",
+      "url": "/product/detail.html?product_no=7969",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7969_M25_dark_runway.mp4?v=1795661484",
+      "raw_price": 1284
     },
     {
       "product_no": 7972,
@@ -3229,7 +3229,7 @@
           "product_no": 7852,
           "name": "BRUNCH Low 燈芯絨褲 (3色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261219/545f2b3d63362df6abfa537afc63798e.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/64a987683023e0f5d443fd439d9970bc.jpg",
           "raw_price": 1803,
           "member_price": 1713,
           "member_group_dc": "T",
@@ -3531,7 +3531,7 @@
           "product_no": 7852,
           "name": "BRUNCH Low 燈芯絨褲 (3色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261219/545f2b3d63362df6abfa537afc63798e.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/64a987683023e0f5d443fd439d9970bc.jpg",
           "raw_price": 1803,
           "member_price": 1713,
           "member_group_dc": "T",
@@ -4055,7 +4055,7 @@
           "product_no": 7852,
           "name": "BRUNCH Low 燈芯絨褲 (3色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261219/545f2b3d63362df6abfa537afc63798e.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/64a987683023e0f5d443fd439d9970bc.jpg",
           "raw_price": 1803,
           "member_price": 1713,
           "member_group_dc": "T",
@@ -4108,7 +4108,7 @@
           "product_no": 7424,
           "name": "LEIDU 自家製作女款中筒襪 (4色)",
           "role_label": "ACC",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261215/21865a93e80ee403e7acc6eae64b283c.png",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/09b4c5a9db9daf5d414d7e662b661fda.png",
           "raw_price": 62,
           "member_price": 59,
           "member_group_dc": "T",
@@ -4644,7 +4644,7 @@
           "product_no": 7936,
           "name": "LAKE Saint 親膚柔暖質感針織毛衣 (6色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/ecc0d25536682347d465b5b0f7319bbc.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/e2e390349ff8d6a64f4f77814d274aad.jpg",
           "raw_price": 1655,
           "member_price": 1573,
           "member_group_dc": "T",
@@ -6027,7 +6027,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-21T20:00:09+09:00",
+    "synced_at_kst": "2026-12-21T20:15:10+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -6036,9 +6036,9 @@
       8007,
       7858,
       7823,
+      7852,
       7969,
       7973,
-      7852,
       7972,
       7988,
       8002,
