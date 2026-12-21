@@ -147,16 +147,6 @@
       "raw_price": 1926
     },
     {
-      "product_no": 8019,
-      "model_id": "M68",
-      "brand": "SOAP & WATER",
-      "name": "SOAP & WATER 九分褲 (1色)",
-      "price": "NT$2,321",
-      "url": "/product/detail.html?product_no=8019",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8019_M68_dark_runway.mp4?v=1797215209436",
-      "raw_price": 2321
-    },
-    {
       "product_no": 8005,
       "model_id": "M31",
       "brand": "BASKET",
@@ -165,6 +155,16 @@
       "url": "/product/detail.html?product_no=8005",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8005_M31_dark_runway.mp4?v=1796165231",
       "raw_price": 988
+    },
+    {
+      "product_no": 8019,
+      "model_id": "M68",
+      "brand": "SOAP & WATER",
+      "name": "SOAP & WATER 九分褲 (1色)",
+      "price": "NT$2,321",
+      "url": "/product/detail.html?product_no=8019",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8019_M68_dark_runway.mp4?v=1797215209436",
+      "raw_price": 2321
     },
     {
       "product_no": 7974,
@@ -3229,7 +3229,7 @@
           "product_no": 7852,
           "name": "BRUNCH Low 燈芯絨褲 (3色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/ef175a7c49179b48a66a21f8b701a473.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/c53cc2efc868e77d3b428e9406498a8a.jpg",
           "raw_price": 1803,
           "member_price": 1713,
           "member_group_dc": "T",
@@ -3250,7 +3250,7 @@
           "product_no": 7882,
           "name": "BRUNCH 莫斯牛仔褲 (1色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/1ba4b18899cd9557ddf407c07202130e.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/6f14dadd8173a149101fe866369afea1.jpg",
           "raw_price": 2000,
           "member_price": 1900,
           "member_group_dc": "T",
@@ -3531,7 +3531,7 @@
           "product_no": 7852,
           "name": "BRUNCH Low 燈芯絨褲 (3色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/ef175a7c49179b48a66a21f8b701a473.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/c53cc2efc868e77d3b428e9406498a8a.jpg",
           "raw_price": 1803,
           "member_price": 1713,
           "member_group_dc": "T",
@@ -4055,7 +4055,7 @@
           "product_no": 7852,
           "name": "BRUNCH Low 燈芯絨褲 (3色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/ef175a7c49179b48a66a21f8b701a473.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/c53cc2efc868e77d3b428e9406498a8a.jpg",
           "raw_price": 1803,
           "member_price": 1713,
           "member_group_dc": "T",
@@ -4570,7 +4570,7 @@
           "product_no": 7882,
           "name": "BRUNCH 莫斯牛仔褲 (1色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/1ba4b18899cd9557ddf407c07202130e.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/6f14dadd8173a149101fe866369afea1.jpg",
           "raw_price": 2000,
           "member_price": 1900,
           "member_group_dc": "T",
@@ -5015,7 +5015,7 @@
           "product_no": 7983,
           "name": "BRUNCH Nova V領針織上衣 (5色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/4d40c95c1b586a3649b1258e9c45c66c.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/a451dcd6777e6d5022be49911de59ebc.jpg",
           "raw_price": 2272,
           "member_price": 2159,
           "member_group_dc": "T",
@@ -5511,7 +5511,7 @@
           "product_no": 7983,
           "name": "BRUNCH Nova V領針織上衣 (5色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/4d40c95c1b586a3649b1258e9c45c66c.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/a451dcd6777e6d5022be49911de59ebc.jpg",
           "raw_price": 2272,
           "member_price": 2159,
           "member_group_dc": "T",
@@ -6027,7 +6027,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-21T22:15:09+09:00",
+    "synced_at_kst": "2026-12-21T22:30:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
