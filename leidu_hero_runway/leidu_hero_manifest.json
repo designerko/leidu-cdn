@@ -3483,7 +3483,7 @@
           "product_no": 7590,
           "name": "어토프 네스 트렌치 코트",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/af88d2bbd231cc8f7faf8a56b7636d5c.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/4a483977fa65bf956b896ccfe4b0e3ea.jpg",
           "raw_price": 184000,
           "member_price": 161920,
           "member_group_dc": "T",
@@ -3547,7 +3547,7 @@
           "product_no": 7590,
           "name": "어토프 네스 트렌치 코트",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261214/af88d2bbd231cc8f7faf8a56b7636d5c.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/4a483977fa65bf956b896ccfe4b0e3ea.jpg",
           "raw_price": 184000,
           "member_price": 161920,
           "member_group_dc": "T",
@@ -6143,7 +6143,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-21T09:45:09+09:00",
+    "synced_at_kst": "2026-12-21T10:00:13+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
