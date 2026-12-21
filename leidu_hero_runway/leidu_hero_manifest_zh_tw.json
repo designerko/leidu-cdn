@@ -137,16 +137,6 @@
       "raw_price": 1087
     },
     {
-      "product_no": 7937,
-      "model_id": "M27",
-      "brand": "ATOFF",
-      "name": "ATOFF 鄉村小屋T恤 (3色)",
-      "price": "NT$1,259",
-      "url": "/product/detail.html?product_no=7937",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7937_M27_dark_runway.mp4",
-      "raw_price": 1259
-    },
-    {
       "product_no": 7335,
       "model_id": "M27",
       "brand": "ATOFF",
@@ -175,6 +165,16 @@
       "url": "/product/detail.html?product_no=7974",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7974_M27_dark_runway.mp4?v=1795657380",
       "raw_price": 988
+    },
+    {
+      "product_no": 7937,
+      "model_id": "M27",
+      "brand": "ATOFF",
+      "name": "ATOFF 鄉村小屋T恤 (3色)",
+      "price": "NT$1,259",
+      "url": "/product/detail.html?product_no=7937",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7937_M27_dark_runway.mp4",
+      "raw_price": 1259
     },
     {
       "product_no": 8019,
@@ -6097,7 +6097,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-21T10:30:10+09:00",
+    "synced_at_kst": "2026-12-21T10:45:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -6105,9 +6105,9 @@
       8007,
       7858,
       7823,
+      7973,
       7852,
       7969,
-      7973,
       7975,
       7972,
       8021,
@@ -6116,8 +6116,8 @@
       8000,
       8002,
       8005,
+      7946,
       7918,
-      7937,
       7424,
       7335,
       7382,
