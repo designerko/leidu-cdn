@@ -97,16 +97,6 @@
       "raw_price": 1383
     },
     {
-      "product_no": 7975,
-      "model_id": "M27",
-      "brand": "ATOFF",
-      "name": "ATOFF Tory 內刷毛保暖圓領T恤 (4色)",
-      "price": "NT$864",
-      "url": "/product/detail.html?product_no=7975",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7975_M27_dark_runway.mp4?v=1796176044",
-      "raw_price": 864
-    },
-    {
       "product_no": 8002,
       "model_id": "M31",
       "brand": "BASKET",
@@ -115,6 +105,16 @@
       "url": "/product/detail.html?product_no=8002",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8002_M31_dark_runway.mp4?v=1796251764",
       "raw_price": 1531
+    },
+    {
+      "product_no": 7975,
+      "model_id": "M27",
+      "brand": "ATOFF",
+      "name": "ATOFF Tory 內刷毛保暖圓領T恤 (4色)",
+      "price": "NT$864",
+      "url": "/product/detail.html?product_no=7975",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7975_M27_dark_runway.mp4?v=1796176044",
+      "raw_price": 864
     },
     {
       "product_no": 8005,
@@ -6027,7 +6027,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-21T14:15:09+09:00",
+    "synced_at_kst": "2026-12-21T15:00:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -6041,10 +6041,10 @@
       7969,
       7972,
       8000,
+      8002,
       7975,
       7988,
       8021,
-      8002,
       7983,
       8005,
       8019,
