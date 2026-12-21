@@ -127,16 +127,6 @@
       "raw_price": 988
     },
     {
-      "product_no": 7918,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 卡夫高領T恤 (3色)",
-      "price": "NT$1,087",
-      "url": "/product/detail.html?product_no=7918",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7918_M46_dark_runway.mp4?v=1795657380",
-      "raw_price": 1087
-    },
-    {
       "product_no": 7335,
       "model_id": "M27",
       "brand": "ATOFF",
@@ -167,6 +157,16 @@
       "raw_price": 988
     },
     {
+      "product_no": 7918,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 卡夫高領T恤 (3色)",
+      "price": "NT$1,087",
+      "url": "/product/detail.html?product_no=7918",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7918_M46_dark_runway.mp4?v=1795657380",
+      "raw_price": 1087
+    },
+    {
       "product_no": 7937,
       "model_id": "M27",
       "brand": "ATOFF",
@@ -187,16 +187,6 @@
       "raw_price": 2321
     },
     {
-      "product_no": 8015,
-      "model_id": "M72",
-      "brand": "UNDERSON",
-      "name": "UNDERSON 迷霧深V領上衣 (2色)",
-      "price": "NT$1,012",
-      "url": "/product/detail.html?product_no=8015",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8015_M72_dark_runway.mp4?v=1796596800107",
-      "raw_price": 1012
-    },
-    {
       "product_no": 7519,
       "model_id": "M46",
       "brand": "BRUNCH",
@@ -205,6 +195,16 @@
       "url": "/product/detail.html?product_no=7519",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7519_M46_dark_runway.mp4",
       "raw_price": 1852
+    },
+    {
+      "product_no": 8015,
+      "model_id": "M72",
+      "brand": "UNDERSON",
+      "name": "UNDERSON 迷霧深V領上衣 (2色)",
+      "price": "NT$1,012",
+      "url": "/product/detail.html?product_no=8015",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8015_M72_dark_runway.mp4?v=1796596800107",
+      "raw_price": 1012
     },
     {
       "product_no": 7930,
@@ -237,14 +237,14 @@
       "raw_price": 938
     },
     {
-      "product_no": 7995,
-      "model_id": "M29",
-      "brand": "NUESE",
-      "name": "NUESE 阿黛拉套裝 (4色)",
-      "price": "NT$1,580",
-      "url": "/product/detail.html?product_no=7995",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7995_M29_dark_runway.mp4?v=1796338185",
-      "raw_price": 1580
+      "product_no": 7982,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 刷毛半身裙 (3色)",
+      "price": "NT$1,136",
+      "url": "/product/detail.html?product_no=7982",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7982_M46_dark_runway.mp4?v=1796078849",
+      "raw_price": 1136
     }
   ],
   "banners": [
@@ -5414,7 +5414,7 @@
           "product_no": 7976,
           "name": "ATOFF Abel 慵懶插肩羊毛長版大衣 (2色)",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261220/cef3faa05b9511584c0e5e33f1abbfed.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/cb01e7e2e2a1e96e71a3c9eb3aa4bb95.jpg",
           "raw_price": 5087,
           "member_price": 4833,
           "member_group_dc": "T",
@@ -5435,7 +5435,7 @@
           "product_no": 7975,
           "name": "ATOFF Tory 內刷毛保暖圓領T恤 (4色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261218/6825e0e18a03d868dfce1ac0cc004463.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/2c98427bd99b69d180840599fc4e17b3.jpg",
           "raw_price": 864,
           "member_price": 821,
           "member_group_dc": "T",
@@ -5477,7 +5477,7 @@
           "product_no": 7973,
           "name": "ATOFF Grand 保暖刷毛休閒寬褲 (3色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261220/229942f5a0a254d25d82f3c939faf439.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/ab72676ec375a9717fe00d2d90c03f1a.jpg",
           "raw_price": 1531,
           "member_price": 1455,
           "member_group_dc": "T",
@@ -5498,7 +5498,7 @@
           "product_no": 7973,
           "name": "ATOFF Grand 保暖刷毛休閒寬褲 (3色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261220/229942f5a0a254d25d82f3c939faf439.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/ab72676ec375a9717fe00d2d90c03f1a.jpg",
           "raw_price": 1531,
           "member_price": 1455,
           "member_group_dc": "T",
@@ -5806,7 +5806,7 @@
           "product_no": 7976,
           "name": "ATOFF Abel 慵懶插肩羊毛長版大衣 (2色)",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261220/cef3faa05b9511584c0e5e33f1abbfed.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/cb01e7e2e2a1e96e71a3c9eb3aa4bb95.jpg",
           "raw_price": 5087,
           "member_price": 4833,
           "member_group_dc": "T",
@@ -5838,7 +5838,7 @@
           "product_no": 7976,
           "name": "ATOFF Abel 慵懶插肩羊毛長版大衣 (2色)",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261220/cef3faa05b9511584c0e5e33f1abbfed.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/cb01e7e2e2a1e96e71a3c9eb3aa4bb95.jpg",
           "raw_price": 5087,
           "member_price": 4833,
           "member_group_dc": "T",
@@ -6097,11 +6097,12 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-21T10:45:09+09:00",
+    "synced_at_kst": "2026-12-21T11:00:11+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
       7912,
+      8025,
       8007,
       7858,
       7823,
@@ -6110,14 +6111,13 @@
       7969,
       7975,
       7972,
-      8021,
       7988,
+      8021,
       7983,
       8000,
       8002,
       8005,
       7946,
-      7918,
       7424,
       7335,
       7382,
