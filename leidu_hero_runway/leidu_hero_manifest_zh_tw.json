@@ -197,16 +197,6 @@
       "raw_price": 1852
     },
     {
-      "product_no": 7937,
-      "model_id": "M27",
-      "brand": "ATOFF",
-      "name": "ATOFF 鄉村小屋T恤 (3色)",
-      "price": "NT$1,259",
-      "url": "/product/detail.html?product_no=7937",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7937_M27_dark_runway.mp4",
-      "raw_price": 1259
-    },
-    {
       "product_no": 7849,
       "model_id": "M46",
       "brand": "BRUNCH",
@@ -245,6 +235,16 @@
       "url": "/product/detail.html?product_no=7930",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7930_M72_dark_runway.mp4?v=1796176044",
       "raw_price": 1136
+    },
+    {
+      "product_no": 7937,
+      "model_id": "M27",
+      "brand": "ATOFF",
+      "name": "ATOFF 鄉村小屋T恤 (3色)",
+      "price": "NT$1,259",
+      "url": "/product/detail.html?product_no=7937",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7937_M27_dark_runway.mp4",
+      "raw_price": 1259
     }
   ],
   "banners": [
@@ -5065,7 +5065,7 @@
           "product_no": 7987,
           "name": "BRUNCH 波諾T恤 (5色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/568a3f18e580f75f89d59224dedb6811.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/c252b4285a2b43af1911a81e04a9c638.jpg",
           "raw_price": 1136,
           "member_price": 1080,
           "member_group_dc": "T",
@@ -6027,7 +6027,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-21T21:00:09+09:00",
+    "synced_at_kst": "2026-12-21T21:15:10+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -6053,13 +6053,13 @@
       7382,
       7324,
       7379,
-      7831,
       7633,
       7710,
       7288,
       7718,
       7715,
-      7862
+      7862,
+      7325
     ],
     "weekly_best30_product_nos": [
       8025,
