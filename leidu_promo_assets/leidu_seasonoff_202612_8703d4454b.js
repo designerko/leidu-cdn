@@ -1,10 +1,10 @@
-/* LEIDU Winter Season Off 15% Promo-Bar Slide #1 + Popup v9 (2026-12-22 00:00 ~ 2027-02-01 00:00 KST) */
+/* LEIDU Winter Season Off 15% Promo-Bar Slide #1 + Popup + ALL-Page 15% Price Display Sync v10 (2026-12-22 00:00 ~ 2027-02-01 00:00 KST) */
 (function () {
   'use strict';
   if (typeof window === 'undefined' || typeof document === 'undefined') return;
   if (/^tw\./i.test(location.hostname || '')) return;
-  if (window.__LEIDU_SEASONOFF_202612_V9__) return;
-  window.__LEIDU_SEASONOFF_202612_V9__ = true;
+  if (window.__LEIDU_SEASONOFF_202612_V10__) return;
+  window.__LEIDU_SEASONOFF_202612_V10__ = true;
 
   var START_MS = Date.parse('2026-12-22T00:00:00+09:00');
   var END_MS = Date.parse('2027-02-01T00:00:00+09:00');
@@ -25,7 +25,7 @@
     var p = (location.pathname || '/').replace(/\/+$/, '') || '/';
     return p === '/' || p === '/index.html' || p === '/main.html';
   }
-  if (!isActiveWindow() || (!PREVIEW && !isMainPage())) return;
+  if (!isActiveWindow()) return;
 
   function isLoggedIn() {
     if (document.documentElement.classList.contains('leidu-is-member')) return true;
@@ -98,9 +98,9 @@
   ].join('');
 
   function ensureStyle() {
-    if (document.getElementById('leidu-so26-v9-style')) return;
+    if (document.getElementById('leidu-so26-v10-style')) return;
     var st = document.createElement('style');
-    st.id = 'leidu-so26-v9-style';
+    st.id = 'leidu-so26-v10-style';
     st.textContent = CSS;
     (document.head || document.documentElement).appendChild(st);
   }
@@ -351,10 +351,189 @@
     } catch (_) {}
   }
 
+  /* === Live 15% Season-Off Price Display Sync (mirrors Cafe24 benefit_no=8: single item >= 50,000 KRW -> 15% OFF) === */
+  var SO26_MIN_PRICE = 50000;
+  var SO26_RATE = 15;
+  var so26Syncing = false;
+  var so26Timer = null;
+
+  function so26ParseWon(txt) {
+    var m = String(txt || '').match(/\d[\d,]*/);
+    if (!m) return 0;
+    var n = parseInt(m[0].replace(/,/g, ''), 10);
+    return isFinite(n) && n > 0 ? n : 0;
+  }
+  function so26FormatWon(n) {
+    return Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ',') + '원';
+  }
+  function so26Calc15(base) {
+    var disc = Math.floor((base * SO26_RATE) / 100);
+    return { base: base, rate: SO26_RATE, disc: disc, price: Math.max(0, base - disc) };
+  }
+
+  function syncSeasonOffPrices() {
+    if (so26Syncing) return;
+    so26Syncing = true;
+    try {
+      var logged = isLoggedIn();
+      var retHref = '/member/login.html?returnUrl=' + encodeURIComponent(location.pathname + location.search);
+
+      /* 1) PDP (#leidu-gm-pdp-member-line + .leidu-pdp-benefit-wrap + .leidu-pdp-total-benefit + #leidu-express-pay-notice) */
+      var detail = document.querySelector('.xans-product-detail .infoArea');
+      if (detail) {
+        var priceSpan = detail.querySelector('#span_product_price_text');
+        var base = priceSpan ? (parseInt(priceSpan.dataset.leiduBasePrice || '0', 10) || so26ParseWon(priceSpan.textContent)) : 0;
+        if (base >= SO26_MIN_PRICE) {
+          var c = so26Calc15(base);
+          var sigKey = 'so15:' + base + ':' + (logged ? 1 : 0);
+
+          /* 1a) Unified 1-line row from leidu_benefit_funnel_v2 (#leidu-gm-pdp-member-line) */
+          var mLine = document.getElementById('leidu-gm-pdp-member-line');
+          if (mLine && (mLine.dataset.so26Sig !== sigKey || (mLine.textContent || '').indexOf('시즌오프') < 0)) {
+            mLine.dataset.so26Sig = sigKey;
+            var mainTxt = logged
+              ? ('윈터 시즌오프 15% 적용가 ' + so26FormatWon(c.price))
+              : ('윈터 시즌오프 회원가 ' + so26FormatWon(c.price));
+            var subTxt = logged
+              ? ('단일 5만 원+ 회원 누구나 15% 자동 할인 (-' + so26FormatWon(c.disc) + ') · 간편결제 가능')
+              : '단일 5만 원+ 회원가입 고객 누구나 15% 즉시 할인 · 카카오·네이버 간편가입';
+            var rightHtml = logged
+              ? '<span class="gm-ml-tag">시즌오프 15%</span>'
+              : '<a class="gm-ml-cta" href="' + retHref + '">로그인 · 1초 가입 →</a>';
+            mLine.innerHTML =
+              '<div class="gm-ml-left"><span class="gm-ml-main">' + mainTxt + '</span><span class="gm-ml-sub">' + subTxt + '</span></div>' +
+              rightHtml;
+          }
+
+          /* 1b) Member benefit wrap from skin_no=25 (.leidu-pdp-benefit-wrap) */
+          var wrap = detail.querySelector('.leidu-pdp-benefit-wrap');
+          if (wrap && (wrap.dataset.so26Sig !== sigKey || (wrap.textContent || '').indexOf('시즌오프') < 0)) {
+            wrap.dataset.so26Sig = sigKey;
+            wrap.innerHTML =
+              '<div class="leidu-pdp-mp-main">' +
+                '<strong class="leidu-pdp-mp-rate">15%</strong>' +
+                '<strong class="leidu-pdp-mp-val">' + so26FormatWon(c.price) + '</strong>' +
+                '<span class="leidu-pdp-mp-save">-' + so26FormatWon(c.disc) + ' 즉시 할인</span>' +
+                '<span class="leidu-pdp-mp-badge">시즌오프 15%</span>' +
+              '</div>' +
+              '<div class="leidu-pdp-mp-sub">' + (logged
+                ? '공식몰 단독 · 회원 누구나 15% 자동 적용 (카카오페이·네이버페이 간편결제)'
+                : '공식몰 단독 · 회원가입 고객 누구나 15% 즉시 할인 · 카카오·네이버 간편가입') + '</div>';
+          }
+
+          /* 1c) Total price box (.leidu-pdp-total-benefit) */
+          var totalBox = detail.querySelector('.totalPrice');
+          var totalEm = totalBox ? (totalBox.querySelector('.total em') || totalBox.querySelector('em')) : null;
+          var rawTotal = totalEm ? so26ParseWon(totalEm.textContent) : 0;
+          var tb = detail.querySelector('.leidu-pdp-total-benefit');
+          if (tb && rawTotal >= SO26_MIN_PRICE) {
+            var tc = so26Calc15(rawTotal);
+            var tbKey = 'so15tb:' + rawTotal + ':' + (logged ? 1 : 0);
+            if (tb.dataset.so26Sig !== tbKey || (tb.textContent || '').indexOf('시즌오프') < 0) {
+              tb.dataset.so26Sig = tbKey;
+              tb.style.display = 'flex';
+              tb.innerHTML =
+                '<span class="leidu-pdp-tb-label">' + (logged
+                  ? '윈터 시즌오프 15% 즉시할인 적용가 (공식몰 주문서)'
+                  : '윈터 시즌오프 회원가 (15% 즉시할인 · 가입 즉시 적용)') + '</span>' +
+                '<span class="leidu-pdp-tb-right">' +
+                  '<strong class="leidu-pdp-tb-val">' + so26FormatWon(tc.price) + '</strong>' +
+                  '<span class="leidu-pdp-tb-save">(-' + so26FormatWon(tc.disc) + ' 할인)</span>' +
+                '</span>';
+            }
+          }
+
+          /* 1d) Express pay notice copy */
+          var exp = document.getElementById('leidu-express-pay-notice');
+          if (exp && !exp.dataset.so26Patched) {
+            exp.dataset.so26Patched = '1';
+            exp.innerHTML = '<strong>혜택 결제 안내</strong><span> · 윈터 시즌오프 15% 즉시할인(단일 5만 원↑ · 회원 누구나)은 상단 [바로 구매 / 장바구니] 공식몰 주문서에서 카카오페이·네이버페이 간편결제로 자동 적용됩니다. (비회원 N pay · 톡체크아웃 간편구매 제외)</span>';
+          }
+        }
+      }
+
+      /* 2) Product List & Main Cards (.prdList li) — sync logged-in member price row to 15% for base >= 50,000 */
+      if (logged) {
+        var cards = document.querySelectorAll('.prdList li[id^="anchorBoxId_"], .prdList .prdList__item');
+        for (var i = 0; i < cards.length; i++) {
+          var card = cards[i];
+          var spec = card.querySelector('.description ul.spec, ul.spec');
+          if (!spec) continue;
+          var row = spec.querySelector(':scope > li.leidu-member-price-row');
+          var priceLi = spec.querySelector(':scope > li.leidu-orig-price-muted') || spec.querySelector(':scope > li');
+          if (!priceLi) continue;
+          var cBase = parseInt(priceLi.dataset.leiduBasePrice || '0', 10) || so26ParseWon(priceLi.textContent);
+          if (cBase < SO26_MIN_PRICE) continue;
+          var cc = so26Calc15(cBase);
+          var cKey = 'so15c:' + cBase;
+          if (!row) {
+            priceLi.classList.add('leidu-orig-price-muted');
+            row = document.createElement('li');
+            row.className = 'leidu-member-price-row';
+            priceLi.insertAdjacentElement('afterend', row);
+          }
+          if (row.dataset.so26Sig !== cKey || (row.textContent || '').indexOf('시즌오프') < 0) {
+            row.dataset.so26Sig = cKey;
+            row.title = '윈터 시즌오프 · 단일 5만 원 이상 전 상품 회원가입 고객 누구나 15% 즉시 할인';
+            row.innerHTML =
+              '<strong class="leidu-mp-rate">15%</strong>' +
+              '<strong class="leidu-mp-val">' + so26FormatWon(cc.price) + '</strong>' +
+              '<span class="leidu-mp-save">시즌오프 -' + so26FormatWon(cc.disc) + '</span>';
+          }
+        }
+
+        /* 3) Runway Hero Cards (.leidu-col-price) */
+        var hPrices = document.querySelectorAll('.leidu-runway-col .leidu-col-price, .leidu-runway-price');
+        for (var j = 0; j < hPrices.length; j++) {
+          var el = hPrices[j];
+          var hBase = parseInt(el.dataset.leiduHeroBase || '0', 10) || so26ParseWon(el.getAttribute('data-raw-price') || '');
+          if (hBase < SO26_MIN_PRICE) continue;
+          var hc = so26Calc15(hBase);
+          var hKey = 'so15h:' + hBase;
+          if (el.querySelector('.leidu-mbp-wrap') && (el.dataset.so26Sig !== hKey || (el.textContent || '').indexOf('시즌오프') < 0)) {
+            el.dataset.so26Sig = hKey;
+            el.innerHTML =
+              '<span class="leidu-mbp-wrap">' +
+                '<span class="leidu-hero-orig">' + so26FormatWon(hc.base) + '</span>' +
+                '<span class="leidu-hero-benefit-row">' +
+                  '<strong class="leidu-hero-rate">15%</strong>' +
+                  '<strong class="leidu-hero-mp">' + so26FormatWon(hc.price) + '</strong>' +
+                  '<span class="leidu-hero-save">시즌오프 -' + so26FormatWon(hc.disc) + '</span>' +
+                  '<em>→</em>' +
+                '</span>' +
+              '</span>';
+          }
+        }
+      }
+    } finally {
+      so26Syncing = false;
+    }
+  }
+
+  function schedulePriceSync() {
+    if (so26Timer) return;
+    so26Timer = setTimeout(function () {
+      so26Timer = null;
+      syncSeasonOffPrices();
+    }, 60);
+  }
+
   function boot() {
     ensureStyle();
-    mountPromoBar();
-    openPopup(false);
+    if (isMainPage() || PREVIEW) {
+      mountPromoBar();
+      openPopup(false);
+    }
+    syncSeasonOffPrices();
+    setTimeout(syncSeasonOffPrices, 350);
+    setTimeout(syncSeasonOffPrices, 1000);
+    setTimeout(syncSeasonOffPrices, 2200);
+    if (typeof MutationObserver !== 'undefined') {
+      var targets = document.querySelectorAll('.xans-product-detail .infoArea, .prdList, .leidu-runway-4split, #leidu-gm-pdp-member-line');
+      for (var k = 0; k < targets.length; k++) {
+        new MutationObserver(schedulePriceSync).observe(targets[k], { childList: true, subtree: true });
+      }
+    }
   }
 
   if (document.readyState === 'loading') {
@@ -363,6 +542,7 @@
     boot();
   }
   window.addEventListener('load', function () {
-    mountPromoBar();
+    if (isMainPage() || PREVIEW) mountPromoBar();
+    syncSeasonOffPrices();
   });
 })();
