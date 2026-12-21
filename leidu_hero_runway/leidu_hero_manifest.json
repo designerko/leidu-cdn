@@ -5039,7 +5039,7 @@
           "product_no": 8008,
           "name": "바스켓 베이 덤블 베스트",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/a3ea0e7246b78e59624c8587fd87de62.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/2f976a4dae8009beebaaaeceda65554c.jpg",
           "raw_price": 110000,
           "member_price": 96800,
           "member_group_dc": "T",
@@ -5103,7 +5103,7 @@
           "product_no": 8008,
           "name": "바스켓 베이 덤블 베스트",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/a3ea0e7246b78e59624c8587fd87de62.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/2f976a4dae8009beebaaaeceda65554c.jpg",
           "raw_price": 110000,
           "member_price": 96800,
           "member_group_dc": "T",
@@ -6073,7 +6073,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-21T17:15:09+09:00",
+    "synced_at_kst": "2026-12-21T17:30:09+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
