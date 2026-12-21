@@ -147,16 +147,6 @@
       "raw_price": 1926
     },
     {
-      "product_no": 8005,
-      "model_id": "M31",
-      "brand": "BASKET",
-      "name": "BASKET 摺褶保暖褲 (2色)",
-      "price": "NT$988",
-      "url": "/product/detail.html?product_no=8005",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8005_M31_dark_runway.mp4?v=1796165231",
-      "raw_price": 988
-    },
-    {
       "product_no": 8019,
       "model_id": "M68",
       "brand": "SOAP & WATER",
@@ -165,6 +155,16 @@
       "url": "/product/detail.html?product_no=8019",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8019_M68_dark_runway.mp4?v=1797215209436",
       "raw_price": 2321
+    },
+    {
+      "product_no": 8005,
+      "model_id": "M31",
+      "brand": "BASKET",
+      "name": "BASKET 摺褶保暖褲 (2色)",
+      "price": "NT$988",
+      "url": "/product/detail.html?product_no=8005",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8005_M31_dark_runway.mp4?v=1796165231",
+      "raw_price": 988
     },
     {
       "product_no": 7974,
@@ -5995,7 +5995,7 @@
           "product_no": 8019,
           "name": "SOAP & WATER 九分褲 (1色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/e1f3d3b0adc883772073169246ee7a65.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/4c5b492789fd9d44617b1a4d4cdae8d4.jpg",
           "raw_price": 2321,
           "member_price": 2205,
           "member_group_dc": "T",
@@ -6027,7 +6027,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-22T03:15:08+09:00",
+    "synced_at_kst": "2026-12-22T03:30:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
