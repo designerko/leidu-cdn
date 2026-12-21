@@ -1,15 +1,16 @@
-/* LEIDU Winter Season Off 15% Popup + Main Banner + Ticker Sync v7 (2026-12-22 00:00 ~ 2027-02-01 00:00 KST) */
+/* LEIDU Winter Season Off 15% Promo-Bar Slide #1 + Popup v9 (2026-12-22 00:00 ~ 2027-02-01 00:00 KST) */
 (function () {
   'use strict';
   if (typeof window === 'undefined' || typeof document === 'undefined') return;
   if (/^tw\./i.test(location.hostname || '')) return;
-  if (window.__LEIDU_SEASONOFF_202612_V7__) return;
-  window.__LEIDU_SEASONOFF_202612_V7__ = true;
+  if (window.__LEIDU_SEASONOFF_202612_V9__) return;
+  window.__LEIDU_SEASONOFF_202612_V9__ = true;
 
   var START_MS = Date.parse('2026-12-22T00:00:00+09:00');
   var END_MS = Date.parse('2027-02-01T00:00:00+09:00');
   var HIDE_KEY = 'leidu_hide_seasonoff_popup_202612';
   var PREVIEW = /[?&]preview_seasonoff_popup=1\b/.test(location.search);
+  var MANIFEST_URL = 'https://designerko.github.io/leidu-cdn/leidu_hero_runway/leidu_hero_manifest.json';
 
   function getTodayKst() {
     var d = new Date(Date.now() + 9 * 3600 * 1000);
@@ -44,36 +45,25 @@
   var MK_NPAY  = '<span class="so26-mk so26-mk-n">' + N_SVG + '<span class="so26-pay">pay</span></span>';
 
   var CSS = [
+    /* Suppress legacy membership white popup & original promo-bar while active */
     'html body #leidu-benefit-popup,html body #leidu-benefit-popup.is-open{display:none!important;visibility:hidden!important;opacity:0!important;pointer-events:none!important}',
+    'html body .leidu-hero > .leidu-promo-bar:not(#leidu-so26-promobar){display:none!important}',
+    /* Native-layout Promo-Bar Slide #1 subtle champagne accent (quiet luxury) */
+    '#leidu-so26-promobar.is-seasonoff .leidu-promo-tag{border-color:rgba(235,213,172,.52)!important;background:rgba(235,213,172,.13)!important;color:#f3e1bd!important;cursor:pointer}',
+    '#leidu-so26-promobar .so26-bar-pct{color:#f2d7a4!important;font-weight:700!important;letter-spacing:.01em}',
+    '#leidu-so26-promobar.is-seasonoff .leidu-promo-cta{border-color:rgba(235,213,172,.48)!important;background:rgba(235,213,172,.12)!important;color:#f7ebd4!important}',
+    '#leidu-so26-promobar.is-seasonoff .leidu-promo-link:hover .leidu-promo-cta{background:rgba(235,213,172,.24)!important;border-color:rgba(235,213,172,.72)!important}',
+    '#leidu-so26-promobar .so26-tag-w{display:inline!important;color:inherit!important}',
+    '#leidu-so26-promobar .so26-pc-only{display:inline!important;color:inherit!important}',
+    '#leidu-so26-promobar .so26-mo-only{display:none!important;color:inherit!important}',
+    '@media(max-width:767px){#leidu-so26-promobar .so26-tag-w{display:none!important}#leidu-so26-promobar .so26-pc-only{display:none!important}#leidu-so26-promobar .so26-mo-only{display:inline!important}}',
+    /* Brand marks inside popup */
     '.so26-mk{display:inline-flex!important;align-items:center!important;gap:4px!important;padding:3px 8px!important;border-radius:999px!important;font-size:11px!important;font-weight:800!important;line-height:1!important;vertical-align:middle!important;white-space:nowrap!important}',
     '.so26-mk-k{background:#FEE500!important;color:#191919!important}',
     '.so26-mk-n{background:#03C75A!important;color:#FFFFFF!important}',
     '.so26-mk .so26-pay{font-family:"Helvetica Neue",Arial,sans-serif!important;font-weight:900!important;letter-spacing:-.02em!important}',
     '.so26-mk-row{display:inline-flex!important;align-items:center!important;gap:5px!important;flex-wrap:wrap!important;vertical-align:middle!important}',
-    /* Main Full-Width Banner with Hero 15% Spotlight */
-    'html body #leidu-so26-banner{display:block!important;width:100%!important;background:radial-gradient(ellipse at 92% 0%,#3a3021 0%,transparent 52%),#12110f!important;border-top:1px solid rgba(199,177,138,.44)!important;border-bottom:1px solid rgba(199,177,138,.44)!important;color:#f5efdf!important;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard",sans-serif!important;box-sizing:border-box!important;position:relative!important;z-index:2!important;margin:0!important;padding:0!important}',
-    'html body #leidu-so26-banner *{box-sizing:border-box!important;word-break:keep-all!important}',
-    'html body #leidu-so26-banner .so26b-inner{max-width:1360px!important;margin:0 auto!important;padding:32px 36px!important;display:flex!important;align-items:center!important;justify-content:space-between!important;gap:28px!important}',
-    'html body #leidu-so26-banner .so26b-hero{display:flex!important;align-items:center!important;gap:26px!important;flex:1 1 auto!important;min-width:0!important}',
-    'html body #leidu-so26-banner .so26b-pct-box{flex:0 0 auto!important;padding:12px 22px!important;border:1px solid rgba(240,214,166,.55)!important;background:rgba(240,214,166,.08)!important;text-align:center!important}',
-    'html body #leidu-so26-banner .so26b-pct-eyebrow{font-size:10px!important;letter-spacing:2.2px!important;color:#e8cfa2!important;font-weight:700!important;line-height:1.2!important}',
-    'html body #leidu-so26-banner .so26b-pct-num{font-family:Futura,"Helvetica Neue",Arial,sans-serif!important;font-size:52px!important;line-height:1!important;font-weight:800!important;color:#f2d7a4!important;letter-spacing:-1.5px!important;margin-top:4px!important}',
-    'html body #leidu-so26-banner .so26b-pct-off{font-size:13px!important;letter-spacing:3px!important;color:#faf5eb!important;margin-top:2px!important;font-weight:600!important}',
-    'html body #leidu-so26-banner .so26b-left{flex:1 1 auto!important;min-width:0!important;text-align:left!important}',
-    'html body #leidu-so26-banner .so26b-top{display:flex!important;align-items:center!important;gap:10px!important;flex-wrap:wrap!important;margin-bottom:8px!important}',
-    'html body #leidu-so26-banner .so26b-badge{display:inline-block!important;padding:4px 10px!important;background:#e5d4b5!important;color:#161310!important;font-size:11px!important;font-weight:700!important;letter-spacing:.08em!important;line-height:1.3!important}',
-    'html body #leidu-so26-banner .so26b-kicker{font-family:Georgia,serif!important;font-size:11px!important;letter-spacing:2px!important;color:#d2bb94!important;line-height:1.3!important}',
-    'html body #leidu-so26-banner .so26b-title{margin:0!important;font-size:25px!important;line-height:1.3!important;font-weight:700!important;color:#faf5eb!important;letter-spacing:-.025em!important}',
-    'html body #leidu-so26-banner .so26b-title em{font-style:normal!important;color:#f2d7a4!important}',
-    'html body #leidu-so26-banner .so26b-meta{margin:8px 0 0!important;font-size:13px!important;line-height:1.55!important;color:#dfd6c7!important}',
-    'html body #leidu-so26-banner .so26b-meta strong{color:#f8e4bc!important;font-weight:600!important}',
-    'html body #leidu-so26-banner .so26b-right{flex:0 0 auto!important;display:flex!important;flex-direction:column!important;align-items:flex-end!important;gap:12px!important}',
-    'html body #leidu-so26-banner .so26b-easypay{padding:10px 14px!important;border:1px solid rgba(229,212,181,.48)!important;background:rgba(229,212,181,.09)!important;font-size:12px!important;line-height:1.6!important;color:#f6ebd6!important;display:flex!important;align-items:center!important;gap:10px!important;flex-wrap:wrap!important}',
-    'html body #leidu-so26-banner .so26b-easypay strong{color:#ffe4b5!important;font-weight:700!important}',
-    'html body #leidu-so26-banner .so26b-cta{display:inline-flex!important;align-items:center!important;justify-content:center!important;padding:13px 26px!important;background:#e5d4b5!important;border:1px solid #d5be96!important;color:#161310!important;font-size:13.5px!important;font-weight:700!important;text-decoration:none!important;white-space:nowrap!important;letter-spacing:-.01em!important}',
-    'html body #leidu-so26-banner .so26b-cta:hover{background:#efe1c7!important}',
-    '@media(max-width:960px){html body #leidu-so26-banner .so26b-inner{flex-direction:column!important;align-items:stretch!important;padding:22px 18px!important;gap:14px!important}html body #leidu-so26-banner .so26b-hero{gap:16px!important}html body #leidu-so26-banner .so26b-pct-box{padding:10px 14px!important}html body #leidu-so26-banner .so26b-pct-num{font-size:38px!important}html body #leidu-so26-banner .so26b-title{font-size:19px!important}html body #leidu-so26-banner .so26b-meta{font-size:12px!important}html body #leidu-so26-banner .so26b-right{align-items:stretch!important}html body #leidu-so26-banner .so26b-cta{width:100%!important}}',
-    /* Center Modal Popup with Hero 15% Spotlight */
+    /* Center Modal Popup */
     'html body #leidu-so26-overlay{position:fixed!important;inset:0!important;z-index:2147483000!important;background:rgba(10,9,8,.72)!important;backdrop-filter:blur(3px)!important;display:flex!important;align-items:center!important;justify-content:center!important;padding:16px!important;opacity:0;pointer-events:none;transition:opacity .22s ease;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard",sans-serif!important;box-sizing:border-box!important}',
     'html body #leidu-so26-overlay.is-open{opacity:1!important;pointer-events:auto!important}',
     'html body #leidu-so26-overlay *{box-sizing:border-box!important;word-break:keep-all!important}',
@@ -108,87 +98,24 @@
   ].join('');
 
   function ensureStyle() {
-    if (document.getElementById('leidu-so26-v7-style')) return;
+    if (document.getElementById('leidu-so26-v9-style')) return;
     var st = document.createElement('style');
-    st.id = 'leidu-so26-v7-style';
+    st.id = 'leidu-so26-v9-style';
     st.textContent = CSS;
     (document.head || document.documentElement).appendChild(st);
   }
 
-  function syncPromoTicker() {
-    var bar = document.querySelector('.leidu-promo-bar');
-    if (!bar) return;
-    var tag = bar.querySelector('.leidu-promo-tag');
-    var title = bar.querySelector('.leidu-promo-title');
-    var cta = bar.querySelector('.leidu-promo-cta');
-    var link = bar.querySelector('.leidu-promo-link');
-    if (!tag || !title) return;
-    var t = (tag.textContent || '').trim();
-    var m = (title.textContent || '').trim();
-    if (t === 'MEMBERSHIP & LIVE FIT' || m.indexOf('카카오 1초 가입 12%') >= 0) {
-      tag.textContent = 'WINTER SEASON OFF 15%';
-      title.textContent = '단일 5만 원+ 전 상품 회원 누구나 15% 할인 · 카카오·네이버 간편회원가입! 카카오페이·네이버페이 간편결제!';
-      if (cta) cta.textContent = '15% 할인가 보기 →';
-      if (link) link.setAttribute('href', isLoggedIn() ? '/product/list.html?cate_no=147' : '/member/login.html');
-    }
-  }
-
-  function mountBanner() {
-    if (document.getElementById('leidu-so26-banner')) return;
-    var hero = document.querySelector('.leidu-hero');
-    var shop = document.getElementById('leidu-shop');
-    var anchor = hero || shop;
-    if (!anchor || !anchor.parentNode) return;
-
-    var logged = isLoggedIn();
-    var ctaHref = logged ? '/product/list.html?cate_no=147' : '/member/login.html';
-    var ctaText = logged ? '15% 할인가로 쇼핑하기 →' : '1초 간편회원가입 · 15% 받기 →';
-
-    var sec = document.createElement('section');
-    sec.id = 'leidu-so26-banner';
-    sec.setAttribute('aria-label', '레이두 윈터 시즌오프 15% 세일 배너');
-    sec.innerHTML =
-      '<div class="so26b-inner">' +
-        '<div class="so26b-hero">' +
-          '<div class="so26b-pct-box">' +
-            '<div class="so26b-pct-eyebrow">SEASON OFF</div>' +
-            '<div class="so26b-pct-num">15%</div>' +
-            '<div class="so26b-pct-off">OFF</div>' +
-          '</div>' +
-          '<div class="so26b-left">' +
-            '<div class="so26b-top">' +
-              '<span class="so26b-badge">WINTER SEASON OFF 15%</span>' +
-              '<span class="so26b-kicker">OFFICIAL STORE ONLY · 12.22 ~ SS SEASON</span>' +
-            '</div>' +
-            '<h2 class="so26b-title">회원가입 고객 누구나 전 상품 <em>15% 즉시 할인</em></h2>' +
-            '<p class="so26b-meta">단일 상품가 <strong>5만 원 이상 전 상품</strong> · 등급 무관 · 횟수 제한 없음 · <strong>3만 원 이상 무료배송</strong></p>' +
-          '</div>' +
-        '</div>' +
-        '<div class="so26b-right">' +
-          '<div class="so26b-easypay">' +
-            '<span><strong>간편회원가입!</strong> <span class="so26-mk-row">' + MK_KAKAO + MK_NAVER + '</span></span>' +
-            '<span><strong>간편결제!</strong> <span class="so26-mk-row">' + MK_KPAY + MK_NPAY + '</span></span>' +
-          '</div>' +
-          '<a class="so26b-cta" href="' + ctaHref + '">' + ctaText + '</a>' +
-        '</div>' +
-      '</div>';
-
-    if (hero && hero.nextSibling) {
-      hero.parentNode.insertBefore(sec, hero.nextSibling);
-    } else if (shop) {
-      shop.parentNode.insertBefore(sec, shop);
-    } else {
-      anchor.parentNode.appendChild(sec);
-    }
-  }
-
-  function mountPopup() {
-    if (!PREVIEW) {
+  function openPopup(force) {
+    if (!force && !PREVIEW) {
       try {
         if (localStorage.getItem(HIDE_KEY) === getTodayKst()) return;
       } catch (_) {}
     }
-    if (document.getElementById('leidu-so26-overlay')) return;
+    var existing = document.getElementById('leidu-so26-overlay');
+    if (existing) {
+      existing.classList.add('is-open');
+      return;
+    }
 
     var logged = isLoggedIn();
     var ctaHref = logged ? '/product/list.html?cate_no=147' : '/member/login.html';
@@ -248,15 +175,186 @@
     });
   }
 
+  function mountPromoBar() {
+    if (document.getElementById('leidu-so26-promobar')) return;
+    var hero = document.querySelector('.leidu-hero');
+    if (!hero) return;
+
+    var SEASONOFF_SLIDE = {
+      isSeasonOff: true,
+      tagHtml: '<span class="so26-tag-w">WINTER </span>SEASON OFF',
+      titleHtml: '<strong class="so26-bar-pct">15% OFF</strong> · <span class="so26-pc-only">단일 5만 원+ 전 상품 회원 누구나 할인</span><span class="so26-mo-only">회원 누구나</span>',
+      cta: '혜택 보기 →',
+      url: '#season-off-15'
+    };
+
+    var slides = [
+      SEASONOFF_SLIDE,
+      {
+        isSeasonOff: false,
+        tag: 'NEW MAGAZINE',
+        title: 'LEIDU WEEKLY 10 · 부드러움은 선을 바꾼다',
+        cta: '매거진 읽기 →',
+        url: '/magazine.html?issue=2026-12-21'
+      },
+      {
+        isSeasonOff: false,
+        tag: 'TODAY DISPATCH',
+        title: '오후 4시 이전 주문 당일배송 셀렉션',
+        cta: '바로 보기 →',
+        url: '/product/list.html?cate_no=147'
+      }
+    ];
+
+    var bar = document.createElement('div');
+    bar.id = 'leidu-so26-promobar';
+    bar.className = 'leidu-promo-bar is-seasonoff';
+    bar.setAttribute('role', 'region');
+    bar.setAttribute('aria-label', '주요 소식 및 윈터 시즌오프 혜택');
+    bar.innerHTML =
+      '<div class="leidu-promo-left">' +
+        '<span class="leidu-promo-tag">' + SEASONOFF_SLIDE.tagHtml + '</span>' +
+        '<span class="leidu-promo-index" aria-hidden="true">01 / 03</span>' +
+        '<div class="leidu-promo-dots" role="tablist" aria-label="배너 전환"></div>' +
+      '</div>' +
+      '<a class="leidu-promo-link" href="#season-off-15">' +
+        '<span class="leidu-promo-title">' + SEASONOFF_SLIDE.titleHtml + '</span>' +
+        '<span class="leidu-promo-cta">혜택 보기 →</span>' +
+      '</a>' +
+      '<div class="leidu-promo-right">' +
+        '<a class="leidu-promo-allmag" href="/benefit.html">멤버십 혜택</a>' +
+        '<a class="leidu-promo-subnav" href="/board/gallery/list.html?board_no=8">전체 매거진</a>' +
+      '</div>';
+
+    /* Insert AFTER original promo-bar (before motion-toggle) so native querySelector still hits hidden original */
+    var toggleBtn = hero.querySelector('.leidu-motion-toggle');
+    if (toggleBtn) hero.insertBefore(bar, toggleBtn);
+    else hero.appendChild(bar);
+
+    var tagEl = bar.querySelector('.leidu-promo-tag');
+    var idxEl = bar.querySelector('.leidu-promo-index');
+    var dotsWrap = bar.querySelector('.leidu-promo-dots');
+    var linkEl = bar.querySelector('.leidu-promo-link');
+    var titleEl = bar.querySelector('.leidu-promo-title');
+    var ctaEl = bar.querySelector('.leidu-promo-cta');
+
+    var curIdx = 0;
+    var timer = null;
+    var hovered = false;
+
+    function isPaused() {
+      if (hovered) return true;
+      var t = hero.querySelector('.leidu-motion-toggle');
+      return !!(t && t.getAttribute('aria-pressed') === 'true');
+    }
+
+    function applySlide(norm, instant) {
+      var s = slides[norm];
+      if (!s) return;
+      function paint() {
+        bar.classList.toggle('is-seasonoff', !!s.isSeasonOff);
+        if (s.tagHtml) tagEl.innerHTML = s.tagHtml;
+        else tagEl.textContent = s.tag || 'NOTICE';
+        if (idxEl) idxEl.textContent = String(norm + 1).padStart(2, '0') + ' / ' + String(slides.length).padStart(2, '0');
+        if (s.titleHtml) titleEl.innerHTML = s.titleHtml;
+        else titleEl.textContent = s.title || '';
+        if (ctaEl) ctaEl.textContent = (s.cta || '자세히 보기').replace(/\s*→?$/, ' →');
+        linkEl.setAttribute('href', s.url || '/board/gallery/list.html?board_no=8');
+        linkEl.classList.remove('is-fading');
+        tagEl.classList.remove('is-fading');
+        if (dotsWrap) {
+          var btns = dotsWrap.querySelectorAll('button');
+          for (var i = 0; i < btns.length; i++) {
+            btns[i].classList.toggle('is-active', i === norm);
+          }
+        }
+      }
+      if (instant) { paint(); return; }
+      linkEl.classList.add('is-fading');
+      tagEl.classList.add('is-fading');
+      setTimeout(paint, 220);
+    }
+
+    function renderDots() {
+      if (!dotsWrap) return;
+      dotsWrap.innerHTML = slides.map(function (_, i) {
+        return '<button type="button" class="' + (i === curIdx ? 'is-active' : '') + '" data-idx="' + i + '" aria-label="배너 ' + (i + 1) + '"></button>';
+      }).join('');
+      var btns = dotsWrap.querySelectorAll('button');
+      for (var i = 0; i < btns.length; i++) {
+        (function (btn) {
+          btn.addEventListener('click', function () {
+            curIdx = Number(btn.getAttribute('data-idx')) || 0;
+            applySlide(curIdx, false);
+            restartCycle();
+          });
+        })(btns[i]);
+      }
+    }
+
+    function restartCycle() {
+      if (timer) clearInterval(timer);
+      timer = setInterval(function () {
+        if (isPaused() || slides.length < 2) return;
+        curIdx = (curIdx + 1) % slides.length;
+        applySlide(curIdx, false);
+      }, 6400);
+    }
+
+    /* Click Slide #1 (link or tag) -> open Season Off 15% popup */
+    linkEl.addEventListener('click', function (e) {
+      if (slides[curIdx] && slides[curIdx].isSeasonOff) {
+        e.preventDefault();
+        openPopup(true);
+      }
+    });
+    tagEl.addEventListener('click', function () {
+      if (slides[curIdx] && slides[curIdx].isSeasonOff) {
+        openPopup(true);
+      }
+    });
+    bar.addEventListener('mouseenter', function () { hovered = true; });
+    bar.addEventListener('mouseleave', function () { hovered = false; });
+
+    renderDots();
+    applySlide(0, true);
+    restartCycle();
+
+    /* Sync live NEW MAGAZINE + TODAY DISPATCH slides from hero manifest (stays fresh on future weekly issues) */
+    try {
+      var bucket10m = Math.floor(Date.now() / 600000);
+      fetch(MANIFEST_URL + '?v=so26_' + bucket10m, { mode: 'cors' })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (data) {
+          if (!data || !Array.isArray(data.banners) || !data.banners.length) return;
+          var others = data.banners.filter(function (b) {
+            var tag = String(b && b.tag || '');
+            var title = String(b && b.title || '');
+            if (tag === 'MEMBERSHIP & LIVE FIT' || title.indexOf('카카오 1초 가입 12%') >= 0) return false;
+            return true;
+          }).map(function (b) {
+            return {
+              isSeasonOff: false,
+              tag: b.tag || 'NOTICE',
+              title: b.title || '',
+              cta: b.cta || '자세히 보기 →',
+              url: b.url || '/board/gallery/list.html?board_no=8'
+            };
+          });
+          if (others.length) {
+            slides = [SEASONOFF_SLIDE].concat(others);
+            if (curIdx >= slides.length) curIdx = 0;
+            renderDots();
+            applySlide(curIdx, true);
+          }
+        }).catch(function () {});
+    } catch (_) {}
+  }
+
   function boot() {
     ensureStyle();
-    mountBanner();
-    mountPopup();
-    syncPromoTicker();
-    var bar = document.querySelector('.leidu-promo-bar');
-    if (bar && typeof MutationObserver !== 'undefined') {
-      new MutationObserver(syncPromoTicker).observe(bar, { childList: true, subtree: true, characterData: true });
-    }
+    mountPromoBar();
+    openPopup(false);
   }
 
   if (document.readyState === 'loading') {
@@ -265,7 +363,6 @@
     boot();
   }
   window.addEventListener('load', function () {
-    mountBanner();
-    syncPromoTicker();
+    mountPromoBar();
   });
 })();
