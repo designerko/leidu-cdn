@@ -1390,9 +1390,7 @@
       "url": "/product/detail.html?product_no=7835",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7835_M31_dark_runway.mp4?v=1796338565",
       "raw_price": 67000,
-      "coordi_partner_nos": [
-        7836
-      ]
+      "coordi_partner_nos": []
     },
     {
       "product_no": 7832,
@@ -1603,9 +1601,7 @@
       "url": "/product/detail.html?product_no=7887",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7887_M72_dark_runway.mp4?v=1796596800107",
       "raw_price": 43000,
-      "coordi_partner_nos": [
-        7926
-      ]
+      "coordi_partner_nos": []
     },
     {
       "product_no": 7979,
@@ -5589,40 +5585,7 @@
       "is_with_item_shared": false,
       "brand": "BASKET",
       "model_id": "M31",
-      "coordi_partners": [
-        {
-          "product_no": 7836,
-          "name": "바스켓 크리즈벨벳스커트",
-          "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/e8748ef5deeb2d8f60b71f07ffea1068.jpg",
-          "raw_price": 51000,
-          "member_price": 44880,
-          "member_group_dc": "T",
-          "discount_rate": 12,
-          "url": "/product/detail.html?product_no=7836"
-        }
-      ]
-    },
-    "7836": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7835_M31_dark_runway.mp4?v=1796338565",
-      "primary_product_no": 7835,
-      "primary_name": "바스켓 그로우스트라이프- 티셔츠",
-      "is_with_item_shared": true,
-      "brand": "BASKET",
-      "model_id": "M31",
-      "coordi_partners": [
-        {
-          "product_no": 7835,
-          "name": "바스켓 그로우스트라이프- 티셔츠",
-          "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/5e4dcaa342bc48d2712130ceefce4e8d.jpg",
-          "raw_price": 67000,
-          "member_price": 58960,
-          "member_group_dc": "T",
-          "discount_rate": 12,
-          "url": "/product/detail.html?product_no=7835"
-        }
-      ]
+      "coordi_partners": []
     },
     "7832": {
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7832_M46_dark_runway.mp4?v=1796338565",
@@ -5983,40 +5946,7 @@
       "is_with_item_shared": false,
       "brand": "UNDERSON",
       "model_id": "M72",
-      "coordi_partners": [
-        {
-          "product_no": 7926,
-          "name": "언더슨 로프 바라클라바",
-          "role_label": "ACC",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/3bf73c54502d0dfe70c1fbd4bf2f522e.jpg",
-          "raw_price": 49000,
-          "member_price": 43120,
-          "member_group_dc": "T",
-          "discount_rate": 12,
-          "url": "/product/detail.html?product_no=7926"
-        }
-      ]
-    },
-    "7926": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7887_M72_dark_runway.mp4?v=1796596800107",
-      "primary_product_no": 7887,
-      "primary_name": "언더슨 로프 모크넥",
-      "is_with_item_shared": true,
-      "brand": "UNDERSON",
-      "model_id": "M72",
-      "coordi_partners": [
-        {
-          "product_no": 7887,
-          "name": "언더슨 로프 모크넥",
-          "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261216/c1fdbbe3c958c89e5f41fc33edbf9316.jpg",
-          "raw_price": 43000,
-          "member_price": 37840,
-          "member_group_dc": "T",
-          "discount_rate": 12,
-          "url": "/product/detail.html?product_no=7887"
-        }
-      ]
+      "coordi_partners": []
     },
     "7979": {
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7979_M57_dark_runway.mp4?v=1796683200174",
@@ -6143,7 +6073,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-21T13:45:09+09:00",
+    "synced_at_kst": "2026-12-21T14:00:08+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
@@ -6213,7 +6143,7 @@
     "guard_padded_count": 0,
     "main_items_count": 26,
     "archive_items_count": 106,
-    "pdp_videos_total_count": 189,
+    "pdp_videos_total_count": 187,
     "pdp_primary_nos": [
       7036,
       7335,
@@ -6363,7 +6293,6 @@
       7830,
       7831,
       7834,
-      7836,
       7841,
       7848,
       7850,
@@ -6384,7 +6313,6 @@
       7913,
       7914,
       7925,
-      7926,
       7931,
       7940,
       7943,
