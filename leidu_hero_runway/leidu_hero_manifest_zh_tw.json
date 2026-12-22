@@ -117,6 +117,16 @@
       "raw_price": 864
     },
     {
+      "product_no": 7519,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 親膚內刷毛立體抽繩束口棉褲 (3色)",
+      "price": "NT$1,852",
+      "url": "/product/detail.html?product_no=7519",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7519_M46_dark_runway.mp4",
+      "raw_price": 1852
+    },
+    {
       "product_no": 7918,
       "model_id": "M46",
       "brand": "BRUNCH",
@@ -155,16 +165,6 @@
       "url": "/product/detail.html?product_no=8019",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8019_M68_dark_runway.mp4?v=1797215209436",
       "raw_price": 2321
-    },
-    {
-      "product_no": 7519,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 親膚內刷毛立體抽繩束口棉褲 (3色)",
-      "price": "NT$1,852",
-      "url": "/product/detail.html?product_no=7519",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7519_M46_dark_runway.mp4",
-      "raw_price": 1852
     },
     {
       "product_no": 8005,
@@ -3509,7 +3509,7 @@
           "product_no": 7824,
           "name": "BRUNCH 米莉皮草外套 (2色)",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/45742e0037e27dc9b9eebc6c199b7267.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/8820390b3706691a1f358b3b141d3985.jpg",
           "raw_price": 5877,
           "member_price": 5584,
           "member_group_dc": "T",
@@ -3573,7 +3573,7 @@
           "product_no": 7824,
           "name": "BRUNCH 米莉皮草外套 (2色)",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/45742e0037e27dc9b9eebc6c199b7267.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/8820390b3706691a1f358b3b141d3985.jpg",
           "raw_price": 5877,
           "member_price": 5584,
           "member_group_dc": "T",
@@ -4033,7 +4033,7 @@
           "product_no": 7824,
           "name": "BRUNCH 米莉皮草外套 (2色)",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/45742e0037e27dc9b9eebc6c199b7267.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/8820390b3706691a1f358b3b141d3985.jpg",
           "raw_price": 5877,
           "member_price": 5584,
           "member_group_dc": "T",
@@ -6027,7 +6027,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-22T15:30:11+09:00",
+    "synced_at_kst": "2026-12-22T15:45:10+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       8025,
@@ -6045,9 +6045,9 @@
       8000,
       7988,
       7975,
+      7519,
       7983,
       7918,
-      7946,
       7424,
       7335,
       7382,
