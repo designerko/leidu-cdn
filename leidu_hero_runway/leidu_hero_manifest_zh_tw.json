@@ -17,16 +17,6 @@
       "raw_price": 1087
     },
     {
-      "product_no": 7912,
-      "model_id": "M31",
-      "brand": "BASKET",
-      "name": "BASKET 葉子大學T (3色)",
-      "price": "NT$1,383",
-      "url": "/product/detail.html?product_no=7912",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7912_M31_dark_runway.mp4?v=1796176044",
-      "raw_price": 1383
-    },
-    {
       "product_no": 8007,
       "model_id": "M31",
       "brand": "BASKET",
@@ -35,6 +25,16 @@
       "url": "/product/detail.html?product_no=8007",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8007_M31_dark_runway.mp4?v=1796165231",
       "raw_price": 790
+    },
+    {
+      "product_no": 7912,
+      "model_id": "M31",
+      "brand": "BASKET",
+      "name": "BASKET 葉子大學T (3色)",
+      "price": "NT$1,383",
+      "url": "/product/detail.html?product_no=7912",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7912_M31_dark_runway.mp4?v=1796176044",
+      "raw_price": 1383
     },
     {
       "product_no": 7858,
@@ -2214,7 +2214,7 @@
           "product_no": 7891,
           "name": "UNDERSON 26 披肩圍巾 (3色)",
           "role_label": "ACC",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/f08322df271f9905bde3455fbc7f7a2b.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/27558ff16288ad4a70664ccc7a9ca545.jpg",
           "raw_price": 988,
           "member_price": 939,
           "member_group_dc": "T",
@@ -6027,13 +6027,13 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-22T15:00:08+09:00",
+    "synced_at_kst": "2026-12-22T15:15:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
       8025,
-      7912,
       8007,
+      7912,
       7858,
       7823,
       7852,
