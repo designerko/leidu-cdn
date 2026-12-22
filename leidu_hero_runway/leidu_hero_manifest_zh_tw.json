@@ -117,16 +117,6 @@
       "raw_price": 864
     },
     {
-      "product_no": 8019,
-      "model_id": "M68",
-      "brand": "SOAP & WATER",
-      "name": "SOAP & WATER 九分褲 (1色)",
-      "price": "NT$2,321",
-      "url": "/product/detail.html?product_no=8019",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8019_M68_dark_runway.mp4?v=1797215209436",
-      "raw_price": 2321
-    },
-    {
       "product_no": 7519,
       "model_id": "M46",
       "brand": "BRUNCH",
@@ -135,6 +125,16 @@
       "url": "/product/detail.html?product_no=7519",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7519_M46_dark_runway.mp4",
       "raw_price": 1852
+    },
+    {
+      "product_no": 8019,
+      "model_id": "M68",
+      "brand": "SOAP & WATER",
+      "name": "SOAP & WATER 九分褲 (1色)",
+      "price": "NT$2,321",
+      "url": "/product/detail.html?product_no=8019",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8019_M68_dark_runway.mp4?v=1797215209436",
+      "raw_price": 2321
     },
     {
       "product_no": 7335,
@@ -5972,7 +5972,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-23T01:30:08+09:00",
+    "synced_at_kst": "2026-12-23T01:45:08+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       8025,
@@ -5991,8 +5991,8 @@
       8000,
       7975,
       7983,
-      8019,
       7519,
+      8019,
       7424,
       7335,
       7382,
