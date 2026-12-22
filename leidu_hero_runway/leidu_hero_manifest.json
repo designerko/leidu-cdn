@@ -2606,7 +2606,7 @@
           "product_no": 7946,
           "name": "바스켓 윈터 하프 티셔츠",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/7fd92a975aac4064fde62f547685429c.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/c99d897d7cf0c49b65dcce5f6415bcd9.jpg",
           "raw_price": 38000,
           "member_price": 33440,
           "member_group_dc": "T",
@@ -2722,7 +2722,7 @@
           "product_no": 7946,
           "name": "바스켓 윈터 하프 티셔츠",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/7fd92a975aac4064fde62f547685429c.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/c99d897d7cf0c49b65dcce5f6415bcd9.jpg",
           "raw_price": 38000,
           "member_price": 33440,
           "member_group_dc": "T",
@@ -6073,7 +6073,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-22T09:30:09+09:00",
+    "synced_at_kst": "2026-12-22T09:45:09+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
