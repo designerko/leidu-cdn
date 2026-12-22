@@ -5440,7 +5440,7 @@
           "product_no": 7778,
           "name": "언더슨 스티치 벨트",
           "role_label": "ACC",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261218/3cda293de62e362dfd43a8ae0632163a.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/64731f9637d472df07a245302dca6eab.jpg",
           "raw_price": 41000,
           "member_price": 36080,
           "member_group_dc": "T",
@@ -5461,7 +5461,7 @@
           "product_no": 7414,
           "name": "누즈 크리스 나시",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261218/441f6dd85bdab0d81b0c147a32df1c35.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/ceb4a6b52b9f3b1dc0b8835d7df8254e.jpg",
           "raw_price": 38000,
           "member_price": 33440,
           "member_group_dc": "T",
@@ -6073,7 +6073,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-22T14:15:09+09:00",
+    "synced_at_kst": "2026-12-22T14:30:09+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
