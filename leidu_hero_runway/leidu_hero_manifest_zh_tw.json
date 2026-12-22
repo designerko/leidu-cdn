@@ -2118,7 +2118,7 @@
           "product_no": 7423,
           "name": "BRUNCH Winter 輕量保暖鋪棉背心 (4色)",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/0fbb397c4db3f8d58605333f3c60c45a.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/9692aff647c5763781cfc1bb5398c8aa.jpg",
           "raw_price": 2445,
           "member_price": 2323,
           "member_group_dc": "T",
@@ -2308,7 +2308,7 @@
           "product_no": 7797,
           "name": "ATOFF Fuzzwork 外套 (2色)",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/42439a66542aea6d3c0499ded2bb623f.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/bb7d39e3a7fbe891dabff02f8f358a50.jpg",
           "raw_price": 3902,
           "member_price": 3707,
           "member_group_dc": "T",
@@ -5365,7 +5365,7 @@
           "product_no": 7975,
           "name": "ATOFF Tory 內刷毛保暖圓領T恤 (4色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/3555888f3ca4725d822f57d2dbbda83d.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/2b516d180a17ed692e87430f1efe33aa.jpg",
           "raw_price": 864,
           "member_price": 821,
           "member_group_dc": "T",
@@ -6027,11 +6027,11 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-22T15:15:09+09:00",
+    "synced_at_kst": "2026-12-22T15:30:11+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
-      7962,
       8025,
+      7962,
       8007,
       7912,
       7858,
@@ -6058,8 +6058,8 @@
       7288,
       7718,
       7715,
-      7862,
-      7325
+      7325,
+      7525
     ],
     "weekly_best30_product_nos": [
       8025,
