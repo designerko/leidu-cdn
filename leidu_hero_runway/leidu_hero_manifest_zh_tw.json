@@ -127,14 +127,14 @@
       "raw_price": 1852
     },
     {
-      "product_no": 7918,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 卡夫高領T恤 (3色)",
-      "price": "NT$1,087",
-      "url": "/product/detail.html?product_no=7918",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7918_M46_dark_runway.mp4?v=1795657380",
-      "raw_price": 1087
+      "product_no": 8019,
+      "model_id": "M68",
+      "brand": "SOAP & WATER",
+      "name": "SOAP & WATER 九分褲 (1色)",
+      "price": "NT$2,321",
+      "url": "/product/detail.html?product_no=8019",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8019_M68_dark_runway.mp4?v=1797215209436",
+      "raw_price": 2321
     },
     {
       "product_no": 7335,
@@ -157,14 +157,14 @@
       "raw_price": 1926
     },
     {
-      "product_no": 8019,
-      "model_id": "M68",
-      "brand": "SOAP & WATER",
-      "name": "SOAP & WATER 九分褲 (1色)",
-      "price": "NT$2,321",
-      "url": "/product/detail.html?product_no=8019",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8019_M68_dark_runway.mp4?v=1797215209436",
-      "raw_price": 2321
+      "product_no": 7918,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 卡夫高領T恤 (3色)",
+      "price": "NT$1,087",
+      "url": "/product/detail.html?product_no=7918",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7918_M46_dark_runway.mp4?v=1795657380",
+      "raw_price": 1087
     },
     {
       "product_no": 8005,
@@ -5819,7 +5819,7 @@
           "product_no": 8002,
           "name": "BASKET Clay 半身裙 (2色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261218/f337219a348d7a76249ff440692d13f3.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/fadc633bce3c6ca2ae4f50697ab47a22.jpg",
           "raw_price": 1531,
           "member_price": 1455,
           "member_group_dc": "T",
@@ -5972,7 +5972,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-22T16:30:09+09:00",
+    "synced_at_kst": "2026-12-22T16:45:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       8025,
@@ -5991,8 +5991,8 @@
       7988,
       7975,
       7519,
+      8019,
       7983,
-      7918,
       7424,
       7335,
       7382,
