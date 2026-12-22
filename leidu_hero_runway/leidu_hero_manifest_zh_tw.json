@@ -127,14 +127,14 @@
       "raw_price": 1852
     },
     {
-      "product_no": 8019,
-      "model_id": "M68",
-      "brand": "SOAP & WATER",
-      "name": "SOAP & WATER 九分褲 (1色)",
-      "price": "NT$2,321",
-      "url": "/product/detail.html?product_no=8019",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8019_M68_dark_runway.mp4?v=1797215209436",
-      "raw_price": 2321
+      "product_no": 7918,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 卡夫高領T恤 (3色)",
+      "price": "NT$1,087",
+      "url": "/product/detail.html?product_no=7918",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7918_M46_dark_runway.mp4?v=1795657380",
+      "raw_price": 1087
     },
     {
       "product_no": 7335,
@@ -157,14 +157,24 @@
       "raw_price": 1926
     },
     {
-      "product_no": 7918,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 卡夫高領T恤 (3色)",
-      "price": "NT$1,087",
-      "url": "/product/detail.html?product_no=7918",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7918_M46_dark_runway.mp4?v=1795657380",
-      "raw_price": 1087
+      "product_no": 8019,
+      "model_id": "M68",
+      "brand": "SOAP & WATER",
+      "name": "SOAP & WATER 九分褲 (1色)",
+      "price": "NT$2,321",
+      "url": "/product/detail.html?product_no=8019",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8019_M68_dark_runway.mp4?v=1797215209436",
+      "raw_price": 2321
+    },
+    {
+      "product_no": 7891,
+      "model_id": "M72",
+      "brand": "UNDERSON",
+      "name": "UNDERSON 26 披肩圍巾 (3色)",
+      "price": "NT$988",
+      "url": "/product/detail.html?product_no=7891",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7891_M72_dark_runway.mp4",
+      "raw_price": 988
     },
     {
       "product_no": 8005,
@@ -184,16 +194,6 @@
       "price": "NT$988",
       "url": "/product/detail.html?product_no=7974",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7974_M27_dark_runway.mp4?v=1795657380",
-      "raw_price": 988
-    },
-    {
-      "product_no": 7891,
-      "model_id": "M72",
-      "brand": "UNDERSON",
-      "name": "UNDERSON 26 披肩圍巾 (3色)",
-      "price": "NT$988",
-      "url": "/product/detail.html?product_no=7891",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7891_M72_dark_runway.mp4",
       "raw_price": 988
     },
     {
@@ -217,16 +217,6 @@
       "raw_price": 1655
     },
     {
-      "product_no": 7930,
-      "model_id": "M72",
-      "brand": "UNDERSON",
-      "name": "UNDERSON 烏爾斯撞色插肩上衣 (3色)",
-      "price": "NT$1,136",
-      "url": "/product/detail.html?product_no=7930",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7930_M72_dark_runway.mp4?v=1796176044",
-      "raw_price": 1136
-    },
-    {
       "product_no": 7882,
       "model_id": "M46",
       "brand": "BRUNCH",
@@ -245,6 +235,16 @@
       "url": "/product/detail.html?product_no=7706",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7706_M31_dark_runway.mp4",
       "raw_price": 938
+    },
+    {
+      "product_no": 7982,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 刷毛半身裙 (3色)",
+      "price": "NT$1,136",
+      "url": "/product/detail.html?product_no=7982",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7982_M46_dark_runway.mp4?v=1796078849",
+      "raw_price": 1136
     }
   ],
   "banners": [
@@ -3321,7 +3321,7 @@
           "product_no": 7941,
           "name": "BASKET All-Day 輕奢柔軟環保皮草外套 (2色)",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/2e0b50f4b01155bfa54303af33cf8c0a.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/3d34313f2c7bf030bf150fa0b023783c.jpg",
           "raw_price": 6667,
           "member_price": 6334,
           "member_group_dc": "T",
@@ -4737,7 +4737,7 @@
           "product_no": 7941,
           "name": "BASKET All-Day 輕奢柔軟環保皮草外套 (2色)",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/2e0b50f4b01155bfa54303af33cf8c0a.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/3d34313f2c7bf030bf150fa0b023783c.jpg",
           "raw_price": 6667,
           "member_price": 6334,
           "member_group_dc": "T",
@@ -4780,7 +4780,7 @@
           "product_no": 7941,
           "name": "BASKET All-Day 輕奢柔軟環保皮草外套 (2色)",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/2e0b50f4b01155bfa54303af33cf8c0a.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/3d34313f2c7bf030bf150fa0b023783c.jpg",
           "raw_price": 6667,
           "member_price": 6334,
           "member_group_dc": "T",
@@ -4887,7 +4887,7 @@
           "product_no": 7941,
           "name": "BASKET All-Day 輕奢柔軟環保皮草外套 (2色)",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/2e0b50f4b01155bfa54303af33cf8c0a.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/3d34313f2c7bf030bf150fa0b023783c.jpg",
           "raw_price": 6667,
           "member_price": 6334,
           "member_group_dc": "T",
@@ -5819,7 +5819,7 @@
           "product_no": 8002,
           "name": "BASKET Clay 半身裙 (2色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/fadc633bce3c6ca2ae4f50697ab47a22.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/c2fdaa2a8234cceddbba7e43cc6e5fce.jpg",
           "raw_price": 1531,
           "member_price": 1455,
           "member_group_dc": "T",
@@ -5940,7 +5940,7 @@
           "product_no": 8019,
           "name": "SOAP & WATER 九分褲 (1色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/7fb79b2776854624a3ed814eb27910c4.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/a171bafe72762e4fd3bd3200cc5c3c9f.jpg",
           "raw_price": 2321,
           "member_price": 2205,
           "member_group_dc": "T",
@@ -5972,7 +5972,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-22T16:45:09+09:00",
+    "synced_at_kst": "2026-12-22T17:00:10+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       8025,
@@ -5987,12 +5987,12 @@
       7973,
       8002,
       8021,
-      8000,
       7988,
+      8000,
       7975,
       7519,
-      8019,
       7983,
+      7918,
       7424,
       7335,
       7382,
