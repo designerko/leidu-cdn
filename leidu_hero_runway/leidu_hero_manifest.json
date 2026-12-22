@@ -2327,7 +2327,7 @@
           "product_no": 7706,
           "name": "바스켓 버닝폴라 티셔츠",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/af71c27e40891037eb7764dc44528120.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/dc8fd857081955f5755405c11c105a65.jpg",
           "raw_price": 38000,
           "member_price": 33440,
           "member_group_dc": "T",
@@ -3877,7 +3877,7 @@
           "product_no": 7950,
           "name": "솝앤워터 몹 티셔츠",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/0afade24f719948d57b231fa8f7903c1.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/bca6f15bd978d50e2996e489ea91189b.jpg",
           "raw_price": 62000,
           "member_price": 54560,
           "member_group_dc": "T",
@@ -6018,7 +6018,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-22T23:00:09+09:00",
+    "synced_at_kst": "2026-12-22T23:45:08+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
