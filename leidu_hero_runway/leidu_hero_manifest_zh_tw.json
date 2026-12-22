@@ -57,16 +57,6 @@
       "raw_price": 1333
     },
     {
-      "product_no": 7852,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH Low 燈芯絨褲 (3色)",
-      "price": "NT$1,803",
-      "url": "/product/detail.html?product_no=7852",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7852_M46_dark_runway.mp4?v=1795783261",
-      "raw_price": 1803
-    },
-    {
       "product_no": 7969,
       "model_id": "M25",
       "brand": "LAKE",
@@ -75,6 +65,16 @@
       "url": "/product/detail.html?product_no=7969",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7969_M25_dark_runway.mp4?v=1795661484",
       "raw_price": 1284
+    },
+    {
+      "product_no": 7852,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH Low 燈芯絨褲 (3色)",
+      "price": "NT$1,803",
+      "url": "/product/detail.html?product_no=7852",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7852_M46_dark_runway.mp4?v=1795783261",
+      "raw_price": 1803
     },
     {
       "product_no": 7972,
@@ -187,16 +187,6 @@
       "raw_price": 938
     },
     {
-      "product_no": 7974,
-      "model_id": "M27",
-      "brand": "ATOFF",
-      "name": "ATOFF 復古絲絨百搭窄版領巾 (單色)",
-      "price": "NT$988",
-      "url": "/product/detail.html?product_no=7974",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7974_M27_dark_runway.mp4?v=1795657380",
-      "raw_price": 988
-    },
-    {
       "product_no": 7936,
       "model_id": "M25",
       "brand": "LAKE",
@@ -205,6 +195,16 @@
       "url": "/product/detail.html?product_no=7936",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7936_M25_dark_runway.mp4?v=1796165231",
       "raw_price": 1655
+    },
+    {
+      "product_no": 7974,
+      "model_id": "M27",
+      "brand": "ATOFF",
+      "name": "ATOFF 復古絲絨百搭窄版領巾 (單色)",
+      "price": "NT$988",
+      "url": "/product/detail.html?product_no=7974",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7974_M27_dark_runway.mp4?v=1795657380",
+      "raw_price": 988
     },
     {
       "product_no": 7882,
@@ -237,13 +237,13 @@
       "raw_price": 988
     },
     {
-      "product_no": 7930,
-      "model_id": "M72",
-      "brand": "UNDERSON",
-      "name": "UNDERSON 烏爾斯撞色插肩上衣 (3色)",
+      "product_no": 7982,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 刷毛半身裙 (3色)",
       "price": "NT$1,136",
-      "url": "/product/detail.html?product_no=7930",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7930_M72_dark_runway.mp4?v=1796176044",
+      "url": "/product/detail.html?product_no=7982",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7982_M46_dark_runway.mp4?v=1796078849",
       "raw_price": 1136
     }
   ],
@@ -3335,7 +3335,7 @@
           "product_no": 7383,
           "name": "BASKET Deep V領慵懶針織毛衣 (4色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/c2f9ba0aa3b228205eb075bcad42d07e.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/4b250b0703ca0aa69cdc7c00fa9b5dfc.jpg",
           "raw_price": 1926,
           "member_price": 1830,
           "member_group_dc": "T",
@@ -3733,7 +3733,7 @@
           "product_no": 7383,
           "name": "BASKET Deep V領慵懶針織毛衣 (4色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/c2f9ba0aa3b228205eb075bcad42d07e.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/4b250b0703ca0aa69cdc7c00fa9b5dfc.jpg",
           "raw_price": 1926,
           "member_price": 1830,
           "member_group_dc": "T",
@@ -3797,7 +3797,7 @@
           "product_no": 7383,
           "name": "BASKET Deep V領慵懶針織毛衣 (4色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/c2f9ba0aa3b228205eb075bcad42d07e.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/4b250b0703ca0aa69cdc7c00fa9b5dfc.jpg",
           "raw_price": 1926,
           "member_price": 1830,
           "member_group_dc": "T",
@@ -4644,7 +4644,7 @@
           "product_no": 7936,
           "name": "LAKE Saint 親膚柔暖質感針織毛衣 (6色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/987eb05ca6cdf7ec89678baa39aa310b.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/b09a89ca52c700ce9d1366a1ab039b85.jpg",
           "raw_price": 1655,
           "member_price": 1573,
           "member_group_dc": "T",
@@ -5832,7 +5832,7 @@
           "product_no": 8004,
           "name": "BASKET 水貂毛圍巾 (2色)",
           "role_label": "ACC",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261216/284ade6d3d399d6087af91922cac6645.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/e1b21f5197b91d745ea27c668fd9d18f.jpg",
           "raw_price": 1457,
           "member_price": 1385,
           "member_group_dc": "T",
@@ -5853,7 +5853,7 @@
           "product_no": 8004,
           "name": "BASKET 水貂毛圍巾 (2色)",
           "role_label": "ACC",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261216/284ade6d3d399d6087af91922cac6645.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/e1b21f5197b91d745ea27c668fd9d18f.jpg",
           "raw_price": 1457,
           "member_price": 1385,
           "member_group_dc": "T",
@@ -6027,7 +6027,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-22T10:00:09+09:00",
+    "synced_at_kst": "2026-12-22T10:15:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -6036,8 +6036,8 @@
       8007,
       7858,
       7823,
-      7852,
       7969,
+      7852,
       7973,
       7972,
       7988,
@@ -6050,7 +6050,6 @@
       7946,
       7424,
       7335,
-      7383,
       7382,
       7324,
       7379,
@@ -6059,7 +6058,8 @@
       7288,
       7718,
       7715,
-      7862
+      7862,
+      7325
     ],
     "weekly_best30_product_nos": [
       8025,
