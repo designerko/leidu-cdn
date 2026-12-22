@@ -187,6 +187,16 @@
       "raw_price": 988
     },
     {
+      "product_no": 7891,
+      "model_id": "M72",
+      "brand": "UNDERSON",
+      "name": "UNDERSON 26 披肩圍巾 (3色)",
+      "price": "NT$988",
+      "url": "/product/detail.html?product_no=7891",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7891_M72_dark_runway.mp4",
+      "raw_price": 988
+    },
+    {
       "product_no": 7849,
       "model_id": "M46",
       "brand": "BRUNCH",
@@ -205,16 +215,6 @@
       "url": "/product/detail.html?product_no=7936",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7936_M25_dark_runway.mp4?v=1796165231",
       "raw_price": 1655
-    },
-    {
-      "product_no": 7891,
-      "model_id": "M72",
-      "brand": "UNDERSON",
-      "name": "UNDERSON 26 披肩圍巾 (3色)",
-      "price": "NT$988",
-      "url": "/product/detail.html?product_no=7891",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7891_M72_dark_runway.mp4",
-      "raw_price": 988
     },
     {
       "product_no": 7930,
@@ -1938,7 +1938,7 @@
           "product_no": 7180,
           "name": "SOAP & WATER 瑪斯T恤 (1色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/9275eedee9f571b8fd88cf6af811a9e4.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/b9a26127a45a04c62432e9d792e8344f.jpg",
           "raw_price": 938,
           "member_price": 892,
           "member_group_dc": "T",
@@ -2097,7 +2097,7 @@
           "product_no": 7180,
           "name": "SOAP & WATER 瑪斯T恤 (1色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/9275eedee9f571b8fd88cf6af811a9e4.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/b9a26127a45a04c62432e9d792e8344f.jpg",
           "raw_price": 938,
           "member_price": 892,
           "member_group_dc": "T",
@@ -6027,7 +6027,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-22T14:30:09+09:00",
+    "synced_at_kst": "2026-12-22T14:45:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
