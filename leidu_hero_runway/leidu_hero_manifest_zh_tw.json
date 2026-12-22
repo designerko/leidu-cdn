@@ -117,16 +117,6 @@
       "raw_price": 864
     },
     {
-      "product_no": 7519,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 親膚內刷毛立體抽繩束口棉褲 (3色)",
-      "price": "NT$1,852",
-      "url": "/product/detail.html?product_no=7519",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7519_M46_dark_runway.mp4",
-      "raw_price": 1852
-    },
-    {
       "product_no": 7918,
       "model_id": "M46",
       "brand": "BRUNCH",
@@ -135,6 +125,16 @@
       "url": "/product/detail.html?product_no=7918",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7918_M46_dark_runway.mp4?v=1795657380",
       "raw_price": 1087
+    },
+    {
+      "product_no": 8019,
+      "model_id": "M68",
+      "brand": "SOAP & WATER",
+      "name": "SOAP & WATER 九分褲 (1色)",
+      "price": "NT$2,321",
+      "url": "/product/detail.html?product_no=8019",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8019_M68_dark_runway.mp4?v=1797215209436",
+      "raw_price": 2321
     },
     {
       "product_no": 7335,
@@ -157,14 +157,14 @@
       "raw_price": 1926
     },
     {
-      "product_no": 8019,
-      "model_id": "M68",
-      "brand": "SOAP & WATER",
-      "name": "SOAP & WATER 九分褲 (1色)",
-      "price": "NT$2,321",
-      "url": "/product/detail.html?product_no=8019",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8019_M68_dark_runway.mp4?v=1797215209436",
-      "raw_price": 2321
+      "product_no": 7519,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 親膚內刷毛立體抽繩束口棉褲 (3色)",
+      "price": "NT$1,852",
+      "url": "/product/detail.html?product_no=7519",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7519_M46_dark_runway.mp4",
+      "raw_price": 1852
     },
     {
       "product_no": 7891,
@@ -5972,7 +5972,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-22T17:15:08+09:00",
+    "synced_at_kst": "2026-12-22T18:30:08+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       8025,
@@ -5990,9 +5990,9 @@
       7988,
       8000,
       7975,
-      7519,
       7983,
       7918,
+      8019,
       7424,
       7335,
       7382,
