@@ -177,6 +177,16 @@
       "raw_price": 988
     },
     {
+      "product_no": 7974,
+      "model_id": "M27",
+      "brand": "ATOFF",
+      "name": "ATOFF 復古絲絨百搭窄版領巾 (單色)",
+      "price": "NT$988",
+      "url": "/product/detail.html?product_no=7974",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7974_M27_dark_runway.mp4?v=1795657380",
+      "raw_price": 988
+    },
+    {
       "product_no": 7706,
       "model_id": "M31",
       "brand": "BASKET",
@@ -195,16 +205,6 @@
       "url": "/product/detail.html?product_no=7936",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7936_M25_dark_runway.mp4?v=1796165231",
       "raw_price": 1655
-    },
-    {
-      "product_no": 7974,
-      "model_id": "M27",
-      "brand": "ATOFF",
-      "name": "ATOFF 復古絲絨百搭窄版領巾 (單色)",
-      "price": "NT$988",
-      "url": "/product/detail.html?product_no=7974",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7974_M27_dark_runway.mp4?v=1795657380",
-      "raw_price": 988
     },
     {
       "product_no": 7882,
@@ -5747,7 +5747,7 @@
           "product_no": 8000,
           "name": "ATOFF Ever 連帽T恤 (2色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/2d5f63da3ea0378cd6e087456b416b68.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/9db876aa9878fcab4a744e1b07a6c675.jpg",
           "raw_price": 1383,
           "member_price": 1314,
           "member_group_dc": "T",
@@ -6027,7 +6027,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-22T10:30:09+09:00",
+    "synced_at_kst": "2026-12-22T10:45:08+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
