@@ -5175,7 +5175,7 @@
           "product_no": 8002,
           "name": "바스켓 클레이 스커트",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261218/f337219a348d7a76249ff440692d13f3.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/fadc633bce3c6ca2ae4f50697ab47a22.jpg",
           "raw_price": 62000,
           "member_price": 54560,
           "member_group_dc": "T",
@@ -6018,7 +6018,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-22T16:30:09+09:00",
+    "synced_at_kst": "2026-12-22T16:45:09+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
