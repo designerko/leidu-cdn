@@ -1153,8 +1153,7 @@
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7726_M57_dark_runway.mp4?v=1796184214",
       "raw_price": 56000,
       "coordi_partner_nos": [
-        7740,
-        7729
+        7740
       ]
     },
     {
@@ -4835,17 +4834,6 @@
       "model_id": "M57",
       "coordi_partners": [
         {
-          "product_no": 7729,
-          "name": "런던플랏 코듀로이버크팬츠",
-          "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/dddf158c7a63bc56cefc65b6f7cb3bde.jpg",
-          "raw_price": 99000,
-          "member_price": 87120,
-          "member_group_dc": "T",
-          "discount_rate": 12,
-          "url": "/product/detail.html?product_no=7729"
-        },
-        {
           "product_no": 7740,
           "name": "런던플랏 울 머플러",
           "role_label": "ACC",
@@ -4876,49 +4864,6 @@
           "member_group_dc": "T",
           "discount_rate": 12,
           "url": "/product/detail.html?product_no=7726"
-        },
-        {
-          "product_no": 7729,
-          "name": "런던플랏 코듀로이버크팬츠",
-          "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/dddf158c7a63bc56cefc65b6f7cb3bde.jpg",
-          "raw_price": 99000,
-          "member_price": 87120,
-          "member_group_dc": "T",
-          "discount_rate": 12,
-          "url": "/product/detail.html?product_no=7729"
-        }
-      ]
-    },
-    "7729": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7726_M57_dark_runway.mp4?v=1796184214",
-      "primary_product_no": 7726,
-      "primary_name": "런던플랏 브이넥 싱글 티셔츠",
-      "is_with_item_shared": true,
-      "brand": "LONDONFLAT",
-      "model_id": "M57",
-      "coordi_partners": [
-        {
-          "product_no": 7726,
-          "name": "런던플랏 브이넥 싱글 티셔츠",
-          "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261218/2266cfc40128b5f436e448447e5729b2.jpg",
-          "raw_price": 56000,
-          "member_price": 49280,
-          "member_group_dc": "T",
-          "discount_rate": 12,
-          "url": "/product/detail.html?product_no=7726"
-        },
-        {
-          "product_no": 7740,
-          "name": "런던플랏 울 머플러",
-          "role_label": "ACC",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/d6b4c09c9cf3c2b9d2a0aeebc51b9c53.jpg",
-          "raw_price": 64000,
-          "member_price": 56320,
-          "member_group_dc": "T",
-          "discount_rate": 12,
-          "url": "/product/detail.html?product_no=7740"
         }
       ]
     },
@@ -6073,7 +6018,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-22T16:15:09+09:00",
+    "synced_at_kst": "2026-12-22T16:30:09+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
@@ -6143,7 +6088,7 @@
     "guard_padded_count": 0,
     "main_items_count": 26,
     "archive_items_count": 106,
-    "pdp_videos_total_count": 187,
+    "pdp_videos_total_count": 186,
     "pdp_primary_nos": [
       7036,
       7335,
@@ -6271,7 +6216,6 @@
       7695,
       7699,
       7704,
-      7729,
       7740,
       7756,
       7771,
