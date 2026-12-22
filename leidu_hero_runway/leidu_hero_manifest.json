@@ -3278,7 +3278,7 @@
           "product_no": 7423,
           "name": "브런치 윈터 패딩 베스트",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/0fbb397c4db3f8d58605333f3c60c45a.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/9692aff647c5763781cfc1bb5398c8aa.jpg",
           "raw_price": 99000,
           "member_price": 87120,
           "member_group_dc": "T",
@@ -3680,7 +3680,7 @@
           "product_no": 7975,
           "name": "어토프 토리 기모 티셔츠",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/3555888f3ca4725d822f57d2dbbda83d.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/2b516d180a17ed692e87430f1efe33aa.jpg",
           "raw_price": 35000,
           "member_price": 30800,
           "member_group_dc": "T",
@@ -5734,7 +5734,7 @@
           "product_no": 7797,
           "name": "어토프 퍼즈워크 자켓",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/42439a66542aea6d3c0499ded2bb623f.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/bb7d39e3a7fbe891dabff02f8f358a50.jpg",
           "raw_price": 158000,
           "member_price": 139040,
           "member_group_dc": "T",
@@ -6073,7 +6073,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-22T15:15:09+09:00",
+    "synced_at_kst": "2026-12-22T15:30:11+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
