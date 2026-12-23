@@ -207,14 +207,14 @@
       "raw_price": 1655
     },
     {
-      "product_no": 7930,
-      "model_id": "M72",
-      "brand": "UNDERSON",
-      "name": "UNDERSON 烏爾斯撞色插肩上衣 (3色)",
-      "price": "NT$1,136",
-      "url": "/product/detail.html?product_no=7930",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7930_M72_dark_runway.mp4?v=1796176044",
-      "raw_price": 1136
+      "product_no": 7954,
+      "model_id": "M68",
+      "brand": "SOAP & WATER",
+      "name": "SOAP & WATER 柯莉褲 (3色)",
+      "price": "NT$1,580",
+      "url": "/product/detail.html?product_no=7954",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7954_M68_dark_runway.mp4?v=1797215209436",
+      "raw_price": 1580
     },
     {
       "product_no": 7717,
@@ -227,6 +227,16 @@
       "raw_price": 2173
     },
     {
+      "product_no": 7930,
+      "model_id": "M72",
+      "brand": "UNDERSON",
+      "name": "UNDERSON 烏爾斯撞色插肩上衣 (3色)",
+      "price": "NT$1,136",
+      "url": "/product/detail.html?product_no=7930",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7930_M72_dark_runway.mp4?v=1796176044",
+      "raw_price": 1136
+    },
+    {
       "product_no": 7849,
       "model_id": "M46",
       "brand": "BRUNCH",
@@ -235,16 +245,6 @@
       "url": "/product/detail.html?product_no=7849",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7849_M46_dark_runway.mp4?v=1796532000136",
       "raw_price": 1087
-    },
-    {
-      "product_no": 7982,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 刷毛半身裙 (3色)",
-      "price": "NT$1,136",
-      "url": "/product/detail.html?product_no=7982",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7982_M46_dark_runway.mp4?v=1796078849",
-      "raw_price": 1136
     }
   ],
   "banners": [
@@ -2011,7 +2011,7 @@
           "product_no": 7519,
           "name": "BRUNCH 親膚內刷毛立體抽繩束口棉褲 (3色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/49f531c563cb65cbe60e8f4f6963066f.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/fe903e477a41cd87a6fce3cce266d650.jpg",
           "raw_price": 1852,
           "member_price": 1760,
           "member_group_dc": "T",
@@ -5310,7 +5310,7 @@
           "product_no": 7975,
           "name": "ATOFF Tory 內刷毛保暖圓領T恤 (4色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/24bbda314cda913b28eb5837f003dc90.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/5bdf953081447341ae2a931c2978be74.jpg",
           "raw_price": 864,
           "member_price": 821,
           "member_group_dc": "T",
@@ -5331,7 +5331,7 @@
           "product_no": 7974,
           "name": "ATOFF 復古絲絨百搭窄版領巾 (單色)",
           "role_label": "ACC",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/4863d7e52acafdcecbdd233bd97439be.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/8dcd8724efc33e2ced19ba743de7262d.jpg",
           "raw_price": 988,
           "member_price": 939,
           "member_group_dc": "T",
@@ -5972,7 +5972,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-23T10:00:10+09:00",
+    "synced_at_kst": "2026-12-23T10:15:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       8025,
