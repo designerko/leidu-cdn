@@ -117,16 +117,6 @@
       "raw_price": 864
     },
     {
-      "product_no": 7519,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 親膚內刷毛立體抽繩束口棉褲 (3色)",
-      "price": "NT$1,852",
-      "url": "/product/detail.html?product_no=7519",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7519_M46_dark_runway.mp4",
-      "raw_price": 1852
-    },
-    {
       "product_no": 8019,
       "model_id": "M68",
       "brand": "SOAP & WATER",
@@ -135,6 +125,16 @@
       "url": "/product/detail.html?product_no=8019",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8019_M68_dark_runway.mp4?v=1797215209436",
       "raw_price": 2321
+    },
+    {
+      "product_no": 7519,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 親膚內刷毛立體抽繩束口棉褲 (3色)",
+      "price": "NT$1,852",
+      "url": "/product/detail.html?product_no=7519",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7519_M46_dark_runway.mp4",
+      "raw_price": 1852
     },
     {
       "product_no": 7335,
@@ -4960,7 +4960,7 @@
           "product_no": 7983,
           "name": "BRUNCH Nova V領針織上衣 (5色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/f8a70af729a260b5432857134816faf5.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/7d74241453ec07e7abb721145cb00739.jpg",
           "raw_price": 2272,
           "member_price": 2159,
           "member_group_dc": "T",
@@ -5456,7 +5456,7 @@
           "product_no": 7983,
           "name": "BRUNCH Nova V領針織上衣 (5色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/f8a70af729a260b5432857134816faf5.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/7d74241453ec07e7abb721145cb00739.jpg",
           "raw_price": 2272,
           "member_price": 2159,
           "member_group_dc": "T",
@@ -5972,7 +5972,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-23T09:15:09+09:00",
+    "synced_at_kst": "2026-12-23T09:45:10+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       8025,
@@ -5990,9 +5990,9 @@
       7988,
       8000,
       7975,
-      7519,
       7983,
       8019,
+      7519,
       7424,
       7335,
       7382,
