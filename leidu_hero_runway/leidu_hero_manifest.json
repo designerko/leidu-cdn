@@ -3298,7 +3298,7 @@
           "product_no": 7519,
           "name": "브런치 코니 조거 팬츠",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/49f531c563cb65cbe60e8f4f6963066f.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/fe903e477a41cd87a6fce3cce266d650.jpg",
           "raw_price": 75000,
           "member_price": 66000,
           "member_group_dc": "T",
@@ -3679,7 +3679,7 @@
           "product_no": 7975,
           "name": "어토프 토리 기모 티셔츠",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/24bbda314cda913b28eb5837f003dc90.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/5bdf953081447341ae2a931c2978be74.jpg",
           "raw_price": 35000,
           "member_price": 30800,
           "member_group_dc": "T",
@@ -3700,7 +3700,7 @@
           "product_no": 7974,
           "name": "어토프 벨벳 스카프",
           "role_label": "ACC",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/4863d7e52acafdcecbdd233bd97439be.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/8dcd8724efc33e2ced19ba743de7262d.jpg",
           "raw_price": 40000,
           "member_price": 35200,
           "member_group_dc": "T",
@@ -6018,7 +6018,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-23T10:00:10+09:00",
+    "synced_at_kst": "2026-12-23T10:15:09+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
