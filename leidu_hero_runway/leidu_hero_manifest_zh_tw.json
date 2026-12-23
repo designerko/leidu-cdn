@@ -117,16 +117,6 @@
       "raw_price": 864
     },
     {
-      "product_no": 8019,
-      "model_id": "M68",
-      "brand": "SOAP & WATER",
-      "name": "SOAP & WATER 九分褲 (1色)",
-      "price": "NT$2,321",
-      "url": "/product/detail.html?product_no=8019",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8019_M68_dark_runway.mp4?v=1797215209436",
-      "raw_price": 2321
-    },
-    {
       "product_no": 7519,
       "model_id": "M46",
       "brand": "BRUNCH",
@@ -135,6 +125,16 @@
       "url": "/product/detail.html?product_no=7519",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7519_M46_dark_runway.mp4",
       "raw_price": 1852
+    },
+    {
+      "product_no": 8019,
+      "model_id": "M68",
+      "brand": "SOAP & WATER",
+      "name": "SOAP & WATER 九分褲 (1色)",
+      "price": "NT$2,321",
+      "url": "/product/detail.html?product_no=8019",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8019_M68_dark_runway.mp4?v=1797215209436",
+      "raw_price": 2321
     },
     {
       "product_no": 7335,
@@ -1905,7 +1905,7 @@
           "product_no": 7831,
           "name": "BASKET 莫克絲絨褲 (2色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/86d9da5b3bab6b8270607a4861c2a3b4.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/9d6add9e99c37eadecadf82f3ba631ab.jpg",
           "raw_price": 1778,
           "member_price": 1690,
           "member_group_dc": "T",
@@ -3689,7 +3689,7 @@
           "product_no": 7831,
           "name": "BASKET 莫克絲絨褲 (2色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/86d9da5b3bab6b8270607a4861c2a3b4.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/9d6add9e99c37eadecadf82f3ba631ab.jpg",
           "raw_price": 1778,
           "member_price": 1690,
           "member_group_dc": "T",
@@ -3753,7 +3753,7 @@
           "product_no": 7831,
           "name": "BASKET 莫克絲絨褲 (2色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/86d9da5b3bab6b8270607a4861c2a3b4.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/9d6add9e99c37eadecadf82f3ba631ab.jpg",
           "raw_price": 1778,
           "member_price": 1690,
           "member_group_dc": "T",
@@ -5331,7 +5331,7 @@
           "product_no": 7974,
           "name": "ATOFF 復古絲絨百搭窄版領巾 (單色)",
           "role_label": "ACC",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/ee5c366844971c599b4fac4c32e7b657.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/4863d7e52acafdcecbdd233bd97439be.jpg",
           "raw_price": 988,
           "member_price": 939,
           "member_group_dc": "T",
@@ -5972,7 +5972,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-23T08:45:08+09:00",
+    "synced_at_kst": "2026-12-23T09:15:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       8025,
@@ -5990,9 +5990,9 @@
       7988,
       8000,
       7975,
+      7519,
       7983,
       8019,
-      7519,
       7424,
       7335,
       7382,
