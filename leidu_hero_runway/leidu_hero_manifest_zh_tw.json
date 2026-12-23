@@ -117,16 +117,6 @@
       "raw_price": 2321
     },
     {
-      "product_no": 8000,
-      "model_id": "M27",
-      "brand": "ATOFF",
-      "name": "ATOFF Ever 連帽T恤 (2色)",
-      "price": "NT$1,383",
-      "url": "/product/detail.html?product_no=8000",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8000_M27_dark_runway.mp4?v=1796251764",
-      "raw_price": 1383
-    },
-    {
       "product_no": 8005,
       "model_id": "M31",
       "brand": "BASKET",
@@ -135,6 +125,16 @@
       "url": "/product/detail.html?product_no=8005",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8005_M31_dark_runway.mp4?v=1796165231",
       "raw_price": 988
+    },
+    {
+      "product_no": 7918,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 卡夫高領T恤 (3色)",
+      "price": "NT$1,087",
+      "url": "/product/detail.html?product_no=7918",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7918_M46_dark_runway.mp4?v=1795657380",
+      "raw_price": 1087
     },
     {
       "product_no": 7335,
@@ -157,26 +157,6 @@
       "raw_price": 1926
     },
     {
-      "product_no": 7918,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 卡夫高領T恤 (3色)",
-      "price": "NT$1,087",
-      "url": "/product/detail.html?product_no=7918",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7918_M46_dark_runway.mp4?v=1795657380",
-      "raw_price": 1087
-    },
-    {
-      "product_no": 7974,
-      "model_id": "M27",
-      "brand": "ATOFF",
-      "name": "ATOFF 復古絲絨百搭窄版領巾 (單色)",
-      "price": "NT$988",
-      "url": "/product/detail.html?product_no=7974",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7974_M27_dark_runway.mp4?v=1795657380",
-      "raw_price": 988
-    },
-    {
       "product_no": 7891,
       "model_id": "M72",
       "brand": "UNDERSON",
@@ -187,6 +167,16 @@
       "raw_price": 988
     },
     {
+      "product_no": 8000,
+      "model_id": "M27",
+      "brand": "ATOFF",
+      "name": "ATOFF Ever 連帽T恤 (2色)",
+      "price": "NT$1,383",
+      "url": "/product/detail.html?product_no=8000",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8000_M27_dark_runway.mp4?v=1796251764",
+      "raw_price": 1383
+    },
+    {
       "product_no": 7519,
       "model_id": "M46",
       "brand": "BRUNCH",
@@ -195,6 +185,16 @@
       "url": "/product/detail.html?product_no=7519",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7519_M46_dark_runway.mp4",
       "raw_price": 1852
+    },
+    {
+      "product_no": 7974,
+      "model_id": "M27",
+      "brand": "ATOFF",
+      "name": "ATOFF 復古絲絨百搭窄版領巾 (單色)",
+      "price": "NT$988",
+      "url": "/product/detail.html?product_no=7974",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7974_M27_dark_runway.mp4?v=1795657380",
+      "raw_price": 988
     },
     {
       "product_no": 7954,
@@ -2234,7 +2234,7 @@
           "product_no": 7950,
           "name": "SOAP & WATER Mob T恤 (1色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/221f3d3a52bcdbc46d5365531583939e.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/44d9100940d33718695e16189f8bbf08.jpg",
           "raw_price": 1531,
           "member_price": 1455,
           "member_group_dc": "T",
@@ -5972,7 +5972,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-23T16:45:09+09:00",
+    "synced_at_kst": "2026-12-23T17:00:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -5991,8 +5991,8 @@
       7975,
       8019,
       7983,
-      8000,
       8005,
+      7918,
       7424,
       7335,
       7382,
