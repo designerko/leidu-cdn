@@ -7,6 +7,16 @@
   "dissolve_duration_ms": 1350,
   "items": [
     {
+      "product_no": 8025,
+      "model_id": "M68",
+      "brand": "SOAP & WATER",
+      "name": "SOAP & WATER 芒果長褲 (2色)",
+      "price": "NT$1,580",
+      "url": "/product/detail.html?product_no=8025",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8025_M68_dark_runway.mp4?v=1798015553458",
+      "raw_price": 1580
+    },
+    {
       "product_no": 7962,
       "model_id": "M72",
       "brand": "UNDERSON",
@@ -23,7 +33,7 @@
       "name": "BASKET Pepper 高領T恤 (2色)",
       "price": "NT$790",
       "url": "/product/detail.html?product_no=8007",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8007_M31_dark_runway.mp4?v=1796165231",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8007_M31_dark_runway.mp4?v=1798015553458",
       "raw_price": 790
     },
     {
@@ -53,7 +63,7 @@
       "name": "BRUNCH 個性條紋T恤 (3色)",
       "price": "NT$1,333",
       "url": "/product/detail.html?product_no=7858",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7858_M46_dark_runway.mp4?v=1796078849",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7858_M46_dark_runway.mp4?v=1798015553458",
       "raw_price": 1333
     },
     {
@@ -87,6 +97,16 @@
       "raw_price": 988
     },
     {
+      "product_no": 8021,
+      "model_id": "M68",
+      "brand": "SOAP & WATER",
+      "name": "SOAP & WATER 梅洛T恤 (3色)",
+      "price": "NT$1,383",
+      "url": "/product/detail.html?product_no=8021",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8021_M68_dark_runway.mp4?v=1798015553458",
+      "raw_price": 1383
+    },
+    {
       "product_no": 8002,
       "model_id": "M31",
       "brand": "BASKET",
@@ -95,6 +115,16 @@
       "url": "/product/detail.html?product_no=8002",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8002_M31_dark_runway.mp4?v=1796251764",
       "raw_price": 1531
+    },
+    {
+      "product_no": 7988,
+      "model_id": "M25",
+      "brand": "LAKE",
+      "name": "LAKE Luna T恤 (6色)",
+      "price": "NT$1,012",
+      "url": "/product/detail.html?product_no=7988",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7988_M25_dark_runway.mp4?v=1798015553458",
+      "raw_price": 1012
     },
     {
       "product_no": 7975,
@@ -113,7 +143,7 @@
       "name": "SOAP & WATER 九分褲 (1色)",
       "price": "NT$2,321",
       "url": "/product/detail.html?product_no=8019",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8019_M68_dark_runway.mp4?v=1797215209436",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8019_M68_dark_runway.mp4?v=1798015553458",
       "raw_price": 2321
     },
     {
@@ -155,6 +185,16 @@
       "url": "/product/detail.html?product_no=7715",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7715_M25_dark_runway_v2.mp4",
       "raw_price": 1926
+    },
+    {
+      "product_no": 7737,
+      "model_id": "M68",
+      "brand": "SOAP & WATER",
+      "name": "SOAP & WATER (1色)",
+      "price": "NT$938",
+      "url": "/product/detail.html?product_no=7737",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7737_M68_dark_runway.mp4?v=1798015553458",
+      "raw_price": 938
     },
     {
       "product_no": 7891,
@@ -205,46 +245,6 @@
       "url": "/product/detail.html?product_no=7954",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7954_M68_dark_runway.mp4?v=1797215209436",
       "raw_price": 1580
-    },
-    {
-      "product_no": 7930,
-      "model_id": "M72",
-      "brand": "UNDERSON",
-      "name": "UNDERSON 烏爾斯撞色插肩上衣 (3色)",
-      "price": "NT$1,136",
-      "url": "/product/detail.html?product_no=7930",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7930_M72_dark_runway.mp4?v=1796176044",
-      "raw_price": 1136
-    },
-    {
-      "product_no": 7849,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 愛麗絲T恤 (3色)",
-      "price": "NT$1,087",
-      "url": "/product/detail.html?product_no=7849",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7849_M46_dark_runway.mp4?v=1796532000136",
-      "raw_price": 1087
-    },
-    {
-      "product_no": 7717,
-      "model_id": "M68",
-      "brand": "SOAP & WATER",
-      "name": "SOAP & WATER Cloud 雲朵感輕柔寬褲 (3色)",
-      "price": "NT$2,173",
-      "url": "/product/detail.html?product_no=7717",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7717_M68_dark_runway.mp4",
-      "raw_price": 2173
-    },
-    {
-      "product_no": 7936,
-      "model_id": "M25",
-      "brand": "LAKE",
-      "name": "LAKE Saint 親膚柔暖質感針織毛衣 (6色)",
-      "price": "NT$1,655",
-      "url": "/product/detail.html?product_no=7936",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7936_M25_dark_runway.mp4?v=1796165231",
-      "raw_price": 1655
     }
   ],
   "banners": [
@@ -777,7 +777,7 @@
       "name": "UNDERSON 烏爾斯撞色插肩上衣 (3色)",
       "price": "NT$1,136",
       "url": "/product/detail.html?product_no=7930",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7930_M72_dark_runway.mp4?v=1796176044",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7930_M72_dark_runway.mp4?v=1798015553458",
       "raw_price": 1136,
       "coordi_partner_nos": [
         7885
@@ -1091,7 +1091,7 @@
       "name": "BRUNCH 個性條紋T恤 (3色)",
       "price": "NT$1,333",
       "url": "/product/detail.html?product_no=7858",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7858_M46_dark_runway.mp4?v=1796078849",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7858_M46_dark_runway.mp4?v=1798015553458",
       "raw_price": 1333,
       "coordi_partner_nos": [
         7827
@@ -1117,7 +1117,7 @@
       "name": "BRUNCH 刷毛半身裙 (3色)",
       "price": "NT$1,136",
       "url": "/product/detail.html?product_no=7982",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7982_M46_dark_runway.mp4?v=1796078849",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7982_M46_dark_runway.mp4?v=1798015553458",
       "raw_price": 1136,
       "coordi_partner_nos": [
         7951,
@@ -1142,7 +1142,7 @@
       "name": "BASKET Pepper 高領T恤 (2色)",
       "price": "NT$790",
       "url": "/product/detail.html?product_no=8007",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8007_M31_dark_runway.mp4?v=1796165231",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8007_M31_dark_runway.mp4?v=1798015553458",
       "raw_price": 790,
       "coordi_partner_nos": [
         8008,
@@ -1385,7 +1385,7 @@
       "name": "UNDERSON Harry 羊毛條紋上衣 (2色)",
       "price": "NT$2,050",
       "url": "/product/detail.html?product_no=7984",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7984_M72_dark_runway.mp4?v=1796532000136",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7984_M72_dark_runway.mp4?v=1798015553458",
       "raw_price": 2050,
       "coordi_partner_nos": []
     },
@@ -1515,7 +1515,7 @@
       "name": "SOAP & WATER 九分褲 (1色)",
       "price": "NT$2,321",
       "url": "/product/detail.html?product_no=8019",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8019_M68_dark_runway.mp4?v=1797215209436",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8019_M68_dark_runway.mp4?v=1798015553458",
       "raw_price": 2321,
       "coordi_partner_nos": [
         8018
@@ -1602,6 +1602,87 @@
         7390,
         7180
       ]
+    },
+    {
+      "product_no": 8021,
+      "model_id": "M68",
+      "brand": "SOAP & WATER",
+      "name": "SOAP & WATER 梅洛T恤 (3色)",
+      "price": "NT$1,383",
+      "url": "/product/detail.html?product_no=8021",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8021_M68_dark_runway.mp4?v=1798015553458",
+      "raw_price": 1383,
+      "coordi_partner_nos": []
+    },
+    {
+      "product_no": 7988,
+      "model_id": "M25",
+      "brand": "LAKE",
+      "name": "LAKE Luna T恤 (6色)",
+      "price": "NT$1,012",
+      "url": "/product/detail.html?product_no=7988",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7988_M25_dark_runway.mp4?v=1798015553458",
+      "raw_price": 1012,
+      "coordi_partner_nos": []
+    },
+    {
+      "product_no": 8025,
+      "model_id": "M68",
+      "brand": "SOAP & WATER",
+      "name": "SOAP & WATER 芒果長褲 (2色)",
+      "price": "NT$1,580",
+      "url": "/product/detail.html?product_no=8025",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8025_M68_dark_runway.mp4?v=1798015553458",
+      "raw_price": 1580,
+      "coordi_partner_nos": []
+    },
+    {
+      "product_no": 7737,
+      "model_id": "M68",
+      "brand": "SOAP & WATER",
+      "name": "SOAP & WATER (1色)",
+      "price": "NT$938",
+      "url": "/product/detail.html?product_no=7737",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7737_M68_dark_runway.mp4?v=1798015553458",
+      "raw_price": 938,
+      "coordi_partner_nos": [
+        7717
+      ]
+    },
+    {
+      "product_no": 7845,
+      "model_id": "M31",
+      "brand": "BASKET",
+      "name": "BASKET 坦伯鋪棉外套 (2色)",
+      "price": "NT$3,507",
+      "url": "/product/detail.html?product_no=7845",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7845_M31_dark_runway.mp4?v=1798015553458",
+      "raw_price": 3507,
+      "coordi_partner_nos": [
+        7831
+      ]
+    },
+    {
+      "product_no": 7193,
+      "model_id": "M68",
+      "brand": "SOAP & WATER",
+      "name": "SOAP & WATER 哈許牛仔褲 (1色)",
+      "price": "NT$1,778",
+      "url": "/product/detail.html?product_no=7193",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7193_M68_dark_runway.mp4?v=1798015553458",
+      "raw_price": 1778,
+      "coordi_partner_nos": []
+    },
+    {
+      "product_no": 7981,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 圈圈紗束口褲 (2色)",
+      "price": "NT$1,531",
+      "url": "/product/detail.html?product_no=7981",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7981_M46_dark_runway.mp4?v=1798015553458",
+      "raw_price": 1531,
+      "coordi_partner_nos": []
     }
   ],
   "pdp_videos": {
@@ -1678,6 +1759,15 @@
           "url": "/product/detail.html?product_no=7433"
         }
       ]
+    },
+    "7193": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7193_M68_dark_runway.mp4?v=1798015553458",
+      "primary_product_no": 7193,
+      "primary_name": "SOAP & WATER 哈許牛仔褲 (1色)",
+      "is_with_item_shared": false,
+      "brand": "SOAP & WATER",
+      "model_id": "M68",
+      "coordi_partners": []
     },
     "7335": {
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7335_M27_dark_runway.mp4",
@@ -2537,6 +2627,27 @@
         }
       ]
     },
+    "7737": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7737_M68_dark_runway.mp4?v=1798015553458",
+      "primary_product_no": 7737,
+      "primary_name": "SOAP & WATER (1色)",
+      "is_with_item_shared": false,
+      "brand": "SOAP & WATER",
+      "model_id": "M68",
+      "coordi_partners": [
+        {
+          "product_no": 7717,
+          "name": "SOAP & WATER Cloud 雲朵感輕柔寬褲 (3色)",
+          "role_label": "BOTTOM",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/ec894d41a83d2097a891f05967d24aca.jpg",
+          "raw_price": 2173,
+          "member_price": 2065,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7717"
+        }
+      ]
+    },
     "7740": {
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7726_M57_dark_runway.mp4?v=1796184214",
       "primary_product_no": 7726,
@@ -3216,7 +3327,7 @@
       ]
     },
     "7827": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7858_M46_dark_runway.mp4?v=1796078849",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7858_M46_dark_runway.mp4?v=1798015553458",
       "primary_product_no": 7858,
       "primary_name": "BRUNCH 個性條紋T恤 (3色)",
       "is_with_item_shared": true,
@@ -3258,45 +3369,23 @@
       ]
     },
     "7831": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7865_M31_dark_runway.mp4",
-      "primary_product_no": 7865,
-      "primary_name": "BASKET 溫柔大尺寸披肩圍巾 (2色)",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7845_M31_dark_runway.mp4?v=1798015553458",
+      "primary_product_no": 7845,
+      "primary_name": "BASKET 坦伯鋪棉外套 (2色)",
       "is_with_item_shared": true,
       "brand": "BASKET",
       "model_id": "M31",
       "coordi_partners": [
         {
-          "product_no": 7871,
-          "name": "BASKET Martin 質感剪裁中長版大衣 (3色)",
+          "product_no": 7845,
+          "name": "BASKET 坦伯鋪棉外套 (2色)",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/bf99e1b142054ec97e5d2c955c1172c5.jpg",
-          "raw_price": 7062,
-          "member_price": 6709,
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/37ff498e87d6d8ad1ae705d1dd9c57c9.jpg",
+          "raw_price": 3507,
+          "member_price": 3332,
           "member_group_dc": "T",
           "discount_rate": 5,
-          "url": "/product/detail.html?product_no=7871"
-        },
-        {
-          "product_no": 7383,
-          "name": "BASKET Deep V領慵懶針織毛衣 (4色)",
-          "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/4b250b0703ca0aa69cdc7c00fa9b5dfc.jpg",
-          "raw_price": 1926,
-          "member_price": 1830,
-          "member_group_dc": "T",
-          "discount_rate": 5,
-          "url": "/product/detail.html?product_no=7383"
-        },
-        {
-          "product_no": 7865,
-          "name": "BASKET 溫柔大尺寸披肩圍巾 (2色)",
-          "role_label": "ACC",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261212/d81a43e4c262fe576c513b2a6fb9c419.jpg",
-          "raw_price": 1926,
-          "member_price": 1830,
-          "member_group_dc": "T",
-          "discount_rate": 5,
-          "url": "/product/detail.html?product_no=7865"
+          "url": "/product/detail.html?product_no=7845"
         }
       ]
     },
@@ -3389,6 +3478,27 @@
           "member_group_dc": "T",
           "discount_rate": 5,
           "url": "/product/detail.html?product_no=7841"
+        }
+      ]
+    },
+    "7845": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7845_M31_dark_runway.mp4?v=1798015553458",
+      "primary_product_no": 7845,
+      "primary_name": "BASKET 坦伯鋪棉外套 (2色)",
+      "is_with_item_shared": false,
+      "brand": "BASKET",
+      "model_id": "M31",
+      "coordi_partners": [
+        {
+          "product_no": 7831,
+          "name": "BASKET 莫克絲絨褲 (2色)",
+          "role_label": "BOTTOM",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/9d6add9e99c37eadecadf82f3ba631ab.jpg",
+          "raw_price": 1778,
+          "member_price": 1690,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7831"
         }
       ]
     },
@@ -3603,7 +3713,7 @@
       ]
     },
     "7858": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7858_M46_dark_runway.mp4?v=1796078849",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7858_M46_dark_runway.mp4?v=1798015553458",
       "primary_product_no": 7858,
       "primary_name": "BRUNCH 個性條紋T恤 (3色)",
       "is_with_item_shared": false,
@@ -4557,7 +4667,7 @@
       ]
     },
     "7930": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7930_M72_dark_runway.mp4?v=1796176044",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7930_M72_dark_runway.mp4?v=1798015553458",
       "primary_product_no": 7930,
       "primary_name": "UNDERSON 烏爾斯撞色插肩上衣 (3色)",
       "is_with_item_shared": false,
@@ -4949,7 +5059,7 @@
       ]
     },
     "7951": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7982_M46_dark_runway.mp4?v=1796078849",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7982_M46_dark_runway.mp4?v=1798015553458",
       "primary_product_no": 7982,
       "primary_name": "BRUNCH 刷毛半身裙 (3色)",
       "is_with_item_shared": true,
@@ -5433,8 +5543,17 @@
         }
       ]
     },
+    "7981": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7981_M46_dark_runway.mp4?v=1798015553458",
+      "primary_product_no": 7981,
+      "primary_name": "BRUNCH 圈圈紗束口褲 (2色)",
+      "is_with_item_shared": false,
+      "brand": "BRUNCH",
+      "model_id": "M46",
+      "coordi_partners": []
+    },
     "7982": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7982_M46_dark_runway.mp4?v=1796078849",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7982_M46_dark_runway.mp4?v=1798015553458",
       "primary_product_no": 7982,
       "primary_name": "BRUNCH 刷毛半身裙 (3色)",
       "is_with_item_shared": false,
@@ -5466,7 +5585,7 @@
       ]
     },
     "7983": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7982_M46_dark_runway.mp4?v=1796078849",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7982_M46_dark_runway.mp4?v=1798015553458",
       "primary_product_no": 7982,
       "primary_name": "BRUNCH 刷毛半身裙 (3色)",
       "is_with_item_shared": true,
@@ -5498,7 +5617,7 @@
       ]
     },
     "7984": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7984_M72_dark_runway.mp4?v=1796532000136",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7984_M72_dark_runway.mp4?v=1798015553458",
       "primary_product_no": 7984,
       "primary_name": "UNDERSON Harry 羊毛條紋上衣 (2色)",
       "is_with_item_shared": false,
@@ -5535,6 +5654,15 @@
           "url": "/product/detail.html?product_no=7956"
         }
       ]
+    },
+    "7988": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7988_M25_dark_runway.mp4?v=1798015553458",
+      "primary_product_no": 7988,
+      "primary_name": "LAKE Luna T恤 (6色)",
+      "is_with_item_shared": false,
+      "brand": "LAKE",
+      "model_id": "M25",
+      "coordi_partners": []
     },
     "7989": {
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7989_M25_dark_runway.mp4?v=1796338185",
@@ -5734,7 +5862,7 @@
       ]
     },
     "8001": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8007_M31_dark_runway.mp4?v=1796165231",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8007_M31_dark_runway.mp4?v=1798015553458",
       "primary_product_no": 8007,
       "primary_name": "BASKET Pepper 高領T恤 (2色)",
       "is_with_item_shared": true,
@@ -5838,7 +5966,7 @@
       "coordi_partners": []
     },
     "8007": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8007_M31_dark_runway.mp4?v=1796165231",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8007_M31_dark_runway.mp4?v=1798015553458",
       "primary_product_no": 8007,
       "primary_name": "BASKET Pepper 高領T恤 (2色)",
       "is_with_item_shared": false,
@@ -5870,7 +5998,7 @@
       ]
     },
     "8008": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8007_M31_dark_runway.mp4?v=1796165231",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8007_M31_dark_runway.mp4?v=1798015553458",
       "primary_product_no": 8007,
       "primary_name": "BASKET Pepper 高領T恤 (2色)",
       "is_with_item_shared": true,
@@ -5929,7 +6057,7 @@
       "coordi_partners": []
     },
     "8018": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8019_M68_dark_runway.mp4?v=1797215209436",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8019_M68_dark_runway.mp4?v=1798015553458",
       "primary_product_no": 8019,
       "primary_name": "SOAP & WATER 九分褲 (1色)",
       "is_with_item_shared": true,
@@ -5950,7 +6078,7 @@
       ]
     },
     "8019": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8019_M68_dark_runway.mp4?v=1797215209436",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8019_M68_dark_runway.mp4?v=1798015553458",
       "primary_product_no": 8019,
       "primary_name": "SOAP & WATER 九分褲 (1色)",
       "is_with_item_shared": false,
@@ -5969,10 +6097,28 @@
           "url": "/product/detail.html?product_no=8018"
         }
       ]
+    },
+    "8021": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8021_M68_dark_runway.mp4?v=1798015553458",
+      "primary_product_no": 8021,
+      "primary_name": "SOAP & WATER 梅洛T恤 (3色)",
+      "is_with_item_shared": false,
+      "brand": "SOAP & WATER",
+      "model_id": "M68",
+      "coordi_partners": []
+    },
+    "8025": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8025_M68_dark_runway.mp4?v=1798015553458",
+      "primary_product_no": 8025,
+      "primary_name": "SOAP & WATER 芒果長褲 (2色)",
+      "is_with_item_shared": false,
+      "brand": "SOAP & WATER",
+      "model_id": "M68",
+      "coordi_partners": []
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-23T17:45:05+09:00",
+    "synced_at_kst": "2026-12-23T17:48:17+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       8025,
@@ -6038,13 +6184,14 @@
       8019,
       8005
     ],
-    "best30_matched_video_count": 26,
+    "best30_matched_video_count": 31,
     "guard_padded_count": 0,
     "main_items_count": 24,
-    "archive_items_count": 106,
-    "pdp_videos_total_count": 186,
+    "archive_items_count": 113,
+    "pdp_videos_total_count": 193,
     "pdp_primary_nos": [
       7036,
+      7193,
       7335,
       7381,
       7411,
@@ -6060,6 +6207,7 @@
       7715,
       7717,
       7726,
+      7737,
       7760,
       7772,
       7777,
@@ -6077,6 +6225,7 @@
       7832,
       7835,
       7842,
+      7845,
       7846,
       7849,
       7852,
@@ -6132,10 +6281,12 @@
       7977,
       7978,
       7979,
+      7981,
       7982,
       7984,
       7986,
       7987,
+      7988,
       7989,
       7992,
       7994,
@@ -6149,7 +6300,9 @@
       8009,
       8014,
       8015,
-      8019
+      8019,
+      8021,
+      8025
     ],
     "pdp_with_item_shared_nos": [
       7115,
