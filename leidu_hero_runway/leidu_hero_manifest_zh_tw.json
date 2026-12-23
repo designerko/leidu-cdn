@@ -37,16 +37,6 @@
       "raw_price": 1383
     },
     {
-      "product_no": 7858,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 個性條紋T恤 (3色)",
-      "price": "NT$1,333",
-      "url": "/product/detail.html?product_no=7858",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7858_M46_dark_runway.mp4?v=1796078849",
-      "raw_price": 1333
-    },
-    {
       "product_no": 7823,
       "model_id": "M25",
       "brand": "LAKE",
@@ -54,6 +44,16 @@
       "price": "NT$1,333",
       "url": "/product/detail.html?product_no=7823",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7823_M25_dark_runway.mp4",
+      "raw_price": 1333
+    },
+    {
+      "product_no": 7858,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 個性條紋T恤 (3色)",
+      "price": "NT$1,333",
+      "url": "/product/detail.html?product_no=7858",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7858_M46_dark_runway.mp4?v=1796078849",
       "raw_price": 1333
     },
     {
@@ -2234,7 +2234,7 @@
           "product_no": 7950,
           "name": "SOAP & WATER Mob T恤 (1色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/2e9d71e2b7bd121d22d6ea4fdacaabd9.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/221f3d3a52bcdbc46d5365531583939e.jpg",
           "raw_price": 1531,
           "member_price": 1455,
           "member_group_dc": "T",
@@ -5103,7 +5103,7 @@
           "product_no": 7962,
           "name": "UNDERSON 歐莉層次疊穿T恤 (2色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/959d3ba6d503a73c4290a8aac8e6b472.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/c62e4dc00842f150dddfe54bed03f62a.jpg",
           "raw_price": 1087,
           "member_price": 1033,
           "member_group_dc": "T",
@@ -5972,15 +5972,15 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-23T16:00:09+09:00",
+    "synced_at_kst": "2026-12-23T16:45:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
       8025,
       8007,
       7912,
-      7858,
       7823,
+      7858,
       7969,
       7852,
       7973,
