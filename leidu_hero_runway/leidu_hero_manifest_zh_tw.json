@@ -47,16 +47,6 @@
       "raw_price": 1333
     },
     {
-      "product_no": 7823,
-      "model_id": "M25",
-      "brand": "LAKE",
-      "name": "LAKE Meta 垂墜感修飾神褲 (5色)",
-      "price": "NT$1,333",
-      "url": "/product/detail.html?product_no=7823",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7823_M25_dark_runway.mp4",
-      "raw_price": 1333
-    },
-    {
       "product_no": 7969,
       "model_id": "M25",
       "brand": "LAKE",
@@ -65,6 +55,16 @@
       "url": "/product/detail.html?product_no=7969",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7969_M25_dark_runway.mp4?v=1795661484",
       "raw_price": 1284
+    },
+    {
+      "product_no": 7823,
+      "model_id": "M25",
+      "brand": "LAKE",
+      "name": "LAKE Meta 垂墜感修飾神褲 (5色)",
+      "price": "NT$1,333",
+      "url": "/product/detail.html?product_no=7823",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7823_M25_dark_runway.mp4",
+      "raw_price": 1333
     },
     {
       "product_no": 7852,
@@ -127,14 +127,14 @@
       "raw_price": 2321
     },
     {
-      "product_no": 7519,
+      "product_no": 7918,
       "model_id": "M46",
       "brand": "BRUNCH",
-      "name": "BRUNCH 親膚內刷毛立體抽繩束口棉褲 (3色)",
-      "price": "NT$1,852",
-      "url": "/product/detail.html?product_no=7519",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7519_M46_dark_runway.mp4",
-      "raw_price": 1852
+      "name": "BRUNCH 卡夫高領T恤 (3色)",
+      "price": "NT$1,087",
+      "url": "/product/detail.html?product_no=7918",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7918_M46_dark_runway.mp4?v=1795657380",
+      "raw_price": 1087
     },
     {
       "product_no": 7335,
@@ -157,14 +157,14 @@
       "raw_price": 1926
     },
     {
-      "product_no": 7918,
+      "product_no": 7519,
       "model_id": "M46",
       "brand": "BRUNCH",
-      "name": "BRUNCH 卡夫高領T恤 (3色)",
-      "price": "NT$1,087",
-      "url": "/product/detail.html?product_no=7918",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7918_M46_dark_runway.mp4?v=1795657380",
-      "raw_price": 1087
+      "name": "BRUNCH 親膚內刷毛立體抽繩束口棉褲 (3色)",
+      "price": "NT$1,852",
+      "url": "/product/detail.html?product_no=7519",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7519_M46_dark_runway.mp4",
+      "raw_price": 1852
     },
     {
       "product_no": 7891,
@@ -1894,7 +1894,7 @@
           "product_no": 7871,
           "name": "BASKET Martin 質感剪裁中長版大衣 (3色)",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/f47392100e05d5d88301c5a2d9a72d41.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/bf99e1b142054ec97e5d2c955c1172c5.jpg",
           "raw_price": 7062,
           "member_price": 6709,
           "member_group_dc": "T",
@@ -3269,7 +3269,7 @@
           "product_no": 7871,
           "name": "BASKET Martin 質感剪裁中長版大衣 (3色)",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/f47392100e05d5d88301c5a2d9a72d41.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/bf99e1b142054ec97e5d2c955c1172c5.jpg",
           "raw_price": 7062,
           "member_price": 6709,
           "member_group_dc": "T",
@@ -3667,7 +3667,7 @@
           "product_no": 7871,
           "name": "BASKET Martin 質感剪裁中長版大衣 (3色)",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/f47392100e05d5d88301c5a2d9a72d41.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/bf99e1b142054ec97e5d2c955c1172c5.jpg",
           "raw_price": 7062,
           "member_price": 6709,
           "member_group_dc": "T",
@@ -4971,7 +4971,7 @@
           "product_no": 7982,
           "name": "BRUNCH 刷毛半身裙 (3色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/5b7a5916ffbae48e22144358d68216ef.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/000d0d3a3c290d64237bcc345ea3d9dc.jpg",
           "raw_price": 1136,
           "member_price": 1080,
           "member_group_dc": "T",
@@ -5010,7 +5010,7 @@
           "product_no": 7987,
           "name": "BRUNCH 波諾T恤 (5色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/6fbeacd4e07989b5c12bc8fc6688879a.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/0dbf2c4981f0f76b26d9f77bb7ea91ce.jpg",
           "raw_price": 1136,
           "member_price": 1080,
           "member_group_dc": "T",
@@ -5488,7 +5488,7 @@
           "product_no": 7982,
           "name": "BRUNCH 刷毛半身裙 (3色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/5b7a5916ffbae48e22144358d68216ef.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/000d0d3a3c290d64237bcc345ea3d9dc.jpg",
           "raw_price": 1136,
           "member_price": 1080,
           "member_group_dc": "T",
@@ -5972,7 +5972,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-23T11:15:08+09:00",
+    "synced_at_kst": "2026-12-23T11:30:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       8025,
@@ -5980,8 +5980,8 @@
       8007,
       7912,
       7858,
-      7823,
       7969,
+      7823,
       7852,
       7972,
       7973,
@@ -5992,7 +5992,7 @@
       7975,
       7983,
       8019,
-      7519,
+      7918,
       7424,
       7335,
       7382,
