@@ -3793,7 +3793,7 @@
           "product_no": 7975,
           "name": "어토프 토리 기모 티셔츠",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/63d24b7d424c1953e126f7a6b4331505.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/cbf60f131bab0883c7bf8456f2a07f69.jpg",
           "raw_price": 35000,
           "member_price": 30800,
           "member_group_dc": "T",
@@ -3991,7 +3991,7 @@
           "product_no": 7950,
           "name": "솝앤워터 몹 티셔츠",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/44d9100940d33718695e16189f8bbf08.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/d445daee18133f2dc1f4ddeb99a9d58c.jpg",
           "raw_price": 62000,
           "member_price": 54560,
           "member_group_dc": "T",
@@ -6219,7 +6219,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-23T20:15:08+09:00",
+    "synced_at_kst": "2026-12-23T20:45:08+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
