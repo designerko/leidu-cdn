@@ -3742,7 +3742,7 @@
           "product_no": 7962,
           "name": "언더슨 올리 레이어드 티셔츠",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/d8ce109ec891f6e8020222a870b7dd24.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/959d3ba6d503a73c4290a8aac8e6b472.jpg",
           "raw_price": 44000,
           "member_price": 38720,
           "member_group_dc": "T",
@@ -6018,7 +6018,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-23T14:15:09+09:00",
+    "synced_at_kst": "2026-12-23T15:00:11+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
