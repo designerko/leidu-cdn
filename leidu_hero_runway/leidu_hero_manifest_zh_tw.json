@@ -117,6 +117,16 @@
       "raw_price": 1531
     },
     {
+      "product_no": 8019,
+      "model_id": "M68",
+      "brand": "SOAP & WATER",
+      "name": "SOAP & WATER 九分褲 (1色)",
+      "price": "NT$2,321",
+      "url": "/product/detail.html?product_no=8019",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8019_M68_dark_runway.mp4?v=1798015553458",
+      "raw_price": 2321
+    },
+    {
       "product_no": 7975,
       "model_id": "M27",
       "brand": "ATOFF",
@@ -135,16 +145,6 @@
       "url": "/product/detail.html?product_no=7988",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7988_M25_dark_runway.mp4?v=1798015553458",
       "raw_price": 1012
-    },
-    {
-      "product_no": 8019,
-      "model_id": "M68",
-      "brand": "SOAP & WATER",
-      "name": "SOAP & WATER 九分褲 (1色)",
-      "price": "NT$2,321",
-      "url": "/product/detail.html?product_no=8019",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8019_M68_dark_runway.mp4?v=1798015553458",
-      "raw_price": 2321
     },
     {
       "product_no": 8005,
@@ -6068,7 +6068,7 @@
           "product_no": 8019,
           "name": "SOAP & WATER 九分褲 (1色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/240b5bd5d982274a95b9af9e2dc89ea1.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261224/345c0ea20f5c05f2e8b0cd6664804de8.jpg",
           "raw_price": 2321,
           "member_price": 2205,
           "member_group_dc": "T",
@@ -6118,7 +6118,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-24T00:30:09+09:00",
+    "synced_at_kst": "2026-12-24T01:30:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -6133,9 +6133,9 @@
       7972,
       8021,
       8002,
+      8019,
       7975,
       7988,
-      8019,
       7983,
       8005,
       7918,
