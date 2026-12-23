@@ -97,16 +97,6 @@
       "raw_price": 1531
     },
     {
-      "product_no": 8000,
-      "model_id": "M27",
-      "brand": "ATOFF",
-      "name": "ATOFF Ever 連帽T恤 (2色)",
-      "price": "NT$1,383",
-      "url": "/product/detail.html?product_no=8000",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8000_M27_dark_runway.mp4?v=1796251764",
-      "raw_price": 1383
-    },
-    {
       "product_no": 7975,
       "model_id": "M27",
       "brand": "ATOFF",
@@ -125,6 +115,16 @@
       "url": "/product/detail.html?product_no=8019",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8019_M68_dark_runway.mp4?v=1797215209436",
       "raw_price": 2321
+    },
+    {
+      "product_no": 8000,
+      "model_id": "M27",
+      "brand": "ATOFF",
+      "name": "ATOFF Ever 連帽T恤 (2色)",
+      "price": "NT$1,383",
+      "url": "/product/detail.html?product_no=8000",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8000_M27_dark_runway.mp4?v=1796251764",
+      "raw_price": 1383
     },
     {
       "product_no": 8005,
@@ -197,16 +197,6 @@
       "raw_price": 1852
     },
     {
-      "product_no": 7849,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 愛麗絲T恤 (3色)",
-      "price": "NT$1,087",
-      "url": "/product/detail.html?product_no=7849",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7849_M46_dark_runway.mp4?v=1796532000136",
-      "raw_price": 1087
-    },
-    {
       "product_no": 7954,
       "model_id": "M68",
       "brand": "SOAP & WATER",
@@ -215,6 +205,16 @@
       "url": "/product/detail.html?product_no=7954",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7954_M68_dark_runway.mp4?v=1797215209436",
       "raw_price": 1580
+    },
+    {
+      "product_no": 7849,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 愛麗絲T恤 (3色)",
+      "price": "NT$1,087",
+      "url": "/product/detail.html?product_no=7849",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7849_M46_dark_runway.mp4?v=1796532000136",
+      "raw_price": 1087
     },
     {
       "product_no": 7930,
@@ -5972,7 +5972,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-23T15:15:09+09:00",
+    "synced_at_kst": "2026-12-23T15:30:10+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -5988,10 +5988,10 @@
       8002,
       8021,
       7988,
-      8000,
       7975,
       8019,
       7983,
+      8000,
       8005,
       7424,
       7335,
