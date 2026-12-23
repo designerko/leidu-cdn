@@ -217,16 +217,6 @@
       "raw_price": 1580
     },
     {
-      "product_no": 7717,
-      "model_id": "M68",
-      "brand": "SOAP & WATER",
-      "name": "SOAP & WATER Cloud 雲朵感輕柔寬褲 (3色)",
-      "price": "NT$2,173",
-      "url": "/product/detail.html?product_no=7717",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7717_M68_dark_runway.mp4",
-      "raw_price": 2173
-    },
-    {
       "product_no": 7930,
       "model_id": "M72",
       "brand": "UNDERSON",
@@ -235,6 +225,16 @@
       "url": "/product/detail.html?product_no=7930",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7930_M72_dark_runway.mp4?v=1796176044",
       "raw_price": 1136
+    },
+    {
+      "product_no": 7717,
+      "model_id": "M68",
+      "brand": "SOAP & WATER",
+      "name": "SOAP & WATER Cloud 雲朵感輕柔寬褲 (3色)",
+      "price": "NT$2,173",
+      "url": "/product/detail.html?product_no=7717",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7717_M68_dark_runway.mp4",
+      "raw_price": 2173
     },
     {
       "product_no": 7849,
@@ -2549,7 +2549,7 @@
           "product_no": 7726,
           "name": "LONDONFLAT V領單面針織T恤 (3色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/642ae87991cf3850b6be48b332d0d600.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/241c31f1fe06a6d61e87e0e5e1dd2db0.jpg",
           "raw_price": 1383,
           "member_price": 1314,
           "member_group_dc": "T",
@@ -4759,7 +4759,7 @@
           "product_no": 7946,
           "name": "BASKET 冬季短袖T恤 (4色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/3088aa267cb7b8956807f64047065e24.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/dce3053f9a8f00584aab519d6f15795f.jpg",
           "raw_price": 938,
           "member_price": 892,
           "member_group_dc": "T",
@@ -4791,7 +4791,7 @@
           "product_no": 7946,
           "name": "BASKET 冬季短袖T恤 (4色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/3088aa267cb7b8956807f64047065e24.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/dce3053f9a8f00584aab519d6f15795f.jpg",
           "raw_price": 938,
           "member_price": 892,
           "member_group_dc": "T",
@@ -5756,7 +5756,7 @@
           "product_no": 8007,
           "name": "BASKET Pepper 高領T恤 (2色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/05cf1c2a8621c356a076be418a79d2f9.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/19654fcac4c997abb32d3b5389d9d29c.jpg",
           "raw_price": 790,
           "member_price": 751,
           "member_group_dc": "T",
@@ -5777,7 +5777,7 @@
           "product_no": 8004,
           "name": "BASKET 水貂毛圍巾 (2色)",
           "role_label": "ACC",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/b21994bff3873df53d460d9dd69b57cd.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/06ba39aae1b888f9e42648e2a8d4a9f0.jpg",
           "raw_price": 1457,
           "member_price": 1385,
           "member_group_dc": "T",
@@ -5798,7 +5798,7 @@
           "product_no": 8004,
           "name": "BASKET 水貂毛圍巾 (2色)",
           "role_label": "ACC",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/b21994bff3873df53d460d9dd69b57cd.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/06ba39aae1b888f9e42648e2a8d4a9f0.jpg",
           "raw_price": 1457,
           "member_price": 1385,
           "member_group_dc": "T",
@@ -5881,7 +5881,7 @@
           "product_no": 8007,
           "name": "BASKET Pepper 高領T恤 (2色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/05cf1c2a8621c356a076be418a79d2f9.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/19654fcac4c997abb32d3b5389d9d29c.jpg",
           "raw_price": 790,
           "member_price": 751,
           "member_group_dc": "T",
@@ -5972,7 +5972,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-23T10:30:09+09:00",
+    "synced_at_kst": "2026-12-23T10:45:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       8025,
