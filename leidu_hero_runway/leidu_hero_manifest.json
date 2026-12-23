@@ -2222,7 +2222,7 @@
           "product_no": 7714,
           "name": "레이크 차오 티셔츠",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/a5ad261f7fa2801c1ae1d56570ee4cb5.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/b6dc45a762d74f8258f2060d99b8a48b.jpg",
           "raw_price": 46000,
           "member_price": 40480,
           "member_group_dc": "T",
@@ -3658,7 +3658,7 @@
           "product_no": 7714,
           "name": "레이크 차오 티셔츠",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/a5ad261f7fa2801c1ae1d56570ee4cb5.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/b6dc45a762d74f8258f2060d99b8a48b.jpg",
           "raw_price": 46000,
           "member_price": 40480,
           "member_group_dc": "T",
@@ -6018,7 +6018,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-23T15:15:09+09:00",
+    "synced_at_kst": "2026-12-23T15:45:09+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
