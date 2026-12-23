@@ -107,16 +107,6 @@
       "raw_price": 1383
     },
     {
-      "product_no": 8019,
-      "model_id": "M68",
-      "brand": "SOAP & WATER",
-      "name": "SOAP & WATER 九分褲 (1色)",
-      "price": "NT$2,321",
-      "url": "/product/detail.html?product_no=8019",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8019_M68_dark_runway.mp4?v=1797215209436",
-      "raw_price": 2321
-    },
-    {
       "product_no": 7975,
       "model_id": "M27",
       "brand": "ATOFF",
@@ -125,6 +115,16 @@
       "url": "/product/detail.html?product_no=7975",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7975_M27_dark_runway.mp4?v=1796176044",
       "raw_price": 864
+    },
+    {
+      "product_no": 8019,
+      "model_id": "M68",
+      "brand": "SOAP & WATER",
+      "name": "SOAP & WATER 九分褲 (1色)",
+      "price": "NT$2,321",
+      "url": "/product/detail.html?product_no=8019",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8019_M68_dark_runway.mp4?v=1797215209436",
+      "raw_price": 2321
     },
     {
       "product_no": 8005,
@@ -5103,7 +5103,7 @@
           "product_no": 7962,
           "name": "UNDERSON 歐莉層次疊穿T恤 (2色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/3a88de89de73afb928b80d4842d35513.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/d8ce109ec891f6e8020222a870b7dd24.jpg",
           "raw_price": 1087,
           "member_price": 1033,
           "member_group_dc": "T",
@@ -5310,7 +5310,7 @@
           "product_no": 7975,
           "name": "ATOFF Tory 內刷毛保暖圓領T恤 (4色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/5bdf953081447341ae2a931c2978be74.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/fb46150174a089b30a9422f5ac763182.jpg",
           "raw_price": 864,
           "member_price": 821,
           "member_group_dc": "T",
@@ -5972,7 +5972,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-23T14:00:11+09:00",
+    "synced_at_kst": "2026-12-23T14:15:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
@@ -5989,9 +5989,9 @@
       8021,
       7988,
       8000,
+      7975,
       7983,
       8019,
-      7975,
       8005,
       7424,
       7335,
