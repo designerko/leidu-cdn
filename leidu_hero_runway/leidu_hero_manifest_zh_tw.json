@@ -7,16 +7,6 @@
   "dissolve_duration_ms": 1350,
   "items": [
     {
-      "product_no": 8025,
-      "model_id": "M68",
-      "brand": "SOAP & WATER",
-      "name": "SOAP & WATER 芒果長褲 (2色)",
-      "price": "NT$1,580",
-      "url": "/product/detail.html?product_no=8025",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8025_M68_dark_runway.mp4?v=1798015553458",
-      "raw_price": 1580
-    },
-    {
       "product_no": 7962,
       "model_id": "M72",
       "brand": "UNDERSON",
@@ -25,6 +15,16 @@
       "url": "/product/detail.html?product_no=7962",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7962_M72_dark_runway.mp4?v=1796176493",
       "raw_price": 1087
+    },
+    {
+      "product_no": 8025,
+      "model_id": "M68",
+      "brand": "SOAP & WATER",
+      "name": "SOAP & WATER 芒果長褲 (2色)",
+      "price": "NT$1,580",
+      "url": "/product/detail.html?product_no=8025",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8025_M68_dark_runway.mp4?v=1798015553458",
+      "raw_price": 1580
     },
     {
       "product_no": 8007,
@@ -6118,11 +6118,11 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-23T18:45:09+09:00",
+    "synced_at_kst": "2026-12-23T19:15:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
-      8025,
       7962,
+      8025,
       8007,
       7912,
       7823,
