@@ -197,16 +197,6 @@
       "raw_price": 988
     },
     {
-      "product_no": 7737,
-      "model_id": "M68",
-      "brand": "SOAP & WATER",
-      "name": "SOAP & WATER (1色)",
-      "price": "NT$938",
-      "url": "/product/detail.html?product_no=7737",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7737_M68_dark_runway.mp4?v=1798015553458",
-      "raw_price": 938
-    },
-    {
       "product_no": 8000,
       "model_id": "M27",
       "brand": "ATOFF",
@@ -225,6 +215,16 @@
       "url": "/product/detail.html?product_no=7519",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7519_M46_dark_runway.mp4",
       "raw_price": 1852
+    },
+    {
+      "product_no": 7737,
+      "model_id": "M68",
+      "brand": "SOAP & WATER",
+      "name": "SOAP & WATER (1色)",
+      "price": "NT$938",
+      "url": "/product/detail.html?product_no=7737",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7737_M68_dark_runway.mp4?v=1798015553458",
+      "raw_price": 938
     },
     {
       "product_no": 7930,
@@ -6118,7 +6118,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-24T09:15:09+09:00",
+    "synced_at_kst": "2026-12-24T09:30:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       7962,
