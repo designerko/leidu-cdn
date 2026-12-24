@@ -3479,7 +3479,7 @@
           "product_no": 8000,
           "name": "어토프 에버 후드 티셔츠",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/9db876aa9878fcab4a744e1b07a6c675.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261224/e744503333c47fda22f5ca2bc52a0e3d.jpg",
           "raw_price": 56000,
           "member_price": 49280,
           "member_group_dc": "T",
@@ -4912,7 +4912,7 @@
           "product_no": 7983,
           "name": "브런치 노바 V넥 니트",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261224/9e37af733c8a351e1c0d837edf11bcc7.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261224/0c9d3d028adf95f15cd1e8251cc635b4.jpg",
           "raw_price": 92000,
           "member_price": 80960,
           "member_group_dc": "T",
@@ -4933,7 +4933,7 @@
           "product_no": 7983,
           "name": "브런치 노바 V넥 니트",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261224/9e37af733c8a351e1c0d837edf11bcc7.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261224/0c9d3d028adf95f15cd1e8251cc635b4.jpg",
           "raw_price": 92000,
           "member_price": 80960,
           "member_group_dc": "T",
@@ -6082,7 +6082,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-24T22:30:09+09:00",
+    "synced_at_kst": "2026-12-24T23:00:12+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
