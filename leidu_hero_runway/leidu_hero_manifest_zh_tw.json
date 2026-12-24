@@ -7,16 +7,6 @@
   "dissolve_duration_ms": 1350,
   "items": [
     {
-      "product_no": 7962,
-      "model_id": "M72",
-      "brand": "UNDERSON",
-      "name": "UNDERSON 歐莉層次疊穿T恤 (2色)",
-      "price": "NT$1,087",
-      "url": "/product/detail.html?product_no=7962",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7962_M72_dark_runway.mp4?v=1796176493",
-      "raw_price": 1087
-    },
-    {
       "product_no": 8025,
       "model_id": "M68",
       "brand": "SOAP & WATER",
@@ -25,6 +15,16 @@
       "url": "/product/detail.html?product_no=8025",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8025_M68_dark_runway.mp4?v=1798015553458",
       "raw_price": 1580
+    },
+    {
+      "product_no": 7962,
+      "model_id": "M72",
+      "brand": "UNDERSON",
+      "name": "UNDERSON 歐莉層次疊穿T恤 (2色)",
+      "price": "NT$1,087",
+      "url": "/product/detail.html?product_no=7962",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7962_M72_dark_runway.mp4?v=1796176493",
+      "raw_price": 1087
     },
     {
       "product_no": 8007,
@@ -97,16 +97,6 @@
       "raw_price": 988
     },
     {
-      "product_no": 8021,
-      "model_id": "M68",
-      "brand": "SOAP & WATER",
-      "name": "SOAP & WATER 梅洛T恤 (3色)",
-      "price": "NT$1,383",
-      "url": "/product/detail.html?product_no=8021",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8021_M68_dark_runway.mp4?v=1798015553458",
-      "raw_price": 1383
-    },
-    {
       "product_no": 8002,
       "model_id": "M31",
       "brand": "BASKET",
@@ -115,6 +105,16 @@
       "url": "/product/detail.html?product_no=8002",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8002_M31_dark_runway.mp4?v=1796251764",
       "raw_price": 1531
+    },
+    {
+      "product_no": 8021,
+      "model_id": "M68",
+      "brand": "SOAP & WATER",
+      "name": "SOAP & WATER 梅洛T恤 (3色)",
+      "price": "NT$1,383",
+      "url": "/product/detail.html?product_no=8021",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8021_M68_dark_runway.mp4?v=1798015553458",
+      "raw_price": 1383
     },
     {
       "product_no": 8019,
@@ -4363,7 +4363,7 @@
           "product_no": 7908,
           "name": "BASKET Glow 柔光垂墜感長裙 (2色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/2ff74b05460388d2ac09ba488eb5818d.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261224/0c7bbf040f200594640991ce47066dd4.jpg",
           "raw_price": 1852,
           "member_price": 1760,
           "member_group_dc": "T",
@@ -4384,7 +4384,7 @@
           "product_no": 7908,
           "name": "BASKET Glow 柔光垂墜感長裙 (2色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/2ff74b05460388d2ac09ba488eb5818d.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261224/0c7bbf040f200594640991ce47066dd4.jpg",
           "raw_price": 1852,
           "member_price": 1760,
           "member_group_dc": "T",
@@ -6118,11 +6118,11 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-24T09:30:09+09:00",
+    "synced_at_kst": "2026-12-24T09:45:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
-      7962,
       8025,
+      7962,
       8007,
       7912,
       7823,
@@ -6131,8 +6131,8 @@
       7852,
       7973,
       7972,
-      8021,
       8002,
+      8021,
       8019,
       7975,
       7988,
