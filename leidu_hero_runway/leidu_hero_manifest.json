@@ -3081,7 +3081,7 @@
           "product_no": 7912,
           "name": "바스켓 리프 맨투맨",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261224/969b38bfd7c5afc54cde3e325f61e522.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261224/e26ad11da7129512c253884353f78425.jpg",
           "raw_price": 56000,
           "member_price": 49280,
           "member_group_dc": "T",
@@ -3113,7 +3113,7 @@
           "product_no": 7912,
           "name": "바스켓 리프 맨투맨",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261224/969b38bfd7c5afc54cde3e325f61e522.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261224/e26ad11da7129512c253884353f78425.jpg",
           "raw_price": 56000,
           "member_price": 49280,
           "member_group_dc": "T",
@@ -6219,7 +6219,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-24T09:45:09+09:00",
+    "synced_at_kst": "2026-12-24T10:00:09+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
