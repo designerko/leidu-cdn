@@ -27,16 +27,6 @@
       "raw_price": 1087
     },
     {
-      "product_no": 8007,
-      "model_id": "M31",
-      "brand": "BASKET",
-      "name": "BASKET Pepper 高領T恤 (2色)",
-      "price": "NT$790",
-      "url": "/product/detail.html?product_no=8007",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8007_M31_dark_runway.mp4?v=1798015553458",
-      "raw_price": 790
-    },
-    {
       "product_no": 7912,
       "model_id": "M31",
       "brand": "BASKET",
@@ -45,6 +35,16 @@
       "url": "/product/detail.html?product_no=7912",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7912_M31_dark_runway.mp4?v=1796176044",
       "raw_price": 1383
+    },
+    {
+      "product_no": 8007,
+      "model_id": "M31",
+      "brand": "BASKET",
+      "name": "BASKET Pepper 高領T恤 (2色)",
+      "price": "NT$790",
+      "url": "/product/detail.html?product_no=8007",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8007_M31_dark_runway.mp4?v=1798015553458",
+      "raw_price": 790
     },
     {
       "product_no": 7969,
@@ -177,6 +177,16 @@
       "raw_price": 1259
     },
     {
+      "product_no": 7706,
+      "model_id": "M31",
+      "brand": "BASKET",
+      "name": "BASKET Burning 柔軟高領內搭上衣 (3色)",
+      "price": "NT$938",
+      "url": "/product/detail.html?product_no=7706",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7706_M31_dark_runway.mp4",
+      "raw_price": 938
+    },
+    {
       "product_no": 7715,
       "model_id": "M25",
       "brand": "LAKE",
@@ -235,16 +245,6 @@
       "url": "/product/detail.html?product_no=7930",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7930_M72_dark_runway.mp4?v=1798015553458",
       "raw_price": 1136
-    },
-    {
-      "product_no": 7974,
-      "model_id": "M27",
-      "brand": "ATOFF",
-      "name": "ATOFF 復古絲絨百搭窄版領巾 (單色)",
-      "price": "NT$988",
-      "url": "/product/detail.html?product_no=7974",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7974_M27_dark_runway.mp4?v=1795657380",
-      "raw_price": 988
     }
   ],
   "banners": [
@@ -6118,13 +6118,13 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-24T10:30:09+09:00",
+    "synced_at_kst": "2026-12-24T10:45:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       8025,
       7962,
-      8007,
       7912,
+      8007,
       7969,
       7858,
       7823,
@@ -6144,13 +6144,13 @@
       7382,
       7324,
       7379,
+      7706,
       7633,
       7710,
       7288,
       7718,
       7715,
-      7325,
-      7461
+      7325
     ],
     "weekly_best30_product_nos": [
       8025,
