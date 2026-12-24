@@ -3384,7 +3384,7 @@
           "product_no": 7916,
           "name": "어토프 울프 팬츠",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/61000d5a5b98ce87bc6c9f706e9e5502.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261224/560e5bba7a55948259ce60081c4c34f7.jpg",
           "raw_price": 62000,
           "member_price": 54560,
           "member_group_dc": "T",
@@ -3447,7 +3447,7 @@
           "product_no": 7999,
           "name": "어토프 빌즈 스커트",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/0609cadf23050fb1b6d9eb1253fb4731.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261224/74d417c64ab48fec13c428979fe05849.jpg",
           "raw_price": 59000,
           "member_price": 51920,
           "member_group_dc": "T",
@@ -5155,7 +5155,7 @@
           "product_no": 7999,
           "name": "어토프 빌즈 스커트",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/0609cadf23050fb1b6d9eb1253fb4731.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261224/74d417c64ab48fec13c428979fe05849.jpg",
           "raw_price": 59000,
           "member_price": 51920,
           "member_group_dc": "T",
@@ -6082,7 +6082,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-24T16:00:09+09:00",
+    "synced_at_kst": "2026-12-24T16:30:09+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
