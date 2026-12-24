@@ -3049,7 +3049,7 @@
           "product_no": 7908,
           "name": "바스켓 글로우 스커트",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/2ff74b05460388d2ac09ba488eb5818d.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261224/0c7bbf040f200594640991ce47066dd4.jpg",
           "raw_price": 75000,
           "member_price": 66000,
           "member_group_dc": "T",
@@ -3092,7 +3092,7 @@
           "product_no": 7908,
           "name": "바스켓 글로우 스커트",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/2ff74b05460388d2ac09ba488eb5818d.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261224/0c7bbf040f200594640991ce47066dd4.jpg",
           "raw_price": 75000,
           "member_price": 66000,
           "member_group_dc": "T",
@@ -6219,7 +6219,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-24T09:15:09+09:00",
+    "synced_at_kst": "2026-12-24T09:45:09+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
