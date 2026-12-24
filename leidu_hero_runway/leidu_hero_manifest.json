@@ -128,17 +128,6 @@
       "best30_rank": 10
     },
     {
-      "product_no": 7942,
-      "model_id": "M31",
-      "brand": "BASKET",
-      "name": "바스켓 프랩 롱 스커트",
-      "price": "48,000원",
-      "url": "/product/detail.html?product_no=7942",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7942_M31_dark_runway.mp4",
-      "raw_price": 48000,
-      "best30_rank": 12
-    },
-    {
       "product_no": 7891,
       "model_id": "M72",
       "brand": "UNDERSON",
@@ -147,6 +136,17 @@
       "url": "/product/detail.html?product_no=7891",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7891_M72_dark_runway.mp4",
       "raw_price": 40000,
+      "best30_rank": 12
+    },
+    {
+      "product_no": 7845,
+      "model_id": "M31",
+      "brand": "BASKET",
+      "name": "바스켓 템버 패딩 점퍼",
+      "price": "142,000원",
+      "url": "/product/detail.html?product_no=7845",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7845_M31_dark_runway.mp4?v=1798015553458",
+      "raw_price": 142000,
       "best30_rank": 13
     },
     {
@@ -158,7 +158,7 @@
       "url": "/product/detail.html?product_no=7519",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7519_M46_dark_runway.mp4",
       "raw_price": 75000,
-      "best30_rank": 15
+      "best30_rank": 14
     },
     {
       "product_no": 7975,
@@ -172,17 +172,6 @@
       "best30_rank": 11
     },
     {
-      "product_no": 7845,
-      "model_id": "M31",
-      "brand": "BASKET",
-      "name": "바스켓 템버 패딩 점퍼",
-      "price": "142,000원",
-      "url": "/product/detail.html?product_no=7845",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7845_M31_dark_runway.mp4?v=1798015553458",
-      "raw_price": 142000,
-      "best30_rank": 14
-    },
-    {
       "product_no": 7193,
       "model_id": "M68",
       "brand": "SOAP & WATER",
@@ -191,7 +180,18 @@
       "url": "/product/detail.html?product_no=7193",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7193_M68_dark_runway.mp4?v=1798015553458",
       "raw_price": 72000,
-      "best30_rank": 18
+      "best30_rank": 17
+    },
+    {
+      "product_no": 7865,
+      "model_id": "M31",
+      "brand": "BASKET",
+      "name": "바스켓 숄 머플러",
+      "price": "78,000원",
+      "url": "/product/detail.html?product_no=7865",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7865_M31_dark_runway.mp4",
+      "raw_price": 78000,
+      "best30_rank": 15
     },
     {
       "product_no": 7995,
@@ -202,7 +202,7 @@
       "url": "/product/detail.html?product_no=7995",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7995_M29_dark_runway.mp4?v=1796338185",
       "raw_price": 64000,
-      "best30_rank": 23
+      "best30_rank": 21
     },
     {
       "product_no": 7974,
@@ -216,17 +216,6 @@
       "best30_rank": 11
     },
     {
-      "product_no": 7865,
-      "model_id": "M31",
-      "brand": "BASKET",
-      "name": "바스켓 숄 머플러",
-      "price": "78,000원",
-      "url": "/product/detail.html?product_no=7865",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7865_M31_dark_runway.mp4",
-      "raw_price": 78000,
-      "best30_rank": 16
-    },
-    {
       "product_no": 7984,
       "model_id": "M72",
       "brand": "UNDERSON",
@@ -235,7 +224,18 @@
       "url": "/product/detail.html?product_no=7984",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7984_M72_dark_runway.mp4?v=1798015553458",
       "raw_price": 83000,
-      "best30_rank": 25
+      "best30_rank": 23
+    },
+    {
+      "product_no": 8007,
+      "model_id": "M31",
+      "brand": "BASKET",
+      "name": "바스켓 페퍼 폴라 티셔츠",
+      "price": "32,000원",
+      "url": "/product/detail.html?product_no=8007",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8007_M31_dark_runway.mp4?v=1798015553458",
+      "raw_price": 32000,
+      "best30_rank": 18
     },
     {
       "product_no": 7994,
@@ -246,7 +246,7 @@
       "url": "/product/detail.html?product_no=7994",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7994_M29_dark_runway.mp4?v=1796596800107",
       "raw_price": 142000,
-      "best30_rank": 23
+      "best30_rank": 21
     },
     {
       "product_no": 7381,
@@ -257,7 +257,18 @@
       "url": "/product/detail.html?product_no=7381",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7381_M27_dark_runway.mp4?v=1795657380",
       "raw_price": 72000,
-      "best30_rank": 17
+      "best30_rank": 16
+    },
+    {
+      "product_no": 7982,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "브런치 플리스 스커트",
+      "price": "46,000원",
+      "url": "/product/detail.html?product_no=7982",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7982_M46_dark_runway.mp4?v=1798015553458",
+      "raw_price": 46000,
+      "best30_rank": 24
     },
     {
       "product_no": 8002,
@@ -271,17 +282,6 @@
       "best30_rank": 19
     },
     {
-      "product_no": 7982,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "브런치 플리스 스커트",
-      "price": "46,000원",
-      "url": "/product/detail.html?product_no=7982",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7982_M46_dark_runway.mp4?v=1798015553458",
-      "raw_price": 46000,
-      "best30_rank": 26
-    },
-    {
       "product_no": 7997,
       "model_id": "M29",
       "brand": "NUESE",
@@ -290,7 +290,7 @@
       "url": "/product/detail.html?product_no=7997",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7997_M29_dark_runway.mp4?v=1796345684473",
       "raw_price": 60000,
-      "best30_rank": 24
+      "best30_rank": 22
     },
     {
       "product_no": 8000,
@@ -301,18 +301,7 @@
       "url": "/product/detail.html?product_no=8000",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8000_M27_dark_runway.mp4?v=1796251764",
       "raw_price": 56000,
-      "best30_rank": 22
-    },
-    {
-      "product_no": 8003,
-      "model_id": "M31",
-      "brand": "BASKET",
-      "name": "바스켓 누아 토글 코트",
-      "price": "227,000원",
-      "url": "/product/detail.html?product_no=8003",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8003_M31_dark_runway.mp4?v=1796251764",
-      "raw_price": 227000,
-      "best30_rank": 19
+      "best30_rank": 20
     },
     {
       "product_no": 7981,
@@ -323,7 +312,7 @@
       "url": "/product/detail.html?product_no=7981",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7981_M46_dark_runway.mp4?v=1798015553458",
       "raw_price": 62000,
-      "best30_rank": 27
+      "best30_rank": 25
     },
     {
       "product_no": 8015,
@@ -334,18 +323,7 @@
       "url": "/product/detail.html?product_no=8015",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8015_M72_dark_runway.mp4?v=1796596800107",
       "raw_price": 41000,
-      "best30_rank": 30
-    },
-    {
-      "product_no": 8007,
-      "model_id": "M31",
-      "brand": "BASKET",
-      "name": "바스켓 페퍼 폴라 티셔츠",
-      "price": "32,000원",
-      "url": "/product/detail.html?product_no=8007",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8007_M31_dark_runway.mp4?v=1798015553458",
-      "raw_price": 32000,
-      "best30_rank": 20
+      "best30_rank": 29
     }
   ],
   "banners": [
@@ -602,7 +580,6 @@
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7942_M31_dark_runway.mp4",
       "raw_price": 48000,
       "coordi_partner_nos": [
-        7946,
         7943,
         7941
       ]
@@ -1286,9 +1263,7 @@
       "url": "/product/detail.html?product_no=8003",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8003_M31_dark_runway.mp4?v=1796251764",
       "raw_price": 227000,
-      "coordi_partner_nos": [
-        8004
-      ]
+      "coordi_partner_nos": []
     },
     {
       "product_no": 8002,
@@ -1299,9 +1274,7 @@
       "url": "/product/detail.html?product_no=8002",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8002_M31_dark_runway.mp4?v=1796251764",
       "raw_price": 62000,
-      "coordi_partner_nos": [
-        8004
-      ]
+      "coordi_partner_nos": []
     },
     {
       "product_no": 7688,
@@ -2736,17 +2709,6 @@
           "member_group_dc": "T",
           "discount_rate": 12,
           "url": "/product/detail.html?product_no=7943"
-        },
-        {
-          "product_no": 7946,
-          "name": "바스켓 윈터 하프 티셔츠",
-          "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/dce3053f9a8f00584aab519d6f15795f.jpg",
-          "raw_price": 38000,
-          "member_price": 33440,
-          "member_group_dc": "T",
-          "discount_rate": 12,
-          "url": "/product/detail.html?product_no=7946"
         }
       ]
     },
@@ -2791,49 +2753,6 @@
       "model_id": "M25",
       "coordi_partners": []
     },
-    "7946": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7942_M31_dark_runway.mp4",
-      "primary_product_no": 7942,
-      "primary_name": "바스켓 프랩 롱 스커트",
-      "is_with_item_shared": true,
-      "brand": "BASKET",
-      "model_id": "M31",
-      "coordi_partners": [
-        {
-          "product_no": 7941,
-          "name": "바스켓 올데이 퍼 자켓",
-          "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/72725b8d6f9e76da0e811a7a7af7154b.jpg",
-          "raw_price": 270000,
-          "member_price": 237600,
-          "member_group_dc": "T",
-          "discount_rate": 12,
-          "url": "/product/detail.html?product_no=7941"
-        },
-        {
-          "product_no": 7943,
-          "name": "바스켓 앤드 퍼 조끼",
-          "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/20301fc8f5f1fe807ecf6fbf47056fed.jpg",
-          "raw_price": 216000,
-          "member_price": 190080,
-          "member_group_dc": "T",
-          "discount_rate": 12,
-          "url": "/product/detail.html?product_no=7943"
-        },
-        {
-          "product_no": 7942,
-          "name": "바스켓 프랩 롱 스커트",
-          "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261218/629b920e2ca58048b87959ff6d038ba4.jpg",
-          "raw_price": 48000,
-          "member_price": 42240,
-          "member_group_dc": "T",
-          "discount_rate": 12,
-          "url": "/product/detail.html?product_no=7942"
-        }
-      ]
-    },
     "7943": {
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7942_M31_dark_runway.mp4",
       "primary_product_no": 7942,
@@ -2852,17 +2771,6 @@
           "member_group_dc": "T",
           "discount_rate": 12,
           "url": "/product/detail.html?product_no=7941"
-        },
-        {
-          "product_no": 7946,
-          "name": "바스켓 윈터 하프 티셔츠",
-          "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/dce3053f9a8f00584aab519d6f15795f.jpg",
-          "raw_price": 38000,
-          "member_price": 33440,
-          "member_group_dc": "T",
-          "discount_rate": 12,
-          "url": "/product/detail.html?product_no=7946"
         },
         {
           "product_no": 7942,
@@ -5263,40 +5171,7 @@
       "is_with_item_shared": false,
       "brand": "BASKET",
       "model_id": "M31",
-      "coordi_partners": [
-        {
-          "product_no": 8004,
-          "name": "바스켓 밍크 머플러",
-          "role_label": "ACC",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/40397afd5cf62b0ee43b0c00953dbf8c.jpg",
-          "raw_price": 59000,
-          "member_price": 51920,
-          "member_group_dc": "T",
-          "discount_rate": 12,
-          "url": "/product/detail.html?product_no=8004"
-        }
-      ]
-    },
-    "8004": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8002_M31_dark_runway.mp4?v=1796251764",
-      "primary_product_no": 8002,
-      "primary_name": "바스켓 클레이 스커트",
-      "is_with_item_shared": true,
-      "brand": "BASKET",
-      "model_id": "M31",
-      "coordi_partners": [
-        {
-          "product_no": 8002,
-          "name": "바스켓 클레이 스커트",
-          "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/c2fdaa2a8234cceddbba7e43cc6e5fce.jpg",
-          "raw_price": 62000,
-          "member_price": 54560,
-          "member_group_dc": "T",
-          "discount_rate": 12,
-          "url": "/product/detail.html?product_no=8002"
-        }
-      ]
+      "coordi_partners": []
     },
     "8002": {
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8002_M31_dark_runway.mp4?v=1796251764",
@@ -5305,19 +5180,7 @@
       "is_with_item_shared": false,
       "brand": "BASKET",
       "model_id": "M31",
-      "coordi_partners": [
-        {
-          "product_no": 8004,
-          "name": "바스켓 밍크 머플러",
-          "role_label": "ACC",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/40397afd5cf62b0ee43b0c00953dbf8c.jpg",
-          "raw_price": 59000,
-          "member_price": 51920,
-          "member_group_dc": "T",
-          "discount_rate": 12,
-          "url": "/product/detail.html?product_no=8004"
-        }
-      ]
+      "coordi_partners": []
     },
     "7688": {
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7688_M29_dark_runway.mp4?v=1796251764",
@@ -6219,7 +6082,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-24T10:30:09+09:00",
+    "synced_at_kst": "2026-12-24T11:00:10+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
@@ -6233,14 +6096,12 @@
       7979,
       7972,
       7975,
-      7946,
       7891,
       7845,
       7519,
       7383,
       7381,
       7193,
-      8004,
       8007,
       8002,
       8000,
@@ -6250,8 +6111,10 @@
       7983,
       7981,
       7974,
+      7946,
       7065,
-      8015
+      8015,
+      8004
     ],
     "weekly_best30_product_nos": [
       8025,
@@ -6285,11 +6148,11 @@
       7936,
       7913
     ],
-    "best30_matched_video_count": 31,
+    "best30_matched_video_count": 29,
     "guard_padded_count": 0,
-    "main_items_count": 31,
+    "main_items_count": 29,
     "archive_items_count": 113,
-    "pdp_videos_total_count": 193,
+    "pdp_videos_total_count": 191,
     "pdp_primary_nos": [
       7036,
       7193,
@@ -6470,7 +6333,6 @@
       7943,
       7944,
       7945,
-      7946,
       7951,
       7956,
       7960,
@@ -6483,7 +6345,6 @@
       7998,
       7999,
       8001,
-      8004,
       8008,
       8018
     ]
