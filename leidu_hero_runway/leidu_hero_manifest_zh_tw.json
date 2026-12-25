@@ -127,16 +127,6 @@
       "raw_price": 1012
     },
     {
-      "product_no": 8021,
-      "model_id": "M68",
-      "brand": "SOAP & WATER",
-      "name": "SOAP & WATER 梅洛T恤 (3色)",
-      "price": "NT$1,383",
-      "url": "/product/detail.html?product_no=8021",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8021_M68_dark_runway.mp4?v=1798015553458",
-      "raw_price": 1383
-    },
-    {
       "product_no": 8019,
       "model_id": "M68",
       "brand": "SOAP & WATER",
@@ -145,6 +135,16 @@
       "url": "/product/detail.html?product_no=8019",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8019_M68_dark_runway.mp4?v=1798015553458",
       "raw_price": 2321
+    },
+    {
+      "product_no": 8021,
+      "model_id": "M68",
+      "brand": "SOAP & WATER",
+      "name": "SOAP & WATER 梅洛T恤 (3色)",
+      "price": "NT$1,383",
+      "url": "/product/detail.html?product_no=8021",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8021_M68_dark_runway.mp4?v=1798015553458",
+      "raw_price": 1383
     },
     {
       "product_no": 7519,
@@ -6003,7 +6003,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-25T14:30:09+09:00",
+    "synced_at_kst": "2026-12-25T17:15:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       8025,
@@ -6017,11 +6017,11 @@
       7972,
       8002,
       7975,
-      7973,
       7983,
+      7973,
       7988,
-      8021,
       8019,
+      8021,
       7519,
       8005,
       7424,
