@@ -47,16 +47,6 @@
       "raw_price": 1284
     },
     {
-      "product_no": 8007,
-      "model_id": "M31",
-      "brand": "BASKET",
-      "name": "BASKET Pepper 高領T恤 (2色)",
-      "price": "NT$790",
-      "url": "/product/detail.html?product_no=8007",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8007_M31_dark_runway.mp4?v=1798015553458",
-      "raw_price": 790
-    },
-    {
       "product_no": 7823,
       "model_id": "M25",
       "brand": "LAKE",
@@ -65,6 +55,16 @@
       "url": "/product/detail.html?product_no=7823",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7823_M25_dark_runway.mp4",
       "raw_price": 1333
+    },
+    {
+      "product_no": 8007,
+      "model_id": "M31",
+      "brand": "BASKET",
+      "name": "BASKET Pepper 高領T恤 (2色)",
+      "price": "NT$790",
+      "url": "/product/detail.html?product_no=8007",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8007_M31_dark_runway.mp4?v=1798015553458",
+      "raw_price": 790
     },
     {
       "product_no": 7852,
@@ -6003,15 +6003,15 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-25T12:30:08+09:00",
+    "synced_at_kst": "2026-12-25T13:00:08+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       8025,
       7962,
       7912,
       7969,
-      8007,
       7823,
+      8007,
       7852,
       7858,
       7972,
