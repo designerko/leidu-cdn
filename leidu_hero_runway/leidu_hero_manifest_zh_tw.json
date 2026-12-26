@@ -37,16 +37,6 @@
       "raw_price": 1383
     },
     {
-      "product_no": 7969,
-      "model_id": "M25",
-      "brand": "LAKE",
-      "name": "LAKE 艾蕾褲款 (4色)",
-      "price": "NT$1,284",
-      "url": "/product/detail.html?product_no=7969",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7969_M25_dark_runway.mp4?v=1795661484",
-      "raw_price": 1284
-    },
-    {
       "product_no": 8007,
       "model_id": "M31",
       "brand": "BASKET",
@@ -55,6 +45,16 @@
       "url": "/product/detail.html?product_no=8007",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8007_M31_dark_runway.mp4?v=1798015553458",
       "raw_price": 790
+    },
+    {
+      "product_no": 7969,
+      "model_id": "M25",
+      "brand": "LAKE",
+      "name": "LAKE 艾蕾褲款 (4色)",
+      "price": "NT$1,284",
+      "url": "/product/detail.html?product_no=7969",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7969_M25_dark_runway.mp4?v=1795661484",
+      "raw_price": 1284
     },
     {
       "product_no": 7823,
@@ -3719,7 +3719,7 @@
           "product_no": 7827,
           "name": "BRUNCH Crew 羊毛套頭外套 (2色)",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/d542bd14cd8d0a9408c7369a50bbe1e9.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261226/6400e50467b39f39bff05d9708158119.jpg",
           "raw_price": 2988,
           "member_price": 2839,
           "member_group_dc": "T",
@@ -4917,7 +4917,7 @@
           "product_no": 7937,
           "name": "ATOFF 鄉村小屋T恤 (3色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/059f0bb877bfa8674656838f1dff8f55.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261226/c17554900745407dbf47e153daa3a134.jpg",
           "raw_price": 1259,
           "member_price": 1197,
           "member_group_dc": "T",
@@ -4938,7 +4938,7 @@
           "product_no": 7937,
           "name": "ATOFF 鄉村小屋T恤 (3色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/059f0bb877bfa8674656838f1dff8f55.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261226/c17554900745407dbf47e153daa3a134.jpg",
           "raw_price": 1259,
           "member_price": 1197,
           "member_group_dc": "T",
@@ -6003,14 +6003,14 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-26T18:00:09+09:00",
+    "synced_at_kst": "2026-12-26T18:15:08+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       8025,
       7962,
       7912,
-      7969,
       8007,
+      7969,
       7823,
       7852,
       7858,
