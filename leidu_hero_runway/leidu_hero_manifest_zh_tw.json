@@ -207,16 +207,6 @@
       "raw_price": 988
     },
     {
-      "product_no": 7974,
-      "model_id": "M27",
-      "brand": "ATOFF",
-      "name": "ATOFF 復古絲絨百搭窄版領巾 (單色)",
-      "price": "NT$988",
-      "url": "/product/detail.html?product_no=7974",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7974_M27_dark_runway.mp4?v=1795657380",
-      "raw_price": 988
-    },
-    {
       "product_no": 7982,
       "model_id": "M46",
       "brand": "BRUNCH",
@@ -245,6 +235,16 @@
       "url": "/product/detail.html?product_no=7954",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7954_M68_dark_runway.mp4?v=1797215209436",
       "raw_price": 1580
+    },
+    {
+      "product_no": 7974,
+      "model_id": "M27",
+      "brand": "ATOFF",
+      "name": "ATOFF 復古絲絨百搭窄版領巾 (單色)",
+      "price": "NT$988",
+      "url": "/product/detail.html?product_no=7974",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7974_M27_dark_runway.mp4?v=1795657380",
+      "raw_price": 988
     }
   ],
   "banners": [
@@ -6003,7 +6003,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-26T22:30:09+09:00",
+    "synced_at_kst": "2026-12-26T22:45:08+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       8025,
