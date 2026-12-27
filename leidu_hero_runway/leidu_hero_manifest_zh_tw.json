@@ -157,14 +157,14 @@
       "raw_price": 1012
     },
     {
-      "product_no": 7918,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 卡夫高領T恤 (3色)",
-      "price": "NT$1,087",
-      "url": "/product/detail.html?product_no=7918",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7918_M46_dark_runway.mp4?v=1795657380",
-      "raw_price": 1087
+      "product_no": 7954,
+      "model_id": "M68",
+      "brand": "SOAP & WATER",
+      "name": "SOAP & WATER 柯莉褲 (3色)",
+      "price": "NT$1,580",
+      "url": "/product/detail.html?product_no=7954",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7954_M68_dark_runway.mp4?v=1797215209436",
+      "raw_price": 1580
     },
     {
       "product_no": 7335,
@@ -207,6 +207,16 @@
       "raw_price": 988
     },
     {
+      "product_no": 7918,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 卡夫高領T恤 (3色)",
+      "price": "NT$1,087",
+      "url": "/product/detail.html?product_no=7918",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7918_M46_dark_runway.mp4?v=1795657380",
+      "raw_price": 1087
+    },
+    {
       "product_no": 7982,
       "model_id": "M46",
       "brand": "BRUNCH",
@@ -225,16 +235,6 @@
       "url": "/product/detail.html?product_no=8005",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8005_M31_dark_runway.mp4?v=1796165231",
       "raw_price": 988
-    },
-    {
-      "product_no": 7954,
-      "model_id": "M68",
-      "brand": "SOAP & WATER",
-      "name": "SOAP & WATER 柯莉褲 (3色)",
-      "price": "NT$1,580",
-      "url": "/product/detail.html?product_no=7954",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7954_M68_dark_runway.mp4?v=1797215209436",
-      "raw_price": 1580
     },
     {
       "product_no": 7930,
@@ -5980,7 +5980,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-28T07:30:09+09:00",
+    "synced_at_kst": "2026-12-28T08:45:10+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       8025,
@@ -6000,7 +6000,7 @@
       7519,
       8000,
       7988,
-      7918,
+      7954,
       7424,
       7335,
       7382,
