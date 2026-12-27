@@ -608,6 +608,7 @@
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7891_M72_dark_runway.mp4?v=1798360602383",
       "raw_price": 988,
       "coordi_partner_nos": [
+        7884,
         7599,
         7928
       ]
@@ -2901,6 +2902,17 @@
           "url": "/product/detail.html?product_no=7599"
         },
         {
+          "product_no": 7884,
+          "name": "UNDERSON Cube 質感剪裁羽絨外套 (3色)",
+          "role_label": "OUTER",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261224/d54959cb338adcdbd8a0bb8fdca4ee61.jpg",
+          "raw_price": 5828,
+          "member_price": 5537,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7884"
+        },
+        {
           "product_no": 7928,
           "name": "UNDERSON 立體球球連帽針織外套 (2色)",
           "role_label": "INNER · TOP",
@@ -2913,6 +2925,49 @@
         }
       ]
     },
+    "7884": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7891_M72_dark_runway.mp4?v=1798360602383",
+      "primary_product_no": 7891,
+      "primary_name": "UNDERSON 26 披肩圍巾 (3色)",
+      "is_with_item_shared": true,
+      "brand": "UNDERSON",
+      "model_id": "M72",
+      "coordi_partners": [
+        {
+          "product_no": 7599,
+          "name": "UNDERSON Oval 保暖刷毛立領外套 (2色)",
+          "role_label": "OUTER",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261215/a80d81367138023077aec40d3445f1e7.jpg",
+          "raw_price": 4964,
+          "member_price": 4716,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7599"
+        },
+        {
+          "product_no": 7928,
+          "name": "UNDERSON 立體球球連帽針織外套 (2色)",
+          "role_label": "INNER · TOP",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261219/3f24b6b5c5590a8681ebba75d1e66452.jpg",
+          "raw_price": 3852,
+          "member_price": 3660,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7928"
+        },
+        {
+          "product_no": 7891,
+          "name": "UNDERSON 26 披肩圍巾 (3色)",
+          "role_label": "ACC",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261226/d8babd2e3f260aab6bbbf586f5003f01.jpg",
+          "raw_price": 988,
+          "member_price": 939,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7891"
+        }
+      ]
+    },
     "7599": {
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7891_M72_dark_runway.mp4?v=1798360602383",
       "primary_product_no": 7891,
@@ -2921,6 +2976,17 @@
       "brand": "UNDERSON",
       "model_id": "M72",
       "coordi_partners": [
+        {
+          "product_no": 7884,
+          "name": "UNDERSON Cube 質感剪裁羽絨外套 (3色)",
+          "role_label": "OUTER",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261224/d54959cb338adcdbd8a0bb8fdca4ee61.jpg",
+          "raw_price": 5828,
+          "member_price": 5537,
+          "member_group_dc": "T",
+          "discount_rate": 5,
+          "url": "/product/detail.html?product_no=7884"
+        },
         {
           "product_no": 7928,
           "name": "UNDERSON 立體球球連帽針織外套 (2色)",
@@ -6082,7 +6148,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-27T17:36:59+09:00",
+    "synced_at_kst": "2026-12-27T17:43:28+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
@@ -6151,7 +6217,7 @@
     "guard_padded_count": 0,
     "main_items_count": 29,
     "archive_items_count": 113,
-    "pdp_videos_total_count": 191,
+    "pdp_videos_total_count": 192,
     "pdp_primary_nos": [
       7036,
       7193,
@@ -6317,6 +6383,7 @@
       7876,
       7877,
       7880,
+      7884,
       7885,
       7889,
       7895,
