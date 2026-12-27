@@ -4491,7 +4491,7 @@
           "product_no": 7973,
           "name": "어토프 그랑 후리스 팬츠",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/45cf94d5a05eefdae867212167c65b2c.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/c70c337ac07321ff04a0b1607ebe218c.jpg",
           "raw_price": 62000,
           "member_price": 54560,
           "member_group_dc": "T",
@@ -4593,7 +4593,7 @@
           "product_no": 7973,
           "name": "어토프 그랑 후리스 팬츠",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/45cf94d5a05eefdae867212167c65b2c.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/c70c337ac07321ff04a0b1607ebe218c.jpg",
           "raw_price": 62000,
           "member_price": 54560,
           "member_group_dc": "T",
@@ -6059,7 +6059,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-28T04:30:08+09:00",
+    "synced_at_kst": "2026-12-28T04:45:08+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
