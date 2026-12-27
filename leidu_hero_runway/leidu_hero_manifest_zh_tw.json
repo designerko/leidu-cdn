@@ -207,6 +207,16 @@
       "raw_price": 988
     },
     {
+      "product_no": 8005,
+      "model_id": "M31",
+      "brand": "BASKET",
+      "name": "BASKET 摺褶保暖褲 (2色)",
+      "price": "NT$988",
+      "url": "/product/detail.html?product_no=8005",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8005_M31_dark_runway.mp4?v=1796165231",
+      "raw_price": 988
+    },
+    {
       "product_no": 7954,
       "model_id": "M68",
       "brand": "SOAP & WATER",
@@ -235,16 +245,6 @@
       "url": "/product/detail.html?product_no=7930",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7930_M72_dark_runway.mp4?v=1798015553458",
       "raw_price": 1136
-    },
-    {
-      "product_no": 7997,
-      "model_id": "M29",
-      "brand": "NUESE",
-      "name": "NUESE 傑特絲絨裙 (1色)",
-      "price": "NT$1,482",
-      "url": "/product/detail.html?product_no=7997",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7997_M29_dark_runway.mp4?v=1796345684473",
-      "raw_price": 1482
     }
   ],
   "banners": [
@@ -5980,7 +5980,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-27T19:30:09+09:00",
+    "synced_at_kst": "2026-12-27T20:00:10+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       8025,
