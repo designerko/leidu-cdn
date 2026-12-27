@@ -134,7 +134,7 @@
       "name": "언더슨 26 숄 머플러",
       "price": "40,000원",
       "url": "/product/detail.html?product_no=7891",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7891_M72_dark_runway.mp4",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7891_M72_dark_runway.mp4?v=1798360602383",
       "raw_price": 40000,
       "best30_rank": 12
     },
@@ -420,7 +420,7 @@
       "name": "언더슨 네트 브이 니트",
       "price": "104,000원",
       "url": "/product/언더슨-네트-브이-니트-2colors/7924/category/45/display/1/",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7924_M72_dark_runway.mp4",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7924_M72_dark_runway.mp4?v=1798360602383",
       "raw_price": 104000,
       "coordi_partner_nos": [
         7808
@@ -605,7 +605,7 @@
       "name": "언더슨 26 숄 머플러",
       "price": "40,000원",
       "url": "/product/detail.html?product_no=7891",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7891_M72_dark_runway.mp4",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7891_M72_dark_runway.mp4?v=1798360602383",
       "raw_price": 40000,
       "coordi_partner_nos": [
         7599,
@@ -2024,7 +2024,7 @@
       ]
     },
     "7924": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7924_M72_dark_runway.mp4",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7924_M72_dark_runway.mp4?v=1798360602383",
       "primary_product_no": 7924,
       "primary_name": "언더슨 네트 브이 니트",
       "is_with_item_shared": false,
@@ -2045,7 +2045,7 @@
       ]
     },
     "7808": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7924_M72_dark_runway.mp4",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7924_M72_dark_runway.mp4?v=1798360602383",
       "primary_product_no": 7924,
       "primary_name": "언더슨 네트 브이 니트",
       "is_with_item_shared": true,
@@ -2882,7 +2882,7 @@
       ]
     },
     "7891": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7891_M72_dark_runway.mp4",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7891_M72_dark_runway.mp4?v=1798360602383",
       "primary_product_no": 7891,
       "primary_name": "언더슨 26 숄 머플러",
       "is_with_item_shared": false,
@@ -2914,7 +2914,7 @@
       ]
     },
     "7599": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7891_M72_dark_runway.mp4",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7891_M72_dark_runway.mp4?v=1798360602383",
       "primary_product_no": 7891,
       "primary_name": "언더슨 26 숄 머플러",
       "is_with_item_shared": true,
@@ -6082,7 +6082,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-27T17:30:09+09:00",
+    "synced_at_kst": "2026-12-27T17:36:59+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
