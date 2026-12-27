@@ -3456,7 +3456,7 @@
           "product_no": 8000,
           "name": "어토프 에버 후드 티셔츠",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261227/325d771522633070a38fd926beecb770.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261227/fead54e055472e1365db491a9330069f.jpg",
           "raw_price": 56000,
           "member_price": 49280,
           "member_group_dc": "T",
@@ -4551,7 +4551,7 @@
           "product_no": 7980,
           "name": "런던플랏 스노우 플리스 팬츠",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261218/e92ebd5fc8c1aacb94218414514532ec.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261227/4227abb4115c147e19f3a6ba576a1590.jpg",
           "raw_price": 88000,
           "member_price": 77440,
           "member_group_dc": "T",
@@ -6059,7 +6059,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-27T21:00:10+09:00",
+    "synced_at_kst": "2026-12-27T21:15:09+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
