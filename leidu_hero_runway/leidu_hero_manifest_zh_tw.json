@@ -147,6 +147,16 @@
       "raw_price": 1852
     },
     {
+      "product_no": 7918,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 卡夫高領T恤 (3色)",
+      "price": "NT$1,087",
+      "url": "/product/detail.html?product_no=7918",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7918_M46_dark_runway.mp4?v=1795657380",
+      "raw_price": 1087
+    },
+    {
       "product_no": 8000,
       "model_id": "M27",
       "brand": "ATOFF",
@@ -155,16 +165,6 @@
       "url": "/product/detail.html?product_no=8000",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8000_M27_dark_runway.mp4?v=1796251764",
       "raw_price": 1383
-    },
-    {
-      "product_no": 7954,
-      "model_id": "M68",
-      "brand": "SOAP & WATER",
-      "name": "SOAP & WATER 柯莉褲 (3色)",
-      "price": "NT$1,580",
-      "url": "/product/detail.html?product_no=7954",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7954_M68_dark_runway.mp4?v=1797215209436",
-      "raw_price": 1580
     },
     {
       "product_no": 7335,
@@ -207,6 +207,16 @@
       "raw_price": 988
     },
     {
+      "product_no": 7954,
+      "model_id": "M68",
+      "brand": "SOAP & WATER",
+      "name": "SOAP & WATER 柯莉褲 (3色)",
+      "price": "NT$1,580",
+      "url": "/product/detail.html?product_no=7954",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7954_M68_dark_runway.mp4?v=1797215209436",
+      "raw_price": 1580
+    },
+    {
       "product_no": 8021,
       "model_id": "M68",
       "brand": "SOAP & WATER",
@@ -215,16 +225,6 @@
       "url": "/product/detail.html?product_no=8021",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8021_M68_dark_runway.mp4?v=1798015553458",
       "raw_price": 1383
-    },
-    {
-      "product_no": 7918,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 卡夫高領T恤 (3色)",
-      "price": "NT$1,087",
-      "url": "/product/detail.html?product_no=7918",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7918_M46_dark_runway.mp4?v=1795657380",
-      "raw_price": 1087
     },
     {
       "product_no": 7930,
@@ -237,14 +237,14 @@
       "raw_price": 1136
     },
     {
-      "product_no": 7982,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 刷毛半身裙 (3色)",
-      "price": "NT$1,136",
-      "url": "/product/detail.html?product_no=7982",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7982_M46_dark_runway.mp4?v=1798015553458",
-      "raw_price": 1136
+      "product_no": 7997,
+      "model_id": "M29",
+      "brand": "NUESE",
+      "name": "NUESE 傑特絲絨裙 (1色)",
+      "price": "NT$1,482",
+      "url": "/product/detail.html?product_no=7997",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7997_M29_dark_runway.mp4?v=1796345684473",
+      "raw_price": 1482
     }
   ],
   "banners": [
@@ -2559,7 +2559,7 @@
           "product_no": 7115,
           "name": "SOAP & WATER Yuki 親膚圓領短袖上衣 (單色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/8729ad2d69773176cc1e0848b49d2241.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261227/a2452ec9d41179063b52ae2ecf3c3d6b.jpg",
           "raw_price": 741,
           "member_price": 704,
           "member_group_dc": "T",
@@ -5285,7 +5285,7 @@
           "product_no": 7999,
           "name": "ATOFF Bills 半身裙 (1色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261227/74947bc889acd170cdfd11438fbd6396.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261227/013e97a7657a22a479820a1fb319ab11.jpg",
           "raw_price": 1457,
           "member_price": 1385,
           "member_group_dc": "T",
@@ -5759,7 +5759,7 @@
           "product_no": 7999,
           "name": "ATOFF Bills 半身裙 (1色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261227/74947bc889acd170cdfd11438fbd6396.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261227/013e97a7657a22a479820a1fb319ab11.jpg",
           "raw_price": 1457,
           "member_price": 1385,
           "member_group_dc": "T",
@@ -5980,7 +5980,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-27T18:15:08+09:00",
+    "synced_at_kst": "2026-12-27T19:15:08+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       8025,
@@ -5999,8 +5999,8 @@
       7973,
       7988,
       7519,
+      7918,
       8000,
-      7954,
       7424,
       7335,
       7382,
