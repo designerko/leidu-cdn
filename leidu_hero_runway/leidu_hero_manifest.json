@@ -2525,7 +2525,7 @@
           "product_no": 7942,
           "name": "바스켓 프랩 롱 스커트",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/601807e21ab6c50848a1354a2fa05947.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/98f89af6c16f5fdb4d566dd6fce68068.jpg",
           "raw_price": 48000,
           "member_price": 42240,
           "member_group_dc": "T",
@@ -2578,7 +2578,7 @@
           "product_no": 7942,
           "name": "바스켓 프랩 롱 스커트",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/601807e21ab6c50848a1354a2fa05947.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/98f89af6c16f5fdb4d566dd6fce68068.jpg",
           "raw_price": 48000,
           "member_price": 42240,
           "member_group_dc": "T",
@@ -5651,7 +5651,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-28T22:45:09+09:00",
+    "synced_at_kst": "2026-12-28T23:00:09+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
