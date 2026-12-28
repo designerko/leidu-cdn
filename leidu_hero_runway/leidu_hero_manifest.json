@@ -541,7 +541,6 @@
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7432_M68_dark_runway.mp4",
       "raw_price": 88000,
       "coordi_partner_nos": [
-        7361,
         7524
       ]
     },
@@ -1001,9 +1000,7 @@
       "url": "/product/detail.html?product_no=7814",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7814_M29_dark_runway.mp4?v=1795783714",
       "raw_price": 36000,
-      "coordi_partner_nos": [
-        7813
-      ]
+      "coordi_partner_nos": []
     },
     {
       "product_no": 7697,
@@ -2558,17 +2555,6 @@
       "model_id": "M68",
       "coordi_partners": [
         {
-          "product_no": 7361,
-          "name": "솝앤워터 프레 가디건",
-          "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261215/a5d7f6590e464abeb3f7df938bbb6112.jpg",
-          "raw_price": 168000,
-          "member_price": 147840,
-          "member_group_dc": "T",
-          "discount_rate": 12,
-          "url": "/product/detail.html?product_no=7361"
-        },
-        {
           "product_no": 7524,
           "name": "솝앤워터 아오 슬리브리스",
           "role_label": "INNER · TOP",
@@ -2578,38 +2564,6 @@
           "member_group_dc": "T",
           "discount_rate": 12,
           "url": "/product/detail.html?product_no=7524"
-        }
-      ]
-    },
-    "7361": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7432_M68_dark_runway.mp4",
-      "primary_product_no": 7432,
-      "primary_name": "솝앤워터 체리 팬츠",
-      "is_with_item_shared": true,
-      "brand": "SOAP & WATER",
-      "model_id": "M68",
-      "coordi_partners": [
-        {
-          "product_no": 7524,
-          "name": "솝앤워터 아오 슬리브리스",
-          "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/354f80871f2cb0e1bce4d181bb55f5a6.jpg",
-          "raw_price": 38000,
-          "member_price": 33440,
-          "member_group_dc": "T",
-          "discount_rate": 12,
-          "url": "/product/detail.html?product_no=7524"
-        },
-        {
-          "product_no": 7432,
-          "name": "솝앤워터 체리 팬츠",
-          "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/8f6855f907edada42c6706c4ecceb66f.jpg",
-          "raw_price": 88000,
-          "member_price": 77440,
-          "member_group_dc": "T",
-          "discount_rate": 12,
-          "url": "/product/detail.html?product_no=7432"
         }
       ]
     },
@@ -2621,17 +2575,6 @@
       "brand": "SOAP & WATER",
       "model_id": "M68",
       "coordi_partners": [
-        {
-          "product_no": 7361,
-          "name": "솝앤워터 프레 가디건",
-          "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261215/a5d7f6590e464abeb3f7df938bbb6112.jpg",
-          "raw_price": 168000,
-          "member_price": 147840,
-          "member_group_dc": "T",
-          "discount_rate": 12,
-          "url": "/product/detail.html?product_no=7361"
-        },
         {
           "product_no": 7432,
           "name": "솝앤워터 체리 팬츠",
@@ -4250,40 +4193,7 @@
       "is_with_item_shared": false,
       "brand": "NUESE",
       "model_id": "M29",
-      "coordi_partners": [
-        {
-          "product_no": 7813,
-          "name": "누즈 퍼머플러",
-          "role_label": "ACC",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261224/6a7f4dfb45560e903394162519fabd8c.jpg",
-          "raw_price": 49000,
-          "member_price": 43120,
-          "member_group_dc": "T",
-          "discount_rate": 12,
-          "url": "/product/detail.html?product_no=7813"
-        }
-      ]
-    },
-    "7813": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7814_M29_dark_runway.mp4?v=1795783714",
-      "primary_product_no": 7814,
-      "primary_name": "누즈 매니버튼 티셔츠",
-      "is_with_item_shared": true,
-      "brand": "NUESE",
-      "model_id": "M29",
-      "coordi_partners": [
-        {
-          "product_no": 7814,
-          "name": "누즈 매니버튼 티셔츠",
-          "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/23fd69da438cd2abd8c59bf92a35ea52.jpg",
-          "raw_price": 36000,
-          "member_price": 31680,
-          "member_group_dc": "T",
-          "discount_rate": 12,
-          "url": "/product/detail.html?product_no=7814"
-        }
-      ]
+      "coordi_partners": []
     },
     "7697": {
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7697_M27_dark_runway.mp4?v=1795783714",
@@ -5960,7 +5870,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-28T21:30:10+09:00",
+    "synced_at_kst": "2026-12-28T21:45:09+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
@@ -6029,7 +5939,7 @@
     "guard_padded_count": 0,
     "main_items_count": 29,
     "archive_items_count": 113,
-    "pdp_videos_total_count": 189,
+    "pdp_videos_total_count": 187,
     "pdp_primary_nos": [
       7036,
       7193,
@@ -6150,7 +6060,6 @@
       7180,
       7341,
       7343,
-      7361,
       7367,
       7383,
       7390,
@@ -6175,7 +6084,6 @@
       7804,
       7806,
       7808,
-      7813,
       7816,
       7819,
       7824,
