@@ -77,16 +77,6 @@
       "raw_price": 1803
     },
     {
-      "product_no": 8002,
-      "model_id": "M31",
-      "brand": "BASKET",
-      "name": "BASKET Clay 半身裙 (2色)",
-      "price": "NT$1,531",
-      "url": "/product/detail.html?product_no=8002",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8002_M31_dark_runway.mp4?v=1796251764",
-      "raw_price": 1531
-    },
-    {
       "product_no": 7975,
       "model_id": "M27",
       "brand": "ATOFF",
@@ -105,6 +95,16 @@
       "url": "/product/detail.html?product_no=7858",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7858_M46_dark_runway.mp4?v=1798015553458",
       "raw_price": 1333
+    },
+    {
+      "product_no": 8002,
+      "model_id": "M31",
+      "brand": "BASKET",
+      "name": "BASKET Clay 半身裙 (2色)",
+      "price": "NT$1,531",
+      "url": "/product/detail.html?product_no=8002",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8002_M31_dark_runway.mp4?v=1796251764",
+      "raw_price": 1531
     },
     {
       "product_no": 7972,
@@ -5980,7 +5980,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-28T11:45:09+09:00",
+    "synced_at_kst": "2026-12-28T12:00:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       8025,
@@ -5991,9 +5991,9 @@
       7823,
       7852,
       7983,
-      8002,
       7975,
       7858,
+      8002,
       7972,
       8019,
       7973,
