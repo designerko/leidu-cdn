@@ -462,7 +462,6 @@
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7432_M68_dark_runway.mp4",
       "raw_price": 2173,
       "coordi_partner_nos": [
-        7361,
         7524
       ]
     },
@@ -922,9 +921,7 @@
       "url": "/product/detail.html?product_no=7814",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7814_M29_dark_runway.mp4?v=1795783714",
       "raw_price": 889,
-      "coordi_partner_nos": [
-        7813
-      ]
+      "coordi_partner_nos": []
     },
     {
       "product_no": 7697,
@@ -1868,38 +1865,6 @@
         }
       ]
     },
-    "7361": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7432_M68_dark_runway.mp4",
-      "primary_product_no": 7432,
-      "primary_name": "SOAP & WATER Cherry 立體剪裁休閒長褲 (單色)",
-      "is_with_item_shared": true,
-      "brand": "SOAP & WATER",
-      "model_id": "M68",
-      "coordi_partners": [
-        {
-          "product_no": 7524,
-          "name": "SOAP & WATER Ao 極簡削肩背心上衣 (4色)",
-          "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261223/354f80871f2cb0e1bce4d181bb55f5a6.jpg",
-          "raw_price": 938,
-          "member_price": 892,
-          "member_group_dc": "T",
-          "discount_rate": 5,
-          "url": "/product/detail.html?product_no=7524"
-        },
-        {
-          "product_no": 7432,
-          "name": "SOAP & WATER Cherry 立體剪裁休閒長褲 (單色)",
-          "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261217/8f6855f907edada42c6706c4ecceb66f.jpg",
-          "raw_price": 2173,
-          "member_price": 2065,
-          "member_group_dc": "T",
-          "discount_rate": 5,
-          "url": "/product/detail.html?product_no=7432"
-        }
-      ]
-    },
     "7367": {
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7381_M27_dark_runway.mp4?v=1795657380",
       "primary_product_no": 7381,
@@ -2132,17 +2097,6 @@
       "model_id": "M68",
       "coordi_partners": [
         {
-          "product_no": 7361,
-          "name": "SOAP & WATER Pre 柔軟針織開襟外套 (2色)",
-          "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261215/a5d7f6590e464abeb3f7df938bbb6112.jpg",
-          "raw_price": 4149,
-          "member_price": 3942,
-          "member_group_dc": "T",
-          "discount_rate": 5,
-          "url": "/product/detail.html?product_no=7361"
-        },
-        {
           "product_no": 7524,
           "name": "SOAP & WATER Ao 極簡削肩背心上衣 (4色)",
           "role_label": "INNER · TOP",
@@ -2216,17 +2170,6 @@
       "brand": "SOAP & WATER",
       "model_id": "M68",
       "coordi_partners": [
-        {
-          "product_no": 7361,
-          "name": "SOAP & WATER Pre 柔軟針織開襟外套 (2色)",
-          "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261215/a5d7f6590e464abeb3f7df938bbb6112.jpg",
-          "raw_price": 4149,
-          "member_price": 3942,
-          "member_group_dc": "T",
-          "discount_rate": 5,
-          "url": "/product/detail.html?product_no=7361"
-        },
         {
           "product_no": 7432,
           "name": "SOAP & WATER Cherry 立體剪裁休閒長褲 (單色)",
@@ -3118,27 +3061,6 @@
         }
       ]
     },
-    "7813": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7814_M29_dark_runway.mp4?v=1795783714",
-      "primary_product_no": 7814,
-      "primary_name": "NUESE 多鈕釦T恤 (4色)",
-      "is_with_item_shared": true,
-      "brand": "NUESE",
-      "model_id": "M29",
-      "coordi_partners": [
-        {
-          "product_no": 7814,
-          "name": "NUESE 多鈕釦T恤 (4色)",
-          "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/23fd69da438cd2abd8c59bf92a35ea52.jpg",
-          "raw_price": 889,
-          "member_price": 845,
-          "member_group_dc": "T",
-          "discount_rate": 5,
-          "url": "/product/detail.html?product_no=7814"
-        }
-      ]
-    },
     "7814": {
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7814_M29_dark_runway.mp4?v=1795783714",
       "primary_product_no": 7814,
@@ -3146,19 +3068,7 @@
       "is_with_item_shared": false,
       "brand": "NUESE",
       "model_id": "M29",
-      "coordi_partners": [
-        {
-          "product_no": 7813,
-          "name": "NUESE 毛絨拼接保暖圍巾 (2色)",
-          "role_label": "ACC",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261224/6a7f4dfb45560e903394162519fabd8c.jpg",
-          "raw_price": 1210,
-          "member_price": 1150,
-          "member_group_dc": "T",
-          "discount_rate": 5,
-          "url": "/product/detail.html?product_no=7813"
-        }
-      ]
+      "coordi_partners": []
     },
     "7816": {
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7966_M29_dark_runway.mp4?v=1795819686",
@@ -5881,7 +5791,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-28T21:30:10+09:00",
+    "synced_at_kst": "2026-12-28T21:45:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       8025,
@@ -5950,7 +5860,7 @@
     "guard_padded_count": 0,
     "main_items_count": 24,
     "archive_items_count": 113,
-    "pdp_videos_total_count": 189,
+    "pdp_videos_total_count": 187,
     "pdp_primary_nos": [
       7036,
       7193,
@@ -6071,7 +5981,6 @@
       7180,
       7341,
       7343,
-      7361,
       7367,
       7383,
       7390,
@@ -6096,7 +6005,6 @@
       7804,
       7806,
       7808,
-      7813,
       7816,
       7819,
       7824,
