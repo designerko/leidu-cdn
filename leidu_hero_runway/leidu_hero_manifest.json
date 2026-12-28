@@ -2966,7 +2966,7 @@
           "product_no": 7912,
           "name": "바스켓 리프 맨투맨",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261227/a88847fb18db99518669f5b4adddadf5.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/41bf98c4309ae2f2f3cc61a7999116e9.jpg",
           "raw_price": 56000,
           "member_price": 49280,
           "member_group_dc": "T",
@@ -2998,7 +2998,7 @@
           "product_no": 7912,
           "name": "바스켓 리프 맨투맨",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261227/a88847fb18db99518669f5b4adddadf5.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/41bf98c4309ae2f2f3cc61a7999116e9.jpg",
           "raw_price": 56000,
           "member_price": 49280,
           "member_group_dc": "T",
@@ -3297,7 +3297,7 @@
           "product_no": 7519,
           "name": "브런치 코니 조거 팬츠",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261225/f29bbf357e003670277575f25f181608.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/c431ce9cecac7acdbd0db8756753a2e3.jpg",
           "raw_price": 75000,
           "member_price": 66000,
           "member_group_dc": "T",
@@ -6059,7 +6059,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-28T13:00:11+09:00",
+    "synced_at_kst": "2026-12-28T13:15:09+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
