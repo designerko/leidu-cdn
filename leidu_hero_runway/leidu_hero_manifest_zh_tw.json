@@ -448,8 +448,7 @@
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7335_M27_dark_runway.mp4",
       "raw_price": 1259,
       "coordi_partner_nos": [
-        7341,
-        7343
+        7341
       ]
     },
     {
@@ -738,9 +737,7 @@
       "url": "/product/detail.html?product_no=7963",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7963_M72_dark_runway.mp4?v=1795657380",
       "raw_price": 1926,
-      "coordi_partner_nos": [
-        7960
-      ]
+      "coordi_partner_nos": []
     },
     {
       "product_no": 7950,
@@ -933,7 +930,6 @@
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7697_M27_dark_runway.mp4?v=1795783714",
       "raw_price": 1926,
       "coordi_partner_nos": [
-        7343,
         7695,
         7699
       ]
@@ -1776,17 +1772,6 @@
           "member_group_dc": "T",
           "discount_rate": 5,
           "url": "/product/detail.html?product_no=7341"
-        },
-        {
-          "product_no": 7343,
-          "name": "ATOFF More 俐落垂墜西裝寬褲 (2色)",
-          "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261227/8ba9c7d8190461a86859b7cd2bf1c350.jpg",
-          "raw_price": 1778,
-          "member_price": 1690,
-          "member_group_dc": "T",
-          "discount_rate": 5,
-          "url": "/product/detail.html?product_no=7343"
         }
       ]
     },
@@ -1808,60 +1793,6 @@
           "member_group_dc": "T",
           "discount_rate": 5,
           "url": "/product/detail.html?product_no=7335"
-        },
-        {
-          "product_no": 7343,
-          "name": "ATOFF More 俐落垂墜西裝寬褲 (2色)",
-          "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261227/8ba9c7d8190461a86859b7cd2bf1c350.jpg",
-          "raw_price": 1778,
-          "member_price": 1690,
-          "member_group_dc": "T",
-          "discount_rate": 5,
-          "url": "/product/detail.html?product_no=7343"
-        }
-      ]
-    },
-    "7343": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7697_M27_dark_runway.mp4?v=1795783714",
-      "primary_product_no": 7697,
-      "primary_name": "ATOFF Rye 抽繩鬆緊氣質襯衫 (3色)",
-      "is_with_item_shared": true,
-      "brand": "ATOFF",
-      "model_id": "M27",
-      "coordi_partners": [
-        {
-          "product_no": 7699,
-          "name": "ATOFF 狐狸毛背心 (2色)",
-          "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/a89a2e1c4251417cfe636a13433858d8.jpg",
-          "raw_price": 2716,
-          "member_price": 2581,
-          "member_group_dc": "T",
-          "discount_rate": 5,
-          "url": "/product/detail.html?product_no=7699"
-        },
-        {
-          "product_no": 7697,
-          "name": "ATOFF Rye 抽繩鬆緊氣質襯衫 (3色)",
-          "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261215/1d7f84b4f640633a8b5eb866acc1d75c.jpg",
-          "raw_price": 1926,
-          "member_price": 1830,
-          "member_group_dc": "T",
-          "discount_rate": 5,
-          "url": "/product/detail.html?product_no=7697"
-        },
-        {
-          "product_no": 7695,
-          "name": "ATOFF Bound 氣質優雅半身裙 (2色)",
-          "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/a58e8d3c94729290f9a370a2b309b681.jpg",
-          "raw_price": 1383,
-          "member_price": 1314,
-          "member_group_dc": "T",
-          "discount_rate": 5,
-          "url": "/product/detail.html?product_no=7695"
         }
       ]
     },
@@ -2274,17 +2205,6 @@
           "member_group_dc": "T",
           "discount_rate": 5,
           "url": "/product/detail.html?product_no=7697"
-        },
-        {
-          "product_no": 7343,
-          "name": "ATOFF More 俐落垂墜西裝寬褲 (2色)",
-          "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261227/8ba9c7d8190461a86859b7cd2bf1c350.jpg",
-          "raw_price": 1778,
-          "member_price": 1690,
-          "member_group_dc": "T",
-          "discount_rate": 5,
-          "url": "/product/detail.html?product_no=7343"
         }
       ]
     },
@@ -2329,17 +2249,6 @@
           "url": "/product/detail.html?product_no=7699"
         },
         {
-          "product_no": 7343,
-          "name": "ATOFF More 俐落垂墜西裝寬褲 (2色)",
-          "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261227/8ba9c7d8190461a86859b7cd2bf1c350.jpg",
-          "raw_price": 1778,
-          "member_price": 1690,
-          "member_group_dc": "T",
-          "discount_rate": 5,
-          "url": "/product/detail.html?product_no=7343"
-        },
-        {
           "product_no": 7695,
           "name": "ATOFF Bound 氣質優雅半身裙 (2色)",
           "role_label": "BOTTOM",
@@ -2370,17 +2279,6 @@
           "member_group_dc": "T",
           "discount_rate": 5,
           "url": "/product/detail.html?product_no=7697"
-        },
-        {
-          "product_no": 7343,
-          "name": "ATOFF More 俐落垂墜西裝寬褲 (2色)",
-          "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261227/8ba9c7d8190461a86859b7cd2bf1c350.jpg",
-          "raw_price": 1778,
-          "member_price": 1690,
-          "member_group_dc": "T",
-          "discount_rate": 5,
-          "url": "/product/detail.html?product_no=7343"
         },
         {
           "product_no": 7695,
@@ -3155,7 +3053,7 @@
           "product_no": 7852,
           "name": "BRUNCH Low 燈芯絨褲 (3色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/5281764e9baed8c241e356242b2ca50b.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/64351d56093bbcf4815eafdd467b09d1.jpg",
           "raw_price": 1803,
           "member_price": 1713,
           "member_group_dc": "T",
@@ -3208,7 +3106,7 @@
           "product_no": 7858,
           "name": "BRUNCH 個性條紋T恤 (3色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/7df63cbc14985ba2ea501b9dc50ff6ef.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/5b9c44874a74c8b9b22666555fc04c17.jpg",
           "raw_price": 1333,
           "member_price": 1267,
           "member_group_dc": "T",
@@ -3291,7 +3189,7 @@
           "product_no": 7942,
           "name": "BASKET Prep 長裙 (2色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/30fb02834c734da55735f6a77d297883.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/9e8d971ad03b3c45f0c9b0c665c35058.jpg",
           "raw_price": 1185,
           "member_price": 1126,
           "member_group_dc": "T",
@@ -3321,7 +3219,7 @@
           "product_no": 7842,
           "name": "ATOFF Flip 質感剪裁保暖刷毛外套 (2色)",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/efc51664756a50d13652f07600e6436e.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/a491adca25746b19f4e617c12c5599f1.jpg",
           "raw_price": 1778,
           "member_price": 1690,
           "member_group_dc": "T",
@@ -3456,7 +3354,7 @@
           "product_no": 7852,
           "name": "BRUNCH Low 燈芯絨褲 (3色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/5281764e9baed8c241e356242b2ca50b.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/64351d56093bbcf4815eafdd467b09d1.jpg",
           "raw_price": 1803,
           "member_price": 1713,
           "member_group_dc": "T",
@@ -3887,7 +3785,7 @@
           "product_no": 7825,
           "name": "BRUNCH 插肩袖T恤 (3色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261227/2c5df92e6abfce5f566646dda82fcb20.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/77b26e2850476e67bc96afd9b682759c.jpg",
           "raw_price": 1408,
           "member_price": 1338,
           "member_group_dc": "T",
@@ -4001,7 +3899,7 @@
           "product_no": 7852,
           "name": "BRUNCH Low 燈芯絨褲 (3色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/5281764e9baed8c241e356242b2ca50b.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/64351d56093bbcf4815eafdd467b09d1.jpg",
           "raw_price": 1803,
           "member_price": 1713,
           "member_group_dc": "T",
@@ -4494,7 +4392,7 @@
           "product_no": 7825,
           "name": "BRUNCH 插肩袖T恤 (3色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261227/2c5df92e6abfce5f566646dda82fcb20.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/77b26e2850476e67bc96afd9b682759c.jpg",
           "raw_price": 1408,
           "member_price": 1338,
           "member_group_dc": "T",
@@ -4706,7 +4604,7 @@
           "product_no": 7942,
           "name": "BASKET Prep 長裙 (2色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/30fb02834c734da55735f6a77d297883.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/9e8d971ad03b3c45f0c9b0c665c35058.jpg",
           "raw_price": 1185,
           "member_price": 1126,
           "member_group_dc": "T",
@@ -4842,7 +4740,7 @@
           "product_no": 7983,
           "name": "BRUNCH Nova V領針織上衣 (5色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/69ab50ee887820f8d606753567c8eb22.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/892ae2fa2b0429d983d24d7a27ebe679.jpg",
           "raw_price": 2272,
           "member_price": 2159,
           "member_group_dc": "T",
@@ -4952,27 +4850,6 @@
       "model_id": "M72",
       "coordi_partners": []
     },
-    "7960": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7963_M72_dark_runway.mp4?v=1795657380",
-      "primary_product_no": 7963,
-      "primary_name": "UNDERSON Lua 舒適垂墜棉質寬褲 (2色)",
-      "is_with_item_shared": true,
-      "brand": "UNDERSON",
-      "model_id": "M72",
-      "coordi_partners": [
-        {
-          "product_no": 7963,
-          "name": "UNDERSON Lua 舒適垂墜棉質寬褲 (2色)",
-          "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261218/32a76409893971e1487a2e070efeda91.jpg",
-          "raw_price": 1926,
-          "member_price": 1830,
-          "member_group_dc": "T",
-          "discount_rate": 5,
-          "url": "/product/detail.html?product_no=7963"
-        }
-      ]
-    },
     "7961": {
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7962_M72_dark_runway.mp4?v=1796176493",
       "primary_product_no": 7962,
@@ -5022,19 +4899,7 @@
       "is_with_item_shared": false,
       "brand": "UNDERSON",
       "model_id": "M72",
-      "coordi_partners": [
-        {
-          "product_no": 7960,
-          "name": "UNDERSON Deep V領寬鬆連帽上衣 (2色)",
-          "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/f0ee6913401e0f9811dc8f0f80b19f6f.jpg",
-          "raw_price": 1655,
-          "member_price": 1573,
-          "member_group_dc": "T",
-          "discount_rate": 5,
-          "url": "/product/detail.html?product_no=7960"
-        }
-      ]
+      "coordi_partners": []
     },
     "7964": {
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7964_M25_dark_runway.mp4?v=1795657380",
@@ -5347,7 +5212,7 @@
           "product_no": 7983,
           "name": "BRUNCH Nova V領針織上衣 (5色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/69ab50ee887820f8d606753567c8eb22.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/892ae2fa2b0429d983d24d7a27ebe679.jpg",
           "raw_price": 2272,
           "member_price": 2159,
           "member_group_dc": "T",
@@ -5645,7 +5510,7 @@
           "product_no": 8007,
           "name": "BASKET Pepper 高領T恤 (2色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/5b93f34696672dca109345aad0b14472.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/c301d008c645460f33fb619ad49284d2.jpg",
           "raw_price": 790,
           "member_price": 751,
           "member_group_dc": "T",
@@ -5791,7 +5656,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-28T21:45:09+09:00",
+    "synced_at_kst": "2026-12-28T22:00:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       8025,
@@ -5860,7 +5725,7 @@
     "guard_padded_count": 0,
     "main_items_count": 24,
     "archive_items_count": 113,
-    "pdp_videos_total_count": 187,
+    "pdp_videos_total_count": 185,
     "pdp_primary_nos": [
       7036,
       7193,
@@ -5980,7 +5845,6 @@
       7115,
       7180,
       7341,
-      7343,
       7367,
       7383,
       7390,
@@ -6040,7 +5904,6 @@
       7945,
       7951,
       7956,
-      7960,
       7961,
       7970,
       7973,
