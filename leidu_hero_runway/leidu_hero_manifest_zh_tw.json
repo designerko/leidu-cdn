@@ -37,16 +37,6 @@
       "raw_price": 1383
     },
     {
-      "product_no": 7969,
-      "model_id": "M25",
-      "brand": "LAKE",
-      "name": "LAKE 艾蕾褲款 (4色)",
-      "price": "NT$1,284",
-      "url": "/product/detail.html?product_no=7969",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7969_M25_dark_runway.mp4?v=1795661484",
-      "raw_price": 1284
-    },
-    {
       "product_no": 8007,
       "model_id": "M31",
       "brand": "BASKET",
@@ -65,6 +55,16 @@
       "url": "/product/detail.html?product_no=7823",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7823_M25_dark_runway.mp4",
       "raw_price": 1333
+    },
+    {
+      "product_no": 7969,
+      "model_id": "M25",
+      "brand": "LAKE",
+      "name": "LAKE 艾蕾褲款 (4色)",
+      "price": "NT$1,284",
+      "url": "/product/detail.html?product_no=7969",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7969_M25_dark_runway.mp4?v=1795661484",
+      "raw_price": 1284
     },
     {
       "product_no": 7852,
@@ -501,7 +501,6 @@
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7942_M31_dark_runway.mp4",
       "raw_price": 1185,
       "coordi_partner_nos": [
-        7943,
         7941
       ]
     },
@@ -1143,7 +1142,6 @@
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8007_M31_dark_runway.mp4?v=1798015553458",
       "raw_price": 790,
       "coordi_partner_nos": [
-        8008,
         8001
       ]
     },
@@ -4825,49 +4823,6 @@
           "member_group_dc": "T",
           "discount_rate": 5,
           "url": "/product/detail.html?product_no=7941"
-        },
-        {
-          "product_no": 7943,
-          "name": "BASKET And 質感環保皮草背心 (單色)",
-          "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261227/f50ff11bf6db501ed70d593b9b83fd65.jpg",
-          "raw_price": 5334,
-          "member_price": 5068,
-          "member_group_dc": "T",
-          "discount_rate": 5,
-          "url": "/product/detail.html?product_no=7943"
-        }
-      ]
-    },
-    "7943": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7942_M31_dark_runway.mp4",
-      "primary_product_no": 7942,
-      "primary_name": "BASKET Prep 長裙 (2色)",
-      "is_with_item_shared": true,
-      "brand": "BASKET",
-      "model_id": "M31",
-      "coordi_partners": [
-        {
-          "product_no": 7941,
-          "name": "BASKET All-Day 輕奢柔軟環保皮草外套 (2色)",
-          "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261222/72725b8d6f9e76da0e811a7a7af7154b.jpg",
-          "raw_price": 6667,
-          "member_price": 6334,
-          "member_group_dc": "T",
-          "discount_rate": 5,
-          "url": "/product/detail.html?product_no=7941"
-        },
-        {
-          "product_no": 7942,
-          "name": "BASKET Prep 長裙 (2色)",
-          "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/bd463279fcb7a0747a34878ceca3c229.jpg",
-          "raw_price": 1185,
-          "member_price": 1126,
-          "member_group_dc": "T",
-          "discount_rate": 5,
-          "url": "/product/detail.html?product_no=7942"
         }
       ]
     },
@@ -5777,17 +5732,6 @@
       "model_id": "M31",
       "coordi_partners": [
         {
-          "product_no": 8008,
-          "name": "BASKET Bay 羊羔絨背心 (1色)",
-          "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/22e848f79415b5cd1f86eab6e4d7729d.jpg",
-          "raw_price": 2716,
-          "member_price": 2581,
-          "member_group_dc": "T",
-          "discount_rate": 5,
-          "url": "/product/detail.html?product_no=8008"
-        },
-        {
           "product_no": 8007,
           "name": "BASKET Pepper 高領T恤 (2色)",
           "role_label": "INNER · TOP",
@@ -5836,53 +5780,10 @@
       "model_id": "M31",
       "coordi_partners": [
         {
-          "product_no": 8008,
-          "name": "BASKET Bay 羊羔絨背心 (1色)",
-          "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/22e848f79415b5cd1f86eab6e4d7729d.jpg",
-          "raw_price": 2716,
-          "member_price": 2581,
-          "member_group_dc": "T",
-          "discount_rate": 5,
-          "url": "/product/detail.html?product_no=8008"
-        },
-        {
           "product_no": 8001,
           "name": "BASKET Pony 絲絨褲 (3色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261227/4d15b3a4d84b11575d2fb85f996383c4.jpg",
-          "raw_price": 1531,
-          "member_price": 1455,
-          "member_group_dc": "T",
-          "discount_rate": 5,
-          "url": "/product/detail.html?product_no=8001"
-        }
-      ]
-    },
-    "8008": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8007_M31_dark_runway.mp4?v=1798015553458",
-      "primary_product_no": 8007,
-      "primary_name": "BASKET Pepper 高領T恤 (2色)",
-      "is_with_item_shared": true,
-      "brand": "BASKET",
-      "model_id": "M31",
-      "coordi_partners": [
-        {
-          "product_no": 8007,
-          "name": "BASKET Pepper 高領T恤 (2色)",
-          "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/acffc97bc7119b8defb414b41a4c614f.jpg",
-          "raw_price": 790,
-          "member_price": 751,
-          "member_group_dc": "T",
-          "discount_rate": 5,
-          "url": "/product/detail.html?product_no=8007"
-        },
-        {
-          "product_no": 8001,
-          "name": "BASKET Pony 絲絨褲 (3色)",
-          "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261227/4d15b3a4d84b11575d2fb85f996383c4.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/9324dbab87e4f2303897b26345bb7db4.jpg",
           "raw_price": 1531,
           "member_price": 1455,
           "member_group_dc": "T",
@@ -5980,18 +5881,18 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-28T13:45:08+09:00",
+    "synced_at_kst": "2026-12-28T14:00:10+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       8025,
       7962,
       7912,
-      7969,
       8007,
       7823,
+      7969,
       7852,
-      7983,
       7975,
+      7983,
       7858,
       8002,
       7972,
@@ -6049,7 +5950,7 @@
     "guard_padded_count": 0,
     "main_items_count": 24,
     "archive_items_count": 113,
-    "pdp_videos_total_count": 191,
+    "pdp_videos_total_count": 189,
     "pdp_primary_nos": [
       7036,
       7193,
@@ -6227,7 +6128,6 @@
       7925,
       7931,
       7940,
-      7943,
       7944,
       7945,
       7951,
@@ -6242,7 +6142,6 @@
       7998,
       7999,
       8001,
-      8008,
       8018
     ]
   },
