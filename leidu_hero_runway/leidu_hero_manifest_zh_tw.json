@@ -97,6 +97,16 @@
       "raw_price": 1531
     },
     {
+      "product_no": 7858,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 個性條紋T恤 (3色)",
+      "price": "NT$1,333",
+      "url": "/product/detail.html?product_no=7858",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7858_M46_dark_runway.mp4?v=1798015553458",
+      "raw_price": 1333
+    },
+    {
       "product_no": 7972,
       "model_id": "M27",
       "brand": "ATOFF",
@@ -115,16 +125,6 @@
       "url": "/product/detail.html?product_no=8019",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8019_M68_dark_runway.mp4?v=1798015553458",
       "raw_price": 2321
-    },
-    {
-      "product_no": 7858,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 個性條紋T恤 (3色)",
-      "price": "NT$1,333",
-      "url": "/product/detail.html?product_no=7858",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7858_M46_dark_runway.mp4?v=1798015553458",
-      "raw_price": 1333
     },
     {
       "product_no": 7988,
@@ -217,6 +217,16 @@
       "raw_price": 1087
     },
     {
+      "product_no": 7974,
+      "model_id": "M27",
+      "brand": "ATOFF",
+      "name": "ATOFF 復古絲絨百搭窄版領巾 (單色)",
+      "price": "NT$988",
+      "url": "/product/detail.html?product_no=7974",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7974_M27_dark_runway.mp4?v=1795657380",
+      "raw_price": 988
+    },
+    {
       "product_no": 8021,
       "model_id": "M68",
       "brand": "SOAP & WATER",
@@ -235,16 +245,6 @@
       "url": "/product/detail.html?product_no=7954",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7954_M68_dark_runway.mp4?v=1797215209436",
       "raw_price": 1580
-    },
-    {
-      "product_no": 7974,
-      "model_id": "M27",
-      "brand": "ATOFF",
-      "name": "ATOFF 復古絲絨百搭窄版領巾 (單色)",
-      "price": "NT$988",
-      "url": "/product/detail.html?product_no=7974",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7974_M27_dark_runway.mp4?v=1795657380",
-      "raw_price": 988
     }
   ],
   "banners": [
@@ -2683,7 +2683,7 @@
           "product_no": 7760,
           "name": "SOAP & WATER Orchard 手工羊毛長版大衣 (2色)",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/68ec07247f311949e71038cf3625de67.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/72aa8d7d5d9791fe98b48cbf9fdb3fb8.jpg",
           "raw_price": 8692,
           "member_price": 8258,
           "member_group_dc": "T",
@@ -3381,7 +3381,7 @@
           "product_no": 7942,
           "name": "BASKET Prep 長裙 (2色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/bd463279fcb7a0747a34878ceca3c229.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/30fb02834c734da55735f6a77d297883.jpg",
           "raw_price": 1185,
           "member_price": 1126,
           "member_group_dc": "T",
@@ -4796,7 +4796,7 @@
           "product_no": 7942,
           "name": "BASKET Prep 長裙 (2色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/bd463279fcb7a0747a34878ceca3c229.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/30fb02834c734da55735f6a77d297883.jpg",
           "raw_price": 1185,
           "member_price": 1126,
           "member_group_dc": "T",
@@ -5282,7 +5282,7 @@
           "product_no": 7975,
           "name": "ATOFF Tory 內刷毛保暖圓領T恤 (4色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/169a36ab402c5bf94721710716107584.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/9d107825c0f73bd7c82b16e529e62341.jpg",
           "raw_price": 864,
           "member_price": 821,
           "member_group_dc": "T",
@@ -5366,7 +5366,7 @@
           "product_no": 7980,
           "name": "LONDONFLAT 雪花絨感搖粒絨休閒長褲 (2色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/66509db2e93d2b08e8bf0580d16ef562.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/c2785596af14f0a5db90a4b6c222015c.jpg",
           "raw_price": 2173,
           "member_price": 2065,
           "member_group_dc": "T",
@@ -5735,7 +5735,7 @@
           "product_no": 8007,
           "name": "BASKET Pepper 高領T恤 (2色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/acffc97bc7119b8defb414b41a4c614f.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/0f56b0fd5838979faca7db976c1266b0.jpg",
           "raw_price": 790,
           "member_price": 751,
           "member_group_dc": "T",
@@ -5783,7 +5783,7 @@
           "product_no": 8001,
           "name": "BASKET Pony 絲絨褲 (3色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/9324dbab87e4f2303897b26345bb7db4.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/4951eaac57a3f094ac554bd458ee94e2.jpg",
           "raw_price": 1531,
           "member_price": 1455,
           "member_group_dc": "T",
@@ -5881,7 +5881,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-28T15:45:09+09:00",
+    "synced_at_kst": "2026-12-28T16:00:10+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       8025,
@@ -5894,10 +5894,10 @@
       7975,
       7983,
       8002,
+      7858,
       7973,
       7972,
       8019,
-      7858,
       7988,
       8000,
       7519,
