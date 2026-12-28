@@ -127,6 +127,16 @@
       "raw_price": 1852
     },
     {
+      "product_no": 7988,
+      "model_id": "M25",
+      "brand": "LAKE",
+      "name": "LAKE Luna T恤 (6色)",
+      "price": "NT$1,012",
+      "url": "/product/detail.html?product_no=7988",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7988_M25_dark_runway.mp4?v=1798015553458",
+      "raw_price": 1012
+    },
+    {
       "product_no": 8000,
       "model_id": "M27",
       "brand": "ATOFF",
@@ -145,16 +155,6 @@
       "url": "/product/detail.html?product_no=8019",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8019_M68_dark_runway.mp4?v=1798015553458",
       "raw_price": 2321
-    },
-    {
-      "product_no": 7988,
-      "model_id": "M25",
-      "brand": "LAKE",
-      "name": "LAKE Luna T恤 (6色)",
-      "price": "NT$1,012",
-      "url": "/product/detail.html?product_no=7988",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7988_M25_dark_runway.mp4?v=1798015553458",
-      "raw_price": 1012
     },
     {
       "product_no": 8005,
@@ -5881,7 +5881,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-28T14:30:09+09:00",
+    "synced_at_kst": "2026-12-28T14:45:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       8025,
@@ -5898,9 +5898,9 @@
       7972,
       7973,
       7519,
+      7988,
       8000,
       8019,
-      7988,
       8005,
       7424,
       7335,
