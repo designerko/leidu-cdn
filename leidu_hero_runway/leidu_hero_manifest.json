@@ -527,8 +527,7 @@
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7335_M27_dark_runway.mp4",
       "raw_price": 51000,
       "coordi_partner_nos": [
-        7341,
-        7343
+        7341
       ]
     },
     {
@@ -817,9 +816,7 @@
       "url": "/product/detail.html?product_no=7963",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7963_M72_dark_runway.mp4?v=1795657380",
       "raw_price": 78000,
-      "coordi_partner_nos": [
-        7960
-      ]
+      "coordi_partner_nos": []
     },
     {
       "product_no": 7950,
@@ -1012,7 +1009,6 @@
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7697_M27_dark_runway.mp4?v=1795783714",
       "raw_price": 78000,
       "coordi_partner_nos": [
-        7343,
         7695,
         7699
       ]
@@ -1839,7 +1835,7 @@
           "product_no": 7842,
           "name": "어토프 플립후리스",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/efc51664756a50d13652f07600e6436e.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/a491adca25746b19f4e617c12c5599f1.jpg",
           "raw_price": 72000,
           "member_price": 63360,
           "member_group_dc": "T",
@@ -2290,17 +2286,6 @@
           "url": "/product/detail.html?product_no=7697"
         },
         {
-          "product_no": 7343,
-          "name": "어토프 모어 슬랙스",
-          "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261227/8ba9c7d8190461a86859b7cd2bf1c350.jpg",
-          "raw_price": 72000,
-          "member_price": 63360,
-          "member_group_dc": "T",
-          "discount_rate": 12,
-          "url": "/product/detail.html?product_no=7343"
-        },
-        {
           "product_no": 7695,
           "name": "어토프 바운드 스커트",
           "role_label": "BOTTOM",
@@ -2457,17 +2442,6 @@
           "member_group_dc": "T",
           "discount_rate": 12,
           "url": "/product/detail.html?product_no=7341"
-        },
-        {
-          "product_no": 7343,
-          "name": "어토프 모어 슬랙스",
-          "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261227/8ba9c7d8190461a86859b7cd2bf1c350.jpg",
-          "raw_price": 72000,
-          "member_price": 63360,
-          "member_group_dc": "T",
-          "discount_rate": 12,
-          "url": "/product/detail.html?product_no=7343"
         }
       ]
     },
@@ -2489,60 +2463,6 @@
           "member_group_dc": "T",
           "discount_rate": 12,
           "url": "/product/detail.html?product_no=7335"
-        },
-        {
-          "product_no": 7343,
-          "name": "어토프 모어 슬랙스",
-          "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261227/8ba9c7d8190461a86859b7cd2bf1c350.jpg",
-          "raw_price": 72000,
-          "member_price": 63360,
-          "member_group_dc": "T",
-          "discount_rate": 12,
-          "url": "/product/detail.html?product_no=7343"
-        }
-      ]
-    },
-    "7343": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7697_M27_dark_runway.mp4?v=1795783714",
-      "primary_product_no": 7697,
-      "primary_name": "어토프 라이스트링 블라우스",
-      "is_with_item_shared": true,
-      "brand": "ATOFF",
-      "model_id": "M27",
-      "coordi_partners": [
-        {
-          "product_no": 7699,
-          "name": "어토프 폭스퍼베스트",
-          "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/a89a2e1c4251417cfe636a13433858d8.jpg",
-          "raw_price": 110000,
-          "member_price": 96800,
-          "member_group_dc": "T",
-          "discount_rate": 12,
-          "url": "/product/detail.html?product_no=7699"
-        },
-        {
-          "product_no": 7697,
-          "name": "어토프 라이스트링 블라우스",
-          "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261215/1d7f84b4f640633a8b5eb866acc1d75c.jpg",
-          "raw_price": 78000,
-          "member_price": 68640,
-          "member_group_dc": "T",
-          "discount_rate": 12,
-          "url": "/product/detail.html?product_no=7697"
-        },
-        {
-          "product_no": 7695,
-          "name": "어토프 바운드 스커트",
-          "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/a58e8d3c94729290f9a370a2b309b681.jpg",
-          "raw_price": 56000,
-          "member_price": 49280,
-          "member_group_dc": "T",
-          "discount_rate": 12,
-          "url": "/product/detail.html?product_no=7695"
         }
       ]
     },
@@ -2611,7 +2531,7 @@
           "product_no": 7942,
           "name": "바스켓 프랩 롱 스커트",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/30fb02834c734da55735f6a77d297883.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/9e8d971ad03b3c45f0c9b0c665c35058.jpg",
           "raw_price": 48000,
           "member_price": 42240,
           "member_group_dc": "T",
@@ -2664,7 +2584,7 @@
           "product_no": 7942,
           "name": "바스켓 프랩 롱 스커트",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/30fb02834c734da55735f6a77d297883.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/9e8d971ad03b3c45f0c9b0c665c35058.jpg",
           "raw_price": 48000,
           "member_price": 42240,
           "member_group_dc": "T",
@@ -3706,40 +3626,7 @@
       "is_with_item_shared": false,
       "brand": "UNDERSON",
       "model_id": "M72",
-      "coordi_partners": [
-        {
-          "product_no": 7960,
-          "name": "언더슨 딥 브이 후드",
-          "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/f0ee6913401e0f9811dc8f0f80b19f6f.jpg",
-          "raw_price": 67000,
-          "member_price": 58960,
-          "member_group_dc": "T",
-          "discount_rate": 12,
-          "url": "/product/detail.html?product_no=7960"
-        }
-      ]
-    },
-    "7960": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7963_M72_dark_runway.mp4?v=1795657380",
-      "primary_product_no": 7963,
-      "primary_name": "언더슨 루아스웻 팬츠",
-      "is_with_item_shared": true,
-      "brand": "UNDERSON",
-      "model_id": "M72",
-      "coordi_partners": [
-        {
-          "product_no": 7963,
-          "name": "언더슨 루아스웻 팬츠",
-          "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261218/32a76409893971e1487a2e070efeda91.jpg",
-          "raw_price": 78000,
-          "member_price": 68640,
-          "member_group_dc": "T",
-          "discount_rate": 12,
-          "url": "/product/detail.html?product_no=7963"
-        }
-      ]
+      "coordi_partners": []
     },
     "7950": {
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7950_M68_dark_runway.mp4?v=1795657380",
@@ -4040,7 +3927,7 @@
           "product_no": 7852,
           "name": "브런치 로우 골덴 팬츠",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/5281764e9baed8c241e356242b2ca50b.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/64351d56093bbcf4815eafdd467b09d1.jpg",
           "raw_price": 73000,
           "member_price": 64240,
           "member_group_dc": "T",
@@ -4083,7 +3970,7 @@
           "product_no": 7852,
           "name": "브런치 로우 골덴 팬츠",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/5281764e9baed8c241e356242b2ca50b.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/64351d56093bbcf4815eafdd467b09d1.jpg",
           "raw_price": 73000,
           "member_price": 64240,
           "member_group_dc": "T",
@@ -4126,7 +4013,7 @@
           "product_no": 7852,
           "name": "브런치 로우 골덴 팬츠",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/5281764e9baed8c241e356242b2ca50b.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/64351d56093bbcf4815eafdd467b09d1.jpg",
           "raw_price": 73000,
           "member_price": 64240,
           "member_group_dc": "T",
@@ -4215,17 +4102,6 @@
           "url": "/product/detail.html?product_no=7699"
         },
         {
-          "product_no": 7343,
-          "name": "어토프 모어 슬랙스",
-          "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261227/8ba9c7d8190461a86859b7cd2bf1c350.jpg",
-          "raw_price": 72000,
-          "member_price": 63360,
-          "member_group_dc": "T",
-          "discount_rate": 12,
-          "url": "/product/detail.html?product_no=7343"
-        },
-        {
           "product_no": 7695,
           "name": "어토프 바운드 스커트",
           "role_label": "BOTTOM",
@@ -4267,17 +4143,6 @@
           "member_group_dc": "T",
           "discount_rate": 12,
           "url": "/product/detail.html?product_no=7697"
-        },
-        {
-          "product_no": 7343,
-          "name": "어토프 모어 슬랙스",
-          "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261227/8ba9c7d8190461a86859b7cd2bf1c350.jpg",
-          "raw_price": 72000,
-          "member_price": 63360,
-          "member_group_dc": "T",
-          "discount_rate": 12,
-          "url": "/product/detail.html?product_no=7343"
         }
       ]
     },
@@ -4563,7 +4428,7 @@
           "product_no": 7825,
           "name": "브런치 래글런 티셔츠",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261227/2c5df92e6abfce5f566646dda82fcb20.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/77b26e2850476e67bc96afd9b682759c.jpg",
           "raw_price": 57000,
           "member_price": 50160,
           "member_group_dc": "T",
@@ -4595,7 +4460,7 @@
           "product_no": 7825,
           "name": "브런치 래글런 티셔츠",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261227/2c5df92e6abfce5f566646dda82fcb20.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/77b26e2850476e67bc96afd9b682759c.jpg",
           "raw_price": 57000,
           "member_price": 50160,
           "member_group_dc": "T",
@@ -4680,7 +4545,7 @@
           "product_no": 7858,
           "name": "브런치 엣지 스트라이프 티셔츠",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/7df63cbc14985ba2ea501b9dc50ff6ef.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/5b9c44874a74c8b9b22666555fc04c17.jpg",
           "raw_price": 54000,
           "member_price": 47520,
           "member_group_dc": "T",
@@ -4754,7 +4619,7 @@
           "product_no": 7983,
           "name": "브런치 노바 V넥 니트",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/69ab50ee887820f8d606753567c8eb22.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/892ae2fa2b0429d983d24d7a27ebe679.jpg",
           "raw_price": 92000,
           "member_price": 80960,
           "member_group_dc": "T",
@@ -4775,7 +4640,7 @@
           "product_no": 7983,
           "name": "브런치 노바 V넥 니트",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/69ab50ee887820f8d606753567c8eb22.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/892ae2fa2b0429d983d24d7a27ebe679.jpg",
           "raw_price": 92000,
           "member_price": 80960,
           "member_group_dc": "T",
@@ -4869,7 +4734,7 @@
           "product_no": 8007,
           "name": "바스켓 페퍼 폴라 티셔츠",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/5b93f34696672dca109345aad0b14472.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/c301d008c645460f33fb619ad49284d2.jpg",
           "raw_price": 32000,
           "member_price": 28160,
           "member_group_dc": "T",
@@ -5870,7 +5735,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-28T21:45:09+09:00",
+    "synced_at_kst": "2026-12-28T22:00:09+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
@@ -5939,7 +5804,7 @@
     "guard_padded_count": 0,
     "main_items_count": 29,
     "archive_items_count": 113,
-    "pdp_videos_total_count": 187,
+    "pdp_videos_total_count": 185,
     "pdp_primary_nos": [
       7036,
       7193,
@@ -6059,7 +5924,6 @@
       7115,
       7180,
       7341,
-      7343,
       7367,
       7383,
       7390,
@@ -6119,7 +5983,6 @@
       7945,
       7951,
       7956,
-      7960,
       7961,
       7970,
       7973,
