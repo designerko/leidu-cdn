@@ -27,16 +27,6 @@
       "raw_price": 1087
     },
     {
-      "product_no": 7912,
-      "model_id": "M31",
-      "brand": "BASKET",
-      "name": "BASKET 葉子大學T (3色)",
-      "price": "NT$1,383",
-      "url": "/product/detail.html?product_no=7912",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7912_M31_dark_runway.mp4?v=1796176044",
-      "raw_price": 1383
-    },
-    {
       "product_no": 7823,
       "model_id": "M25",
       "brand": "LAKE",
@@ -45,6 +35,16 @@
       "url": "/product/detail.html?product_no=7823",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7823_M25_dark_runway.mp4",
       "raw_price": 1333
+    },
+    {
+      "product_no": 7912,
+      "model_id": "M31",
+      "brand": "BASKET",
+      "name": "BASKET 葉子大學T (3色)",
+      "price": "NT$1,383",
+      "url": "/product/detail.html?product_no=7912",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7912_M31_dark_runway.mp4?v=1796176044",
+      "raw_price": 1383
     },
     {
       "product_no": 8007,
@@ -147,16 +147,6 @@
       "raw_price": 1852
     },
     {
-      "product_no": 7988,
-      "model_id": "M25",
-      "brand": "LAKE",
-      "name": "LAKE Luna T恤 (6色)",
-      "price": "NT$1,012",
-      "url": "/product/detail.html?product_no=7988",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7988_M25_dark_runway.mp4?v=1798015553458",
-      "raw_price": 1012
-    },
-    {
       "product_no": 8000,
       "model_id": "M27",
       "brand": "ATOFF",
@@ -165,6 +155,16 @@
       "url": "/product/detail.html?product_no=8000",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8000_M27_dark_runway.mp4?v=1796251764",
       "raw_price": 1383
+    },
+    {
+      "product_no": 7954,
+      "model_id": "M68",
+      "brand": "SOAP & WATER",
+      "name": "SOAP & WATER 柯莉褲 (3色)",
+      "price": "NT$1,580",
+      "url": "/product/detail.html?product_no=7954",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7954_M68_dark_runway.mp4?v=1797215209436",
+      "raw_price": 1580
     },
     {
       "product_no": 7335,
@@ -217,16 +217,6 @@
       "raw_price": 988
     },
     {
-      "product_no": 7954,
-      "model_id": "M68",
-      "brand": "SOAP & WATER",
-      "name": "SOAP & WATER 柯莉褲 (3色)",
-      "price": "NT$1,580",
-      "url": "/product/detail.html?product_no=7954",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7954_M68_dark_runway.mp4?v=1797215209436",
-      "raw_price": 1580
-    },
-    {
       "product_no": 8021,
       "model_id": "M68",
       "brand": "SOAP & WATER",
@@ -245,6 +235,16 @@
       "url": "/product/detail.html?product_no=7997",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7997_M29_dark_runway.mp4?v=1796345684473",
       "raw_price": 1482
+    },
+    {
+      "product_no": 7737,
+      "model_id": "M68",
+      "brand": "SOAP & WATER",
+      "name": "SOAP & WATER 卡娜無袖上衣 (1色)",
+      "price": "NT$938",
+      "url": "/product/detail.html?product_no=7737",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7737_M68_dark_runway.mp4?v=1798015553458",
+      "raw_price": 938
     }
   ],
   "banners": [
@@ -5006,7 +5006,7 @@
           "product_no": 7974,
           "name": "ATOFF 復古絲絨百搭窄版領巾 (單色)",
           "role_label": "ACC",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261229/b6337de38f955bb580e2ab25347ff0c3.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261229/2c665f66e29e29565db3e24580201acd.jpg",
           "raw_price": 988,
           "member_price": 939,
           "member_group_dc": "T",
@@ -5572,13 +5572,13 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-29T15:30:09+09:00",
+    "synced_at_kst": "2026-12-29T15:45:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       8025,
       7962,
-      7912,
       7823,
+      7912,
       8007,
       7969,
       7852,
@@ -5591,8 +5591,8 @@
       8019,
       8005,
       7519,
-      7988,
       8000,
+      7954,
       7424,
       7335,
       7382,
