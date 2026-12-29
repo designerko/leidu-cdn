@@ -67,16 +67,6 @@
       "raw_price": 1284
     },
     {
-      "product_no": 7852,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH Low 燈芯絨褲 (3色)",
-      "price": "NT$1,803",
-      "url": "/product/detail.html?product_no=7852",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7852_M46_dark_runway.mp4?v=1795783261",
-      "raw_price": 1803
-    },
-    {
       "product_no": 7975,
       "model_id": "M27",
       "brand": "ATOFF",
@@ -85,6 +75,16 @@
       "url": "/product/detail.html?product_no=7975",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7975_M27_dark_runway.mp4?v=1796176044",
       "raw_price": 864
+    },
+    {
+      "product_no": 7852,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH Low 燈芯絨褲 (3色)",
+      "price": "NT$1,803",
+      "url": "/product/detail.html?product_no=7852",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7852_M46_dark_runway.mp4?v=1795783261",
+      "raw_price": 1803
     },
     {
       "product_no": 7858,
@@ -5572,7 +5572,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-29T10:15:10+09:00",
+    "synced_at_kst": "2026-12-29T10:30:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       8025,
@@ -5581,9 +5581,9 @@
       7823,
       8007,
       7969,
-      7852,
       7975,
       7983,
+      7852,
       7858,
       8002,
       7973,
