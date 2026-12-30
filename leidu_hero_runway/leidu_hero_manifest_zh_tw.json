@@ -117,16 +117,6 @@
       "raw_price": 988
     },
     {
-      "product_no": 8005,
-      "model_id": "M31",
-      "brand": "BASKET",
-      "name": "BASKET 摺褶保暖褲 (2色)",
-      "price": "NT$988",
-      "url": "/product/detail.html?product_no=8005",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8005_M31_dark_runway.mp4?v=1796165231",
-      "raw_price": 988
-    },
-    {
       "product_no": 8019,
       "model_id": "M68",
       "brand": "SOAP & WATER",
@@ -135,6 +125,16 @@
       "url": "/product/detail.html?product_no=8019",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8019_M68_dark_runway.mp4?v=1798015553458",
       "raw_price": 2321
+    },
+    {
+      "product_no": 8005,
+      "model_id": "M31",
+      "brand": "BASKET",
+      "name": "BASKET 摺褶保暖褲 (2色)",
+      "price": "NT$988",
+      "url": "/product/detail.html?product_no=8005",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8005_M31_dark_runway.mp4?v=1796165231",
+      "raw_price": 988
     },
     {
       "product_no": 7519,
@@ -147,16 +147,6 @@
       "raw_price": 1852
     },
     {
-      "product_no": 8000,
-      "model_id": "M27",
-      "brand": "ATOFF",
-      "name": "ATOFF Ever 連帽T恤 (2色)",
-      "price": "NT$1,383",
-      "url": "/product/detail.html?product_no=8000",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8000_M27_dark_runway.mp4?v=1796251764",
-      "raw_price": 1383
-    },
-    {
       "product_no": 7954,
       "model_id": "M68",
       "brand": "SOAP & WATER",
@@ -165,6 +155,16 @@
       "url": "/product/detail.html?product_no=7954",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7954_M68_dark_runway.mp4?v=1797215209436",
       "raw_price": 1580
+    },
+    {
+      "product_no": 8021,
+      "model_id": "M68",
+      "brand": "SOAP & WATER",
+      "name": "SOAP & WATER 梅洛T恤 (3色)",
+      "price": "NT$1,383",
+      "url": "/product/detail.html?product_no=8021",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8021_M68_dark_runway.mp4?v=1798015553458",
+      "raw_price": 1383
     },
     {
       "product_no": 7335,
@@ -217,16 +217,6 @@
       "raw_price": 988
     },
     {
-      "product_no": 8021,
-      "model_id": "M68",
-      "brand": "SOAP & WATER",
-      "name": "SOAP & WATER 梅洛T恤 (3色)",
-      "price": "NT$1,383",
-      "url": "/product/detail.html?product_no=8021",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8021_M68_dark_runway.mp4?v=1798015553458",
-      "raw_price": 1383
-    },
-    {
       "product_no": 7997,
       "model_id": "M29",
       "brand": "NUESE",
@@ -245,6 +235,16 @@
       "url": "/product/detail.html?product_no=7737",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7737_M68_dark_runway.mp4?v=1798015553458",
       "raw_price": 938
+    },
+    {
+      "product_no": 8000,
+      "model_id": "M27",
+      "brand": "ATOFF",
+      "name": "ATOFF Ever 連帽T恤 (2色)",
+      "price": "NT$1,383",
+      "url": "/product/detail.html?product_no=8000",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8000_M27_dark_runway.mp4?v=1796251764",
+      "raw_price": 1383
     }
   ],
   "banners": [
@@ -5572,7 +5572,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-30T10:00:10+09:00",
+    "synced_at_kst": "2026-12-30T10:15:11+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       8025,
@@ -5588,11 +5588,11 @@
       8002,
       7972,
       7973,
-      8005,
       8019,
+      8005,
       7519,
-      8000,
       7954,
+      8021,
       7424,
       7335,
       7382,
