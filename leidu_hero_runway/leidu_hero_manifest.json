@@ -1861,7 +1861,7 @@
           "product_no": 7855,
           "name": "언더슨 26 부클 머플러",
           "role_label": "ACC",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261218/9d0a8ec189672dd88d5c53b400feee95.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261231/72e97a2f0698a0d6cba6e8130eca0998.jpg",
           "raw_price": 41000,
           "member_price": 36080,
           "member_group_dc": "T",
@@ -5651,7 +5651,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-31T00:30:09+09:00",
+    "synced_at_kst": "2026-12-31T02:15:09+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
