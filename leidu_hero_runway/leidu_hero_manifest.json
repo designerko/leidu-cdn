@@ -956,8 +956,8 @@
       "raw_price": 73000,
       "coordi_partner_nos": [
         7889,
-        7824,
-        7850
+        7850,
+        7421
       ]
     },
     {
@@ -3787,17 +3787,6 @@
       "model_id": "M46",
       "coordi_partners": [
         {
-          "product_no": 7824,
-          "name": "브런치 밀리퍼자켓",
-          "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261229/1e6699987f5722385220996d12b4e063.jpg",
-          "raw_price": 238000,
-          "member_price": 209440,
-          "member_group_dc": "T",
-          "discount_rate": 12,
-          "url": "/product/detail.html?product_no=7824"
-        },
-        {
           "product_no": 7850,
           "name": "브런치 테드 레더 점퍼",
           "role_label": "OUTER",
@@ -3818,6 +3807,17 @@
           "member_group_dc": "T",
           "discount_rate": 12,
           "url": "/product/detail.html?product_no=7889"
+        },
+        {
+          "product_no": 7421,
+          "name": "브런치 바니스 니트",
+          "role_label": "INNER · TOP",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/cd4bfb94ed7aa0ba497f908248777143.jpg",
+          "raw_price": 115000,
+          "member_price": 101200,
+          "member_group_dc": "T",
+          "discount_rate": 12,
+          "url": "/product/detail.html?product_no=7421"
         }
       ]
     },
@@ -3830,17 +3830,6 @@
       "model_id": "M46",
       "coordi_partners": [
         {
-          "product_no": 7824,
-          "name": "브런치 밀리퍼자켓",
-          "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261229/1e6699987f5722385220996d12b4e063.jpg",
-          "raw_price": 238000,
-          "member_price": 209440,
-          "member_group_dc": "T",
-          "discount_rate": 12,
-          "url": "/product/detail.html?product_no=7824"
-        },
-        {
           "product_no": 7850,
           "name": "브런치 테드 레더 점퍼",
           "role_label": "OUTER",
@@ -3852,47 +3841,15 @@
           "url": "/product/detail.html?product_no=7850"
         },
         {
-          "product_no": 7852,
-          "name": "브런치 로우 골덴 팬츠",
-          "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261230/86f618f0be1d3fb224a986b8899a307e.jpg",
-          "raw_price": 73000,
-          "member_price": 64240,
+          "product_no": 7421,
+          "name": "브런치 바니스 니트",
+          "role_label": "INNER · TOP",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/cd4bfb94ed7aa0ba497f908248777143.jpg",
+          "raw_price": 115000,
+          "member_price": 101200,
           "member_group_dc": "T",
           "discount_rate": 12,
-          "url": "/product/detail.html?product_no=7852"
-        }
-      ]
-    },
-    "7824": {
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7852_M46_dark_runway.mp4?v=1795783261",
-      "primary_product_no": 7852,
-      "primary_name": "브런치 로우 골덴 팬츠",
-      "is_with_item_shared": true,
-      "brand": "BRUNCH",
-      "model_id": "M46",
-      "coordi_partners": [
-        {
-          "product_no": 7850,
-          "name": "브런치 테드 레더 점퍼",
-          "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/e7c1f8c070b6f49f9deb816c3af12cac.jpg",
-          "raw_price": 243000,
-          "member_price": 213840,
-          "member_group_dc": "T",
-          "discount_rate": 12,
-          "url": "/product/detail.html?product_no=7850"
-        },
-        {
-          "product_no": 7889,
-          "name": "브런치 몰리 퍼 자켓",
-          "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261229/0c4cdb53cd6f6baae22ae4a01878b8ce.jpg",
-          "raw_price": 304000,
-          "member_price": 267520,
-          "member_group_dc": "T",
-          "discount_rate": 12,
-          "url": "/product/detail.html?product_no=7889"
+          "url": "/product/detail.html?product_no=7421"
         },
         {
           "product_no": 7852,
@@ -3916,15 +3873,58 @@
       "model_id": "M46",
       "coordi_partners": [
         {
-          "product_no": 7824,
-          "name": "브런치 밀리퍼자켓",
+          "product_no": 7889,
+          "name": "브런치 몰리 퍼 자켓",
           "role_label": "OUTER",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261229/1e6699987f5722385220996d12b4e063.jpg",
-          "raw_price": 238000,
-          "member_price": 209440,
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261229/0c4cdb53cd6f6baae22ae4a01878b8ce.jpg",
+          "raw_price": 304000,
+          "member_price": 267520,
           "member_group_dc": "T",
           "discount_rate": 12,
-          "url": "/product/detail.html?product_no=7824"
+          "url": "/product/detail.html?product_no=7889"
+        },
+        {
+          "product_no": 7421,
+          "name": "브런치 바니스 니트",
+          "role_label": "INNER · TOP",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261228/cd4bfb94ed7aa0ba497f908248777143.jpg",
+          "raw_price": 115000,
+          "member_price": 101200,
+          "member_group_dc": "T",
+          "discount_rate": 12,
+          "url": "/product/detail.html?product_no=7421"
+        },
+        {
+          "product_no": 7852,
+          "name": "브런치 로우 골덴 팬츠",
+          "role_label": "BOTTOM",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261230/86f618f0be1d3fb224a986b8899a307e.jpg",
+          "raw_price": 73000,
+          "member_price": 64240,
+          "member_group_dc": "T",
+          "discount_rate": 12,
+          "url": "/product/detail.html?product_no=7852"
+        }
+      ]
+    },
+    "7421": {
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7852_M46_dark_runway.mp4?v=1795783261",
+      "primary_product_no": 7852,
+      "primary_name": "브런치 로우 골덴 팬츠",
+      "is_with_item_shared": true,
+      "brand": "BRUNCH",
+      "model_id": "M46",
+      "coordi_partners": [
+        {
+          "product_no": 7850,
+          "name": "브런치 테드 레더 점퍼",
+          "role_label": "OUTER",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/e7c1f8c070b6f49f9deb816c3af12cac.jpg",
+          "raw_price": 243000,
+          "member_price": 213840,
+          "member_group_dc": "T",
+          "discount_rate": 12,
+          "url": "/product/detail.html?product_no=7850"
         },
         {
           "product_no": 7889,
@@ -4355,7 +4355,7 @@
           "product_no": 7925,
           "name": "브런치 레온 스카프",
           "role_label": "ACC",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261230/be34637fea5054562855bd7616d4aa58.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261230/af0c4809858cb20644c35f92776b7996.jpg",
           "raw_price": 70000,
           "member_price": 61600,
           "member_group_dc": "T",
@@ -4419,7 +4419,7 @@
           "product_no": 7925,
           "name": "브런치 레온 스카프",
           "role_label": "ACC",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261230/be34637fea5054562855bd7616d4aa58.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261230/af0c4809858cb20644c35f92776b7996.jpg",
           "raw_price": 70000,
           "member_price": 61600,
           "member_group_dc": "T",
@@ -5651,7 +5651,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-30T16:15:10+09:00",
+    "synced_at_kst": "2026-12-30T16:30:10+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
@@ -5844,6 +5844,7 @@
       7383,
       7390,
       7414,
+      7421,
       7424,
       7524,
       7590,
@@ -5865,7 +5866,6 @@
       7808,
       7816,
       7819,
-      7824,
       7825,
       7827,
       7830,
