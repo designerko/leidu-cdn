@@ -67,16 +67,6 @@
       "raw_price": 1803
     },
     {
-      "product_no": 7975,
-      "model_id": "M27",
-      "brand": "ATOFF",
-      "name": "ATOFF Tory 內刷毛保暖圓領T恤 (4色)",
-      "price": "NT$864",
-      "url": "/product/detail.html?product_no=7975",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7975_M27_dark_runway.mp4?v=1796176044",
-      "raw_price": 864
-    },
-    {
       "product_no": 7969,
       "model_id": "M25",
       "brand": "LAKE",
@@ -87,14 +77,14 @@
       "raw_price": 1284
     },
     {
-      "product_no": 7858,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 個性條紋T恤 (3色)",
-      "price": "NT$1,333",
-      "url": "/product/detail.html?product_no=7858",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7858_M46_dark_runway.mp4?v=1798015553458",
-      "raw_price": 1333
+      "product_no": 7975,
+      "model_id": "M27",
+      "brand": "ATOFF",
+      "name": "ATOFF Tory 內刷毛保暖圓領T恤 (4色)",
+      "price": "NT$864",
+      "url": "/product/detail.html?product_no=7975",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7975_M27_dark_runway.mp4?v=1796176044",
+      "raw_price": 864
     },
     {
       "product_no": 8002,
@@ -105,6 +95,16 @@
       "url": "/product/detail.html?product_no=8002",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8002_M31_dark_runway.mp4?v=1796251764",
       "raw_price": 1531
+    },
+    {
+      "product_no": 7858,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 個性條紋T恤 (3色)",
+      "price": "NT$1,333",
+      "url": "/product/detail.html?product_no=7858",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7858_M46_dark_runway.mp4?v=1798015553458",
+      "raw_price": 1333
     },
     {
       "product_no": 8005,
@@ -5572,7 +5572,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-30T13:00:09+09:00",
+    "synced_at_kst": "2026-12-30T13:15:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       8025,
@@ -5582,10 +5582,10 @@
       8007,
       7852,
       7983,
-      7975,
       7969,
-      7858,
+      7975,
       8002,
+      7858,
       7973,
       8005,
       8019,
