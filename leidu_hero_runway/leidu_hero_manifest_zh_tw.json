@@ -27,16 +27,6 @@
       "raw_price": 1087
     },
     {
-      "product_no": 7823,
-      "model_id": "M25",
-      "brand": "LAKE",
-      "name": "LAKE Meta 垂墜感修飾神褲 (5色)",
-      "price": "NT$1,333",
-      "url": "/product/detail.html?product_no=7823",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7823_M25_dark_runway.mp4",
-      "raw_price": 1333
-    },
-    {
       "product_no": 7912,
       "model_id": "M31",
       "brand": "BASKET",
@@ -45,6 +35,16 @@
       "url": "/product/detail.html?product_no=7912",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7912_M31_dark_runway.mp4?v=1796176044",
       "raw_price": 1383
+    },
+    {
+      "product_no": 7823,
+      "model_id": "M25",
+      "brand": "LAKE",
+      "name": "LAKE Meta 垂墜感修飾神褲 (5色)",
+      "price": "NT$1,333",
+      "url": "/product/detail.html?product_no=7823",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7823_M25_dark_runway.mp4",
+      "raw_price": 1333
     },
     {
       "product_no": 8007,
@@ -4500,7 +4500,7 @@
           "product_no": 7944,
           "name": "ATOFF 羊毛混紡保暖束口棉褲 (2色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261229/3d566ce2a4a5c392ed99dafac8156293.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261230/3000198c05f725a44ee4fecb753b4e50.jpg",
           "raw_price": 1655,
           "member_price": 1573,
           "member_group_dc": "T",
@@ -4638,7 +4638,7 @@
           "product_no": 7944,
           "name": "ATOFF 羊毛混紡保暖束口棉褲 (2色)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261229/3d566ce2a4a5c392ed99dafac8156293.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261230/3000198c05f725a44ee4fecb753b4e50.jpg",
           "raw_price": 1655,
           "member_price": 1573,
           "member_group_dc": "T",
@@ -5572,13 +5572,13 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-30T11:15:09+09:00",
+    "synced_at_kst": "2026-12-30T11:30:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       8025,
       7962,
-      7823,
       7912,
+      7823,
       8007,
       7852,
       7983,
