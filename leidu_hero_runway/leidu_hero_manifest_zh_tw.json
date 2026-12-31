@@ -157,44 +157,14 @@
       "raw_price": 1383
     },
     {
-      "product_no": 7930,
-      "model_id": "M72",
-      "brand": "UNDERSON",
-      "name": "UNDERSON 烏爾斯撞色插肩上衣 (3色)",
-      "price": "NT$1,136",
-      "url": "/product/detail.html?product_no=7930",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7930_M72_dark_runway.mp4?v=1798015553458",
-      "raw_price": 1136
-    },
-    {
-      "product_no": 7335,
-      "model_id": "M27",
-      "brand": "ATOFF",
-      "name": "ATOFF Bow V領休閒大學T (3色)",
-      "price": "NT$1,259",
-      "url": "/product/detail.html?product_no=7335",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7335_M27_dark_runway.mp4",
-      "raw_price": 1259
-    },
-    {
-      "product_no": 7706,
-      "model_id": "M31",
-      "brand": "BASKET",
-      "name": "BASKET Burning 柔軟高領內搭上衣 (3色)",
-      "price": "NT$938",
-      "url": "/product/detail.html?product_no=7706",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7706_M31_dark_runway.mp4",
-      "raw_price": 938
-    },
-    {
-      "product_no": 7715,
-      "model_id": "M25",
-      "brand": "LAKE",
-      "name": "LAKE Nicole 保暖內刷毛休閒長褲 (5色)",
-      "price": "NT$1,926",
-      "url": "/product/detail.html?product_no=7715",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7715_M25_dark_runway_v2.mp4",
-      "raw_price": 1926
+      "product_no": 8021,
+      "model_id": "M68",
+      "brand": "SOAP & WATER",
+      "name": "SOAP & WATER 梅洛T恤 (3色)",
+      "price": "NT$1,383",
+      "url": "/product/detail.html?product_no=8021",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8021_M68_dark_runway.mp4?v=1798015553458",
+      "raw_price": 1383
     },
     {
       "product_no": 7974,
@@ -217,6 +187,16 @@
       "raw_price": 988
     },
     {
+      "product_no": 7930,
+      "model_id": "M72",
+      "brand": "UNDERSON",
+      "name": "UNDERSON 烏爾斯撞色插肩上衣 (3色)",
+      "price": "NT$1,136",
+      "url": "/product/detail.html?product_no=7930",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7930_M72_dark_runway.mp4?v=1798015553458",
+      "raw_price": 1136
+    },
+    {
       "product_no": 7935,
       "model_id": "M29",
       "brand": "NUESE",
@@ -227,16 +207,6 @@
       "raw_price": 1087
     },
     {
-      "product_no": 8021,
-      "model_id": "M68",
-      "brand": "SOAP & WATER",
-      "name": "SOAP & WATER 梅洛T恤 (3色)",
-      "price": "NT$1,383",
-      "url": "/product/detail.html?product_no=8021",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8021_M68_dark_runway.mp4?v=1798015553458",
-      "raw_price": 1383
-    },
-    {
       "product_no": 7519,
       "model_id": "M46",
       "brand": "BRUNCH",
@@ -245,6 +215,36 @@
       "url": "/product/detail.html?product_no=7519",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7519_M46_dark_runway.mp4",
       "raw_price": 1852
+    },
+    {
+      "product_no": 7737,
+      "model_id": "M68",
+      "brand": "SOAP & WATER",
+      "name": "SOAP & WATER 卡娜無袖上衣 (1色)",
+      "price": "NT$938",
+      "url": "/product/detail.html?product_no=7737",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7737_M68_dark_runway.mp4?v=1798015553458",
+      "raw_price": 938
+    },
+    {
+      "product_no": 7987,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 波諾T恤 (5色)",
+      "price": "NT$1,136",
+      "url": "/product/detail.html?product_no=7987",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7987_M46_dark_runway.mp4?v=1795992307",
+      "raw_price": 1136
+    },
+    {
+      "product_no": 7814,
+      "model_id": "M29",
+      "brand": "NUESE",
+      "name": "NUESE 多鈕釦T恤 (4色)",
+      "price": "NT$889",
+      "url": "/product/detail.html?product_no=7814",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7814_M29_dark_runway.mp4?v=1795783714",
+      "raw_price": 889
     }
   ],
   "banners": [
@@ -5572,7 +5572,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-31T22:15:09+09:00",
+    "synced_at_kst": "2027-01-01T00:00:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       8025,
@@ -5592,19 +5592,19 @@
       7954,
       7997,
       8000,
+      8021,
+      7974,
+      7891,
+      7913,
       7930,
-      7424,
-      7335,
-      7324,
-      7379,
-      7706,
-      7633,
-      7710,
-      7288,
-      7718,
-      7715,
-      7325,
-      7525
+      7935,
+      7519,
+      7737,
+      7987,
+      7395,
+      7814,
+      8035,
+      7036
     ],
     "weekly_best30_product_nos": [
       8025,
