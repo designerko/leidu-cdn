@@ -137,6 +137,16 @@
       "raw_price": 1580
     },
     {
+      "product_no": 7997,
+      "model_id": "M29",
+      "brand": "NUESE",
+      "name": "NUESE 傑特絲絨裙 (1色)",
+      "price": "NT$1,482",
+      "url": "/product/detail.html?product_no=7997",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7997_M29_dark_runway.mp4?v=1796345684473",
+      "raw_price": 1482
+    },
+    {
       "product_no": 8000,
       "model_id": "M27",
       "brand": "ATOFF",
@@ -155,16 +165,6 @@
       "url": "/product/detail.html?product_no=7930",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7930_M72_dark_runway.mp4?v=1798015553458",
       "raw_price": 1136
-    },
-    {
-      "product_no": 7997,
-      "model_id": "M29",
-      "brand": "NUESE",
-      "name": "NUESE 傑特絲絨裙 (1色)",
-      "price": "NT$1,482",
-      "url": "/product/detail.html?product_no=7997",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7997_M29_dark_runway.mp4?v=1796345684473",
-      "raw_price": 1482
     },
     {
       "product_no": 7335,
@@ -5006,7 +5006,7 @@
           "product_no": 7974,
           "name": "ATOFF 復古絲絨百搭窄版領巾 (單色)",
           "role_label": "ACC",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261230/5474d4d15eabb4529ba9552417b84583.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261231/dcb4c649ba70f2732eee0f526e35a79f.jpg",
           "raw_price": 988,
           "member_price": 939,
           "member_group_dc": "T",
@@ -5572,7 +5572,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-31T17:30:09+09:00",
+    "synced_at_kst": "2026-12-31T18:00:10+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       8025,
@@ -5590,9 +5590,9 @@
       8002,
       7973,
       7954,
+      7997,
       8000,
       7930,
-      7997,
       7424,
       7335,
       7324,
