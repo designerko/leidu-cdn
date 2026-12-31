@@ -3742,7 +3742,7 @@
           "product_no": 7971,
           "name": "누즈 빌런 팬츠(기모)",
           "role_label": "BOTTOM",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261231/3ad65588f5fa78dd4ab308016b869d8f.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261231/5f3f265ebc7861e2e565acfa64cef0f1.jpg",
           "raw_price": 89000,
           "member_price": 78320,
           "member_group_dc": "T",
@@ -5651,7 +5651,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2026-12-31T19:00:09+09:00",
+    "synced_at_kst": "2026-12-31T19:15:09+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
