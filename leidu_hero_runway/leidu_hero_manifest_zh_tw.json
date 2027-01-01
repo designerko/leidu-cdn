@@ -167,6 +167,16 @@
       "raw_price": 1136
     },
     {
+      "product_no": 7935,
+      "model_id": "M29",
+      "brand": "NUESE",
+      "name": "NUESE 單釦T恤 (3色)",
+      "price": "NT$1,087",
+      "url": "/product/detail.html?product_no=7935",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7935_M29_dark_runway.mp4?v=1796338185",
+      "raw_price": 1087
+    },
+    {
       "product_no": 7974,
       "model_id": "M27",
       "brand": "ATOFF",
@@ -185,16 +195,6 @@
       "url": "/product/detail.html?product_no=7891",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7891_M72_dark_runway.mp4?v=1798360602383",
       "raw_price": 988
-    },
-    {
-      "product_no": 7935,
-      "model_id": "M29",
-      "brand": "NUESE",
-      "name": "NUESE 單釦T恤 (3色)",
-      "price": "NT$1,087",
-      "url": "/product/detail.html?product_no=7935",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7935_M29_dark_runway.mp4?v=1796338185",
-      "raw_price": 1087
     },
     {
       "product_no": 8021,
@@ -5572,7 +5572,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2027-01-01T09:45:08+09:00",
+    "synced_at_kst": "2027-01-01T10:30:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       8025,
@@ -5591,12 +5591,12 @@
       7954,
       7997,
       8000,
-      7973,
       7930,
+      7935,
       7974,
       7891,
       7913,
-      7935,
+      7973,
       8021,
       7519,
       7987,
