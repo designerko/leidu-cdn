@@ -237,14 +237,14 @@
       "raw_price": 889
     },
     {
-      "product_no": 7783,
-      "model_id": "M29",
-      "brand": "NUESE",
-      "name": "NUESE 燈芯絨短褲（內刷毛）（2色）",
-      "price": "NT$1,729",
-      "url": "/product/detail.html?product_no=7783",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7783_M29_dark_runway.mp4?v=1796532000136",
-      "raw_price": 1729
+      "product_no": 7036,
+      "model_id": "M68",
+      "brand": "SOAP & WATER",
+      "name": "SOAP & WATER Albert 長褲 (3色)",
+      "price": "NT$2,568",
+      "url": "/product/detail.html?product_no=7036",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7036_M68_dark_runway.mp4?v=1795783714",
+      "raw_price": 2568
     }
   ],
   "banners": [
@@ -5572,7 +5572,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2027-01-01T21:00:09+09:00",
+    "synced_at_kst": "2027-01-01T22:30:10+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       8025,
@@ -5604,7 +5604,7 @@
       7737,
       7395,
       7814,
-      7783
+      8037
     ],
     "weekly_best30_product_nos": [
       8025,
