@@ -17,16 +17,6 @@
       "raw_price": 1580
     },
     {
-      "product_no": 7823,
-      "model_id": "M25",
-      "brand": "LAKE",
-      "name": "LAKE Meta 垂墜感修飾神褲 (5色)",
-      "price": "NT$1,333",
-      "url": "/product/detail.html?product_no=7823",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7823_M25_dark_runway.mp4",
-      "raw_price": 1333
-    },
-    {
       "product_no": 7962,
       "model_id": "M72",
       "brand": "UNDERSON",
@@ -35,6 +25,16 @@
       "url": "/product/detail.html?product_no=7962",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7962_M72_dark_runway.mp4?v=1796176493",
       "raw_price": 1087
+    },
+    {
+      "product_no": 7823,
+      "model_id": "M25",
+      "brand": "LAKE",
+      "name": "LAKE Meta 垂墜感修飾神褲 (5色)",
+      "price": "NT$1,333",
+      "url": "/product/detail.html?product_no=7823",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7823_M25_dark_runway.mp4",
+      "raw_price": 1333
     },
     {
       "product_no": 7852,
@@ -217,16 +217,6 @@
       "raw_price": 889
     },
     {
-      "product_no": 7036,
-      "model_id": "M68",
-      "brand": "SOAP & WATER",
-      "name": "SOAP & WATER Albert 長褲 (3色)",
-      "price": "NT$2,568",
-      "url": "/product/detail.html?product_no=7036",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7036_M68_dark_runway.mp4?v=1795783714",
-      "raw_price": 2568
-    },
-    {
       "product_no": 8021,
       "model_id": "M68",
       "brand": "SOAP & WATER",
@@ -245,6 +235,16 @@
       "url": "/product/detail.html?product_no=7737",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7737_M68_dark_runway.mp4?v=1798015553458",
       "raw_price": 938
+    },
+    {
+      "product_no": 7930,
+      "model_id": "M72",
+      "brand": "UNDERSON",
+      "name": "UNDERSON 烏爾斯撞色插肩上衣 (3色)",
+      "price": "NT$1,136",
+      "url": "/product/detail.html?product_no=7930",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7930_M72_dark_runway.mp4?v=1798015553458",
+      "raw_price": 1136
     }
   ],
   "banners": [
@@ -5572,12 +5572,12 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2027-01-01T13:00:09+09:00",
+    "synced_at_kst": "2027-01-01T13:15:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       8025,
-      7823,
       7962,
+      7823,
       7852,
       7912,
       7983,
@@ -5602,9 +5602,9 @@
       7814,
       8034,
       8035,
-      7036,
       8021,
-      7737
+      7737,
+      7930
     ],
     "weekly_best30_product_nos": [
       8025,
