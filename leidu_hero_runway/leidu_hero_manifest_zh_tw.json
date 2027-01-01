@@ -57,16 +57,6 @@
       "raw_price": 1383
     },
     {
-      "product_no": 8007,
-      "model_id": "M31",
-      "brand": "BASKET",
-      "name": "BASKET Pepper 高領T恤 (2色)",
-      "price": "NT$790",
-      "url": "/product/detail.html?product_no=8007",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8007_M31_dark_runway.mp4?v=1798015553458",
-      "raw_price": 790
-    },
-    {
       "product_no": 7975,
       "model_id": "M27",
       "brand": "ATOFF",
@@ -75,6 +65,16 @@
       "url": "/product/detail.html?product_no=7975",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7975_M27_dark_runway.mp4?v=1796176044",
       "raw_price": 864
+    },
+    {
+      "product_no": 8007,
+      "model_id": "M31",
+      "brand": "BASKET",
+      "name": "BASKET Pepper 高領T恤 (2色)",
+      "price": "NT$790",
+      "url": "/product/detail.html?product_no=8007",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8007_M31_dark_runway.mp4?v=1798015553458",
+      "raw_price": 790
     },
     {
       "product_no": 8019,
@@ -187,16 +187,6 @@
       "raw_price": 988
     },
     {
-      "product_no": 8021,
-      "model_id": "M68",
-      "brand": "SOAP & WATER",
-      "name": "SOAP & WATER 梅洛T恤 (3色)",
-      "price": "NT$1,383",
-      "url": "/product/detail.html?product_no=8021",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8021_M68_dark_runway.mp4?v=1798015553458",
-      "raw_price": 1383
-    },
-    {
       "product_no": 7519,
       "model_id": "M46",
       "brand": "BRUNCH",
@@ -227,16 +217,6 @@
       "raw_price": 889
     },
     {
-      "product_no": 7930,
-      "model_id": "M72",
-      "brand": "UNDERSON",
-      "name": "UNDERSON 烏爾斯撞色插肩上衣 (3色)",
-      "price": "NT$1,136",
-      "url": "/product/detail.html?product_no=7930",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7930_M72_dark_runway.mp4?v=1798015553458",
-      "raw_price": 1136
-    },
-    {
       "product_no": 7036,
       "model_id": "M68",
       "brand": "SOAP & WATER",
@@ -245,6 +225,26 @@
       "url": "/product/detail.html?product_no=7036",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7036_M68_dark_runway.mp4?v=1795783714",
       "raw_price": 2568
+    },
+    {
+      "product_no": 8021,
+      "model_id": "M68",
+      "brand": "SOAP & WATER",
+      "name": "SOAP & WATER 梅洛T恤 (3色)",
+      "price": "NT$1,383",
+      "url": "/product/detail.html?product_no=8021",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8021_M68_dark_runway.mp4?v=1798015553458",
+      "raw_price": 1383
+    },
+    {
+      "product_no": 7737,
+      "model_id": "M68",
+      "brand": "SOAP & WATER",
+      "name": "SOAP & WATER 卡娜無袖上衣 (1色)",
+      "price": "NT$938",
+      "url": "/product/detail.html?product_no=7737",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7737_M68_dark_runway.mp4?v=1798015553458",
+      "raw_price": 938
     }
   ],
   "banners": [
@@ -5572,7 +5572,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2027-01-01T12:45:09+09:00",
+    "synced_at_kst": "2027-01-01T13:00:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       8025,
@@ -5581,8 +5581,8 @@
       7852,
       7912,
       7983,
-      8007,
       7975,
+      8007,
       8019,
       7969,
       8005,
@@ -5596,15 +5596,15 @@
       7974,
       7891,
       7913,
-      8021,
       7519,
       7987,
       7395,
       7814,
-      7930,
       8034,
       8035,
-      7036
+      7036,
+      8021,
+      7737
     ],
     "weekly_best30_product_nos": [
       8025,
