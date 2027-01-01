@@ -77,16 +77,6 @@
       "raw_price": 790
     },
     {
-      "product_no": 8019,
-      "model_id": "M68",
-      "brand": "SOAP & WATER",
-      "name": "SOAP & WATER 九分褲 (1色)",
-      "price": "NT$2,321",
-      "url": "/product/detail.html?product_no=8019",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8019_M68_dark_runway.mp4?v=1798015553458",
-      "raw_price": 2321
-    },
-    {
       "product_no": 7969,
       "model_id": "M25",
       "brand": "LAKE",
@@ -97,6 +87,16 @@
       "raw_price": 1284
     },
     {
+      "product_no": 8019,
+      "model_id": "M68",
+      "brand": "SOAP & WATER",
+      "name": "SOAP & WATER 九分褲 (1色)",
+      "price": "NT$2,321",
+      "url": "/product/detail.html?product_no=8019",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8019_M68_dark_runway.mp4?v=1798015553458",
+      "raw_price": 2321
+    },
+    {
       "product_no": 8002,
       "model_id": "M31",
       "brand": "BASKET",
@@ -105,6 +105,16 @@
       "url": "/product/detail.html?product_no=8002",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8002_M31_dark_runway.mp4?v=1796251764",
       "raw_price": 1531
+    },
+    {
+      "product_no": 8000,
+      "model_id": "M27",
+      "brand": "ATOFF",
+      "name": "ATOFF Ever 連帽T恤 (2色)",
+      "price": "NT$1,383",
+      "url": "/product/detail.html?product_no=8000",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8000_M27_dark_runway.mp4?v=1796251764",
+      "raw_price": 1383
     },
     {
       "product_no": 8005,
@@ -125,16 +135,6 @@
       "url": "/product/detail.html?product_no=7997",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7997_M29_dark_runway.mp4?v=1796345684473",
       "raw_price": 1482
-    },
-    {
-      "product_no": 8000,
-      "model_id": "M27",
-      "brand": "ATOFF",
-      "name": "ATOFF Ever 連帽T恤 (2色)",
-      "price": "NT$1,383",
-      "url": "/product/detail.html?product_no=8000",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8000_M27_dark_runway.mp4?v=1796251764",
-      "raw_price": 1383
     },
     {
       "product_no": 7858,
@@ -5572,7 +5572,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2027-01-01T16:00:09+09:00",
+    "synced_at_kst": "2027-01-01T16:45:08+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       8025,
@@ -5583,15 +5583,15 @@
       7983,
       7975,
       8007,
-      8019,
       7969,
+      8019,
       8002,
+      8000,
       8005,
       7997,
-      8000,
       7858,
-      7935,
       7973,
+      7935,
       7954,
       7974,
       7891,
