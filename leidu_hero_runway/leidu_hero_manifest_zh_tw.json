@@ -87,6 +87,16 @@
       "raw_price": 1333
     },
     {
+      "product_no": 8000,
+      "model_id": "M27",
+      "brand": "ATOFF",
+      "name": "ATOFF Ever 連帽T恤 (2色)",
+      "price": "NT$1,383",
+      "url": "/product/detail.html?product_no=8000",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8000_M27_dark_runway.mp4?v=1796251764",
+      "raw_price": 1383
+    },
+    {
       "product_no": 8002,
       "model_id": "M31",
       "brand": "BASKET",
@@ -115,16 +125,6 @@
       "url": "/product/detail.html?product_no=7997",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7997_M29_dark_runway.mp4?v=1796345684473",
       "raw_price": 1482
-    },
-    {
-      "product_no": 8000,
-      "model_id": "M27",
-      "brand": "ATOFF",
-      "name": "ATOFF Ever 連帽T恤 (2色)",
-      "price": "NT$1,383",
-      "url": "/product/detail.html?product_no=8000",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8000_M27_dark_runway.mp4?v=1796251764",
-      "raw_price": 1383
     },
     {
       "product_no": 8005,
@@ -5572,7 +5572,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2027-01-02T19:45:09+09:00",
+    "synced_at_kst": "2027-01-02T20:45:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       8025,
@@ -5580,25 +5580,25 @@
       7823,
       7912,
       7852,
+      7983,
       7975,
       8007,
-      7983,
       7858,
+      8000,
       8002,
       8019,
       8037,
       7973,
       7997,
-      8000,
+      8035,
       8005,
       7519,
-      7395,
       7424,
       7974,
       7891,
       7913,
+      7395,
       7935,
-      8035,
       7969,
       8034,
       7714,
