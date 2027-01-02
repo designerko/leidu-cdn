@@ -2725,7 +2725,7 @@
           "product_no": 7891,
           "name": "언더슨 26 숄 머플러",
           "role_label": "ACC",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20270101/f195b38857c3308b74a15d5c82877e05.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20270102/d17ee18bc3d69f92b6579da7a9bcc2ff.jpg",
           "raw_price": 40000,
           "member_price": 35200,
           "member_group_dc": "T",
@@ -5651,7 +5651,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2027-01-02T14:45:09+09:00",
+    "synced_at_kst": "2027-01-02T16:00:09+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
