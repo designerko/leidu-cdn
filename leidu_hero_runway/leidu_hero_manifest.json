@@ -3161,7 +3161,7 @@
           "product_no": 7424,
           "name": "LEIDU 레이두 자체 제작 여성 중목 양말",
           "role_label": "ACC",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261221/09b4c5a9db9daf5d414d7e662b661fda.png",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20270102/f3d9c1d56ca8741d35c01a34e42fcc83.png",
           "raw_price": 2500,
           "member_price": 2200,
           "member_group_dc": "T",
@@ -5651,7 +5651,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2027-01-02T23:30:10+09:00",
+    "synced_at_kst": "2027-01-02T23:45:10+09:00",
     "source": "smartstore_best30_via_cafe24_category_54",
     "best30_product_nos": [
       7962,
