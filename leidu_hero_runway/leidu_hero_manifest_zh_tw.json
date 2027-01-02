@@ -107,16 +107,6 @@
       "raw_price": 1383
     },
     {
-      "product_no": 7997,
-      "model_id": "M29",
-      "brand": "NUESE",
-      "name": "NUESE 傑特絲絨裙 (1色)",
-      "price": "NT$1,482",
-      "url": "/product/detail.html?product_no=7997",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7997_M29_dark_runway.mp4?v=1796345684473",
-      "raw_price": 1482
-    },
-    {
       "product_no": 7858,
       "model_id": "M46",
       "brand": "BRUNCH",
@@ -125,6 +115,16 @@
       "url": "/product/detail.html?product_no=7858",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7858_M46_dark_runway.mp4?v=1798015553458",
       "raw_price": 1333
+    },
+    {
+      "product_no": 7997,
+      "model_id": "M29",
+      "brand": "NUESE",
+      "name": "NUESE 傑特絲絨裙 (1色)",
+      "price": "NT$1,482",
+      "url": "/product/detail.html?product_no=7997",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7997_M29_dark_runway.mp4?v=1796345684473",
+      "raw_price": 1482
     },
     {
       "product_no": 8005,
@@ -157,16 +157,6 @@
       "raw_price": 1852
     },
     {
-      "product_no": 7891,
-      "model_id": "M72",
-      "brand": "UNDERSON",
-      "name": "UNDERSON 26 披肩圍巾 (3色)",
-      "price": "NT$988",
-      "url": "/product/detail.html?product_no=7891",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7891_M72_dark_runway.mp4?v=1798360602383",
-      "raw_price": 988
-    },
-    {
       "product_no": 7974,
       "model_id": "M27",
       "brand": "ATOFF",
@@ -174,6 +164,16 @@
       "price": "NT$988",
       "url": "/product/detail.html?product_no=7974",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7974_M27_dark_runway.mp4?v=1795657380",
+      "raw_price": 988
+    },
+    {
+      "product_no": 7891,
+      "model_id": "M72",
+      "brand": "UNDERSON",
+      "name": "UNDERSON 26 披肩圍巾 (3色)",
+      "price": "NT$988",
+      "url": "/product/detail.html?product_no=7891",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7891_M72_dark_runway.mp4?v=1798360602383",
       "raw_price": 988
     },
     {
@@ -5572,7 +5572,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2027-01-02T14:15:08+09:00",
+    "synced_at_kst": "2027-01-02T14:30:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       8025,
@@ -5586,16 +5586,16 @@
       8019,
       8002,
       8000,
+      7858,
       7997,
       7973,
-      7858,
       8005,
       7395,
       7935,
       7519,
       7424,
-      7891,
       7974,
+      7891,
       7913,
       7969,
       7987,
