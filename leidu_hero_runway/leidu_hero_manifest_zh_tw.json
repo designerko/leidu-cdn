@@ -57,16 +57,6 @@
       "raw_price": 1383
     },
     {
-      "product_no": 7975,
-      "model_id": "M27",
-      "brand": "ATOFF",
-      "name": "ATOFF Tory 內刷毛保暖圓領T恤 (4色)",
-      "price": "NT$864",
-      "url": "/product/detail.html?product_no=7975",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7975_M27_dark_runway.mp4?v=1796176044",
-      "raw_price": 864
-    },
-    {
       "product_no": 8007,
       "model_id": "M31",
       "brand": "BASKET",
@@ -75,6 +65,16 @@
       "url": "/product/detail.html?product_no=8007",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8007_M31_dark_runway.mp4?v=1798015553458",
       "raw_price": 790
+    },
+    {
+      "product_no": 7975,
+      "model_id": "M27",
+      "brand": "ATOFF",
+      "name": "ATOFF Tory 內刷毛保暖圓領T恤 (4色)",
+      "price": "NT$864",
+      "url": "/product/detail.html?product_no=7975",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7975_M27_dark_runway.mp4?v=1796176044",
+      "raw_price": 864
     },
     {
       "product_no": 8019,
@@ -157,16 +157,6 @@
       "raw_price": 1852
     },
     {
-      "product_no": 7969,
-      "model_id": "M25",
-      "brand": "LAKE",
-      "name": "LAKE 艾蕾褲款 (4色)",
-      "price": "NT$1,284",
-      "url": "/product/detail.html?product_no=7969",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7969_M25_dark_runway.mp4?v=1795661484",
-      "raw_price": 1284
-    },
-    {
       "product_no": 7891,
       "model_id": "M72",
       "brand": "UNDERSON",
@@ -185,6 +175,16 @@
       "url": "/product/detail.html?product_no=7974",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7974_M27_dark_runway.mp4?v=1795657380",
       "raw_price": 988
+    },
+    {
+      "product_no": 7969,
+      "model_id": "M25",
+      "brand": "LAKE",
+      "name": "LAKE 艾蕾褲款 (4色)",
+      "price": "NT$1,284",
+      "url": "/product/detail.html?product_no=7969",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7969_M25_dark_runway.mp4?v=1795661484",
+      "raw_price": 1284
     },
     {
       "product_no": 7987,
@@ -5572,7 +5572,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2027-01-02T10:30:09+09:00",
+    "synced_at_kst": "2027-01-02T11:30:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       8025,
@@ -5580,8 +5580,8 @@
       7823,
       7852,
       7912,
-      7975,
       8007,
+      7975,
       7983,
       8019,
       8002,
@@ -5590,15 +5590,15 @@
       7858,
       7973,
       8005,
+      7395,
       7935,
       7519,
-      7969,
       7424,
       7891,
       7974,
       7913,
+      7969,
       7987,
-      7395,
       8034,
       8035,
       7714,
