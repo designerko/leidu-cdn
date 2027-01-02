@@ -4790,7 +4790,7 @@
           "product_no": 7962,
           "name": "UNDERSON 歐莉層次疊穿T恤 (2色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261231/c2427a5c2f5ae2be06336bc3202cbbe2.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20270102/fa47c67c8cc7bc611abeda3f0aa4c5c7.jpg",
           "raw_price": 1087,
           "member_price": 1033,
           "member_group_dc": "T",
@@ -5543,7 +5543,7 @@
           "product_no": 8018,
           "name": "SOAP & WATER 娜塔無袖上衣 (2色)",
           "role_label": "INNER · TOP",
-          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20261230/b6d69c7c0a2bc8abfcd041e49d9f2041.jpg",
+          "thumb_url": "https://ecimg.cafe24img.com/pg1152b38411026028/leidu1/web/product/medium/20270102/8ee4d714def8d66d299667969066ffad.jpg",
           "raw_price": 1778,
           "member_price": 1690,
           "member_group_dc": "T",
@@ -5572,7 +5572,7 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2027-01-02T16:00:09+09:00",
+    "synced_at_kst": "2027-01-02T16:30:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       8025,
@@ -5600,11 +5600,11 @@
       7519,
       7969,
       8034,
+      8037,
       7714,
       7954,
       7737,
-      7814,
-      8037
+      7814
     ],
     "weekly_best30_product_nos": [
       8025,
