@@ -37,16 +37,6 @@
       "raw_price": 1333
     },
     {
-      "product_no": 7852,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH Low 燈芯絨褲 (3色)",
-      "price": "NT$1,803",
-      "url": "/product/detail.html?product_no=7852",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7852_M46_dark_runway.mp4?v=1795783261",
-      "raw_price": 1803
-    },
-    {
       "product_no": 7912,
       "model_id": "M31",
       "brand": "BASKET",
@@ -55,6 +45,16 @@
       "url": "/product/detail.html?product_no=7912",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7912_M31_dark_runway.mp4?v=1796176044",
       "raw_price": 1383
+    },
+    {
+      "product_no": 7852,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH Low 燈芯絨褲 (3色)",
+      "price": "NT$1,803",
+      "url": "/product/detail.html?product_no=7852",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7852_M46_dark_runway.mp4?v=1795783261",
+      "raw_price": 1803
     },
     {
       "product_no": 8007,
@@ -97,16 +97,6 @@
       "raw_price": 1531
     },
     {
-      "product_no": 8000,
-      "model_id": "M27",
-      "brand": "ATOFF",
-      "name": "ATOFF Ever 連帽T恤 (2色)",
-      "price": "NT$1,383",
-      "url": "/product/detail.html?product_no=8000",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8000_M27_dark_runway.mp4?v=1796251764",
-      "raw_price": 1383
-    },
-    {
       "product_no": 7858,
       "model_id": "M46",
       "brand": "BRUNCH",
@@ -115,6 +105,16 @@
       "url": "/product/detail.html?product_no=7858",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7858_M46_dark_runway.mp4?v=1798015553458",
       "raw_price": 1333
+    },
+    {
+      "product_no": 8000,
+      "model_id": "M27",
+      "brand": "ATOFF",
+      "name": "ATOFF Ever 連帽T恤 (2色)",
+      "price": "NT$1,383",
+      "url": "/product/detail.html?product_no=8000",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8000_M27_dark_runway.mp4?v=1796251764",
+      "raw_price": 1383
     },
     {
       "product_no": 7997,
@@ -147,16 +147,6 @@
       "raw_price": 1087
     },
     {
-      "product_no": 7519,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 親膚內刷毛立體抽繩束口棉褲 (3色)",
-      "price": "NT$1,852",
-      "url": "/product/detail.html?product_no=7519",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7519_M46_dark_runway.mp4",
-      "raw_price": 1852
-    },
-    {
       "product_no": 7974,
       "model_id": "M27",
       "brand": "ATOFF",
@@ -175,6 +165,16 @@
       "url": "/product/detail.html?product_no=7891",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7891_M72_dark_runway.mp4?v=1798360602383",
       "raw_price": 988
+    },
+    {
+      "product_no": 7519,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 親膚內刷毛立體抽繩束口棉褲 (3色)",
+      "price": "NT$1,852",
+      "url": "/product/detail.html?product_no=7519",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7519_M46_dark_runway.mp4",
+      "raw_price": 1852
     },
     {
       "product_no": 7969,
@@ -217,16 +217,6 @@
       "raw_price": 938
     },
     {
-      "product_no": 7987,
-      "model_id": "M46",
-      "brand": "BRUNCH",
-      "name": "BRUNCH 波諾T恤 (5色)",
-      "price": "NT$1,136",
-      "url": "/product/detail.html?product_no=7987",
-      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7987_M46_dark_runway.mp4?v=1795992307",
-      "raw_price": 1136
-    },
-    {
       "product_no": 7814,
       "model_id": "M29",
       "brand": "NUESE",
@@ -245,6 +235,16 @@
       "url": "/product/detail.html?product_no=8021",
       "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/8021_M68_dark_runway.mp4?v=1798015553458",
       "raw_price": 1383
+    },
+    {
+      "product_no": 7987,
+      "model_id": "M46",
+      "brand": "BRUNCH",
+      "name": "BRUNCH 波諾T恤 (5色)",
+      "price": "NT$1,136",
+      "url": "/product/detail.html?product_no=7987",
+      "video_url": "https://designerko.github.io/leidu-cdn/leidu_hero_runway/7987_M46_dark_runway.mp4?v=1795992307",
+      "raw_price": 1136
     }
   ],
   "banners": [
@@ -5572,39 +5572,39 @@
     }
   },
   "best30_sync_meta": {
-    "synced_at_kst": "2027-01-02T14:45:09+09:00",
+    "synced_at_kst": "2027-01-02T15:00:09+09:00",
     "source": "shop7_30d_plus_smartstore14d_plus_warehouse_autumn",
     "best30_product_nos": [
       8025,
       7962,
       7823,
-      7852,
       7912,
+      7852,
       8007,
       7975,
       7983,
       8019,
       8002,
-      8000,
       7858,
+      8000,
       7997,
       7973,
       8005,
       7395,
       7935,
-      7519,
+      8035,
       7424,
       7974,
       7891,
       7913,
+      7519,
       7969,
       8034,
-      8035,
       7714,
       7954,
       7737,
-      7987,
-      7814
+      7814,
+      8037
     ],
     "weekly_best30_product_nos": [
       8025,
